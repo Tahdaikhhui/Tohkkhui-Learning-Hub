@@ -36,8 +36,8 @@ TOHKHHUI is an open-access, highly curated, professionally structured **tech lea
 | ☁️ **Cloud & DevOps** | `resources/cloud-devops/` | [📖 Explore](resources/cloud-devops/README.md) |
 | 🏗 **System Design & Architecture** | `resources/system-design/` | [📖 Explore](resources/system-design/README.md) |
 | 🎯 **Interview Preparation & Technical Hiring** | `resources/interview-prep/` | [📖 Explore](resources/interview-prep/README.md) |
-| 🔗 **Blockchain & Web3 Development** | `resources/blockchain-web3/` | [📖 Explore](resources/blockchain-web3/README.md) |
-| 🎬 **Creative Tech: Animation, VFX, 3D** | `resources/animation-vfx/` | [📖 Explore](resources/animation-vfx/README.md) |
+| 🔗 **Blockchain & Web3 Development** | `resources/blockchain-web3/` | [📖 Explore]() |
+| 🎬 **Creative Tech: Animation, VFX, 3D** | `resources/animation-vfx/` | [📖 Explore](resources/animation-vfx/README.md) https://github.com/ZeroHack01/Tohkkhui-Learning-Hub/tree/main/resources/blockchain|
 | 🚀 **Startup Systems & Founders Resources** | `resources/tech-startup/` | [📖 Explore](resources/tech-startup/README.md) |
 | 🧠 **System Thinking (Lifelong Meta-Learning)** | `resources/system-thinking/` | [📖 Explore](resources/system-thinking/README.md) |
 | 🧮 **Life Codes (Wisdom Embedded In Code)** | `life-codes/` | [📖 Explore](life-codes/README.md) |
