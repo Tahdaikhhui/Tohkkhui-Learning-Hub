@@ -1,59 +1,77 @@
 <div align="center">
 
-# TOHKHHUI — The Open Tech Learning Ecosystem
+<img src="assets/tohkkhui-network.svg" alt="TOHKHHUI — Open Tech Learning Ecosystem" width="100%">
 
-### Master systems. Build durable skills. Accelerate lifelong growth.
+### Knowledge without boundaries.
 
-[Open interactive learning hub](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Resource audit](RESOURCE-AUDIT.md) · [Source credits](RESOURCE-SOURCES.md) · [Contribute](CONTRIBUTING.md)
+**Learn independently. Build with understanding. Grow continuously.**
+
+[**ENTER THE LEARNING HUB**](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Self-Learning Studio](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#study-studio) · [Contribute](CONTRIBUTING.md)
 
 </div>
 
-## Free learning library and self-learning studio
+---
 
-The active site uses 73 distinct inspected provider pages across all 15 domains (77 domain placements). These are course, book, documentation, video and practice entry pages, not independently verified individual lessons. Access can change; some exercises need free accounts, and optional credentials, compute or hosting may cost. The original catalog and categorized resources are retained as the historical archive; existing progress IDs remain compatible. [Source list and evidence](FREE-LIBRARY.md). The self-learning studio adds research-informed guidance, an if–then study planner, focus timer, retrieval journal, seven-day activity summary and local export.
+## The ecosystem at a glance
 
-## Historical ecosystem map — original archive
+| Learning domains | Free learning entry pages | Historical resource URLs | Self-learning studio |
+|:---:|:---:|:---:|:---:|
+| **15** | **91** | **2,764** | **Interactive** |
 
-Explore **domains → subtopics → books, websites, courses, video lessons, practice and research**. Every domain has the five core formats represented. All 20 original programming-language sections remain, while every other domain has received substantial expansion.
+TOHKHHUI is an independent open-learning ecosystem that connects foundational knowledge, hands-on technology, creative practice and lifelong learning. It is designed for the self-taught learner, not just the classroom.
 
-**2,764 archived distinct URLs · 15 domains · 250 subtopics · 3,628 resource placements · 70 publisher-reviewed URLs.**
+## Explore the knowledge network
 
-| Domain | Subtopics | Active links | English-oriented video | Publisher-reviewed | Library |
-|---|---:|---:|---:|---:|---|
-| Computer science | 12 | 218 | 7 | 11 | [Explore](resources/cs-fundamentals/README.md) |
-| Programming | 21 | 223 | 43 | 12 | [Explore](resources/programming/README.md) |
-| Web development | 20 | 178 | 11 | 4 | [Explore](resources/web-development/README.md) |
-| Cybersecurity | 9 | 261 | 17 | 4 | [Explore](resources/cybersecurity/README.md) |
-| Artificial intelligence | 27 | 361 | 11 | 7 | [Explore](resources/ai/README.md) |
-| AI agents & automation | 13 | 142 | 6 | 5 | [Explore](resources/ai-agents/README.md) |
-| Machine learning | 6 | 190 | 21 | 9 | [Explore](resources/machine-learning/README.md) |
-| Data science | 12 | 220 | 15 | 7 | [Explore](resources/data-science/README.md) |
-| Cloud & DevOps | 14 | 211 | 15 | 6 | [Explore](resources/cloud-devops/README.md) |
-| System design | 16 | 385 | 12 | 6 | [Explore](resources/system-design/README.md) |
-| Blockchain & Web3 | 13 | 131 | 17 | 4 | [Explore](resources/blockchain/README.md) |
-| Creative technology | 30 | 274 | 18 | 5 | [Explore](resources/animation-vfx/README.md) |
-| Entrepreneurship | 29 | 162 | 18 | 3 | [Explore](resources/tech-startup/README.md) |
-| Interview preparation | 10 | 248 | 12 | 6 | [Explore](resources/interview-prep/README.md) |
-| Systems thinking | 18 | 208 | 5 | 6 | [Explore](resources/system-thinking/README.md) |
+| Domain | Focus | Library |
+|---|---|---|
+| **Computer Science** | Algorithms, architecture, computation | [Explore →](resources/cs-fundamentals/README.md) |
+| **Programming** | Languages, software, tools | [Explore →](resources/programming/README.md) |
+| **Web Development** | Frontend, backend, accessibility | [Explore →](resources/web-development/README.md) |
+| **Cybersecurity** | Security foundations, authorized labs | [Explore →](resources/cybersecurity/README.md) |
+| **Artificial Intelligence** | Models, NLP, AI engineering | [Explore →](resources/ai/README.md) |
+| **AI Agents & Automation** | Agents, tools, workflow design | [Explore →](resources/ai-agents/README.md) |
+| **Machine Learning** | Learning algorithms, deep learning | [Explore →](resources/machine-learning/README.md) |
+| **Data Science** | Statistics, analytics, data tools | [Explore →](resources/data-science/README.md) |
+| **Cloud & DevOps** | Containers, automation, reliability | [Explore →](resources/cloud-devops/README.md) |
+| **System Design** | Architecture, distributed systems | [Explore →](resources/system-design/README.md) |
+| **Blockchain & Web3** | Protocols, smart contracts | [Explore →](resources/blockchain/README.md) |
+| **Creative Technology** | Digital art, games, creative coding | [Explore →](resources/animation-vfx/README.md) |
+| **Entrepreneurship** | Ventures, product, entrepreneurship | [Explore →](resources/tech-startup/README.md) |
+| **Interview Preparation** | Coding practice, complexity | [Explore →](resources/interview-prep/README.md) |
+| **Systems Thinking** | Feedback loops, complexity, simulation | [Explore →](resources/system-thinking/README.md) |
 
-## Video language policy
+## Learning architecture
 
-The active library includes 178 English-oriented video/channel links selected from established educators, universities and official providers. 576 previous video records have been moved to a historical archive pending language review. This is a provider-level screen, not independent audio verification of every recording. [Read the policy](VIDEO-LANGUAGE-POLICY.md).
+```mermaid
+flowchart LR
+  A[Discover] --> B[Learn]
+  B --> C[Practice]
+  C --> D[Build]
+  D --> E[Reflect]
+  E --> B
+  F[Open resource library] --> B
+  G[Self-learning studio] --> C
+  H[Personal progress] --> E
+```
 
-## Learn with purpose
+## Self-Learning Studio
 
-Choose a domain and subtopic. Begin with a course or textbook, use official documentation to understand details, practice what you learn and document your results. The interactive website lets you filter the free learning collection by domain, topic, format, saved resources and completed items. Progress is local to your browser and can be exported.
+Turn learning into an active, sustainable practice. Set a weekly outcome, make an if–then plan, start a focus session, recall ideas without notes, and track the past seven days. Your journal and progress remain on your device and can be exported.
 
-## Open learning ecosystem
+## The resource archive
 
-- [Life Codes — wisdom expressed in code](life-codes/README.md)
-- [Automation suite](setup_life_codes.sh) and [repository health checker](repo_health_check.sh)
-- [Maintainer handbook](MAINTAINER_HANDBOOK.md) · [Contribution guide](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md)
-- [Original ecosystem map](archive/README-v1.md) · [Original domain lists](archive/v2-original-resources/)
-- [Resource audit](RESOURCE-AUDIT.md) · [Source attribution and licenses](RESOURCE-SOURCES.md) · [Software verification](TEST-RESULTS.md) · [MIT license](LICENSE)
+The [historical domain archive](archive/domain-index/README.md) preserves the original subject hierarchy. The interactive site and public domain pages display the smaller selected collection. The archived inventory does not establish that every older link remains accessible or free. Optional credentials, hosting, compute and printed books may cost money. [Source notes](FREE-LIBRARY.md) · [Audit records](RESOURCE-AUDIT.md) · [Attribution](RESOURCE-SOURCES.md) · [Video policy](VIDEO-LANGUAGE-POLICY.md).
 
-## Resource access and provenance
+## Engineering and contribution
 
-The catalog includes links adapted from the Free Ebook Foundation's CC BY 4.0 indexes and other openly licensed collections, alongside editorial selections. Credits and source revisions are documented in RESOURCE-SOURCES.md. The historical inventory contains 70 publisher-reviewed records and 2,694 other records. It is preserved separately, and is not the active public free learning collection. Imported links are not guaranteed free or current. Some providers require accounts, impose usage limits or charge for credentials, compute and optional content. No external books, videos or courses are mirrored.
+Static HTML, CSS and JavaScript. Responsive layout, dark/light themes, domain/topic filtering, saved resources, progress tracking and local study tools. No account or paid membership required by the hub itself.
 
-*Understand → Apply → Reflect → Share.*
+[Maintainer handbook](MAINTAINER_HANDBOOK.md) · [Contributing](CONTRIBUTING.md) · [Life Codes](life-codes/README.md) · [MIT License](LICENSE)
+
+<div align="center">
+
+**Understand → Apply → Reflect → Share**
+
+*Open knowledge. Responsible practice. Continuous learning.*
+
+</div>
