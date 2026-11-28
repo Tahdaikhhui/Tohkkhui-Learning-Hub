@@ -6,10 +6,10 @@ Explore coding agents, tool use and evaluation.
 
 - [Hugging Face Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) — Free learning; compute may cost
 - [OpenCode documentation](https://opencode.ai/docs/) — Free learning; model usage may cost
+- [Model Context Protocol docs](https://modelcontextprotocol.io/docs/getting-started/intro) — Free learning; integrations may cost
 
 ## Explore next (unverified)
 
-- [Model Context Protocol docs](https://modelcontextprotocol.io/docs/getting-started/intro) — access not confirmed
 - [OpenAI Agents SDK docs](https://openai.github.io/openai-agents-python/) — access not confirmed
 - [Anthropic Claude documentation](https://docs.anthropic.com/) — access not confirmed
 - [Ollama documentation](https://docs.ollama.com/) — access not confirmed

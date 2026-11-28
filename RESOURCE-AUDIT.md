@@ -5,8 +5,8 @@ Audit date: 2026-11-28. Original resource Markdown was inspected and preserved. 
 - tracks: 15
 - legacyOccurrences: 913
 - unique: 849
-- reviewed: 31
-- curated: 57
+- reviewed: 47
+- curated: 41
 - legacy: 761
 
 ## Review criteria
@@ -26,14 +26,18 @@ Some URLs could not be read (Blender pages returned a gateway/payment error, Ope
 | Harvard CS50x | Free learning; optional paid credential | https://cs50.harvard.edu/x/ |
 | The Rust Programming Language | Free learning | https://doc.rust-lang.org/book/ |
 | The Odin Project | Free learning | https://www.theodinproject.com/ |
+| Full Stack Open | Free learning; account or coursework terms vary | https://fullstackopen.com/en/ |
 | PortSwigger Web Security Academy | Free learning; account may be needed | https://portswigger.net/web-security |
 | fast.ai Practical Deep Learning | Free learning; compute may cost | https://course.fast.ai/ |
 | Introduction to Statistical Learning | Free learning; optional paid edition | https://www.statlearning.com/ |
 | Deep Learning textbook | Free learning; optional paid edition | https://www.deeplearningbook.org/ |
 | Google ML Crash Course | Free learning | https://developers.google.com/machine-learning/crash-course |
+| PyTorch tutorials | Free learning; compute may cost | https://pytorch.org/tutorials/ |
 | pandas getting started | Free learning | https://pandas.pydata.org/docs/getting_started/index.html |
+| OpenIntro Statistics | Free learning; optional paid edition | https://www.openintro.org/book/os/ |
 | SQLBolt | Free learning | https://sqlbolt.com/ |
 | Google SRE books | Free learning | https://sre.google/books/ |
+| GitHub Actions docs | Free learning; usage quotas may apply | https://docs.github.com/en/actions |
 | MIT 6.5840 Distributed Systems | Free learning; enrollment not included | https://pdos.csail.mit.edu/6.824/ |
 | Y Combinator Startup School | Free learning; account required | https://www.startupschool.org/ |
 | MIT Missing Semester | Free learning | https://missing.csail.mit.edu/ |
@@ -52,6 +56,18 @@ Some URLs could not be read (Blender pages returned a gateway/payment error, Ope
 | Hugging Face LLM Course | Free learning; compute may cost | https://huggingface.co/docs/course/chapter1/1 |
 | Hugging Face Agents Course | Free learning; compute may cost | https://huggingface.co/learn/agents-course/unit0/introduction |
 | OpenCode documentation | Free learning; model usage may cost | https://opencode.ai/docs/ |
+| MIT OpenCourseWare | Free learning; enrollment not included | https://ocw.mit.edu/ |
+| Open Data Structures | Free learning | https://opendatastructures.org/ |
+| W3C WAI tutorials | Free learning | https://www.w3.org/WAI/tutorials/ |
+| Model Context Protocol docs | Free learning; integrations may cost | https://modelcontextprotocol.io/docs/getting-started/intro |
+| scikit-learn user guide | Free learning | https://scikit-learn.org/stable/user_guide.html |
+| R for Data Science | Free learning; optional paid edition | https://r4ds.hadley.nz/ |
+| Architecture of Open Source Applications | Free learning; optional paid edition | https://aosabook.org/en/ |
+| Bitcoin developer guide | Free learning; network fees may apply | https://developer.bitcoin.org/devguide/ |
+| Solidity documentation | Free learning; network fees may apply | https://docs.soliditylang.org/en/latest/ |
+| Krita manual | Free learning | https://docs.krita.org/en/ |
+| Tech Interview Handbook | Free learning; linked services may cost | https://www.techinterviewhandbook.org/ |
+| USACO Guide | Free learning; optional classes may cost | https://usaco.guide/ |
 
 ## Remaining work
 

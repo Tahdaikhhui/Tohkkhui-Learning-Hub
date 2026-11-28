@@ -12,7 +12,7 @@ An independent, multidisciplinary technology learning hub.
 
 ## Learning Hub 2.0
 
-A redesigned, searchable, responsive library with 15 learning tracks, 849 distinct catalog URLs, 31 publisher-page-reviewed entries, and local saved/completed progress. The catalog preserves original resources separately from reviewed learning materials, so commercial books, limited access and unconfirmed links are not promoted as verified free resources.
+A redesigned, searchable, responsive library with 15 learning tracks, 849 distinct catalog URLs, 47 publisher-page-reviewed entries, and local saved/completed progress. The catalog preserves original resources separately from reviewed learning materials, so commercial books, limited access and unconfirmed links are not promoted as verified free resources.
 
 | Track | Original resources / new path |
 |---|---|
