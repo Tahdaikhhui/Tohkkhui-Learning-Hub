@@ -1,9 +1,8 @@
-# Domain expansion verification — 2026-11-28
+# Comprehensive domain expansion verification — 2026-11-28
 
-- 951 distinct normalized URLs, 1,093 domain-topic-format placements, 117 subtopics, 15 domains; all 15 have books, websites/documentation, courses, videos and practice resources represented.
-- 71 publisher-reviewed URLs; 120 curated and 760 legacy URLs remain unverified for access.
-- JavaScript syntax: passed.
-- Simulated DOM tests: 16/16 passed. Domain list, default commercial/conditional exclusion, 20 original programming language sections plus general resources, topic + format filtering, format headings, saved state, completion, reviewed scope, full catalog, pagination, search, theme, backup import, ID and URL uniqueness, five-format coverage, DOM IDs.
-- Existing progress IDs and storage key preserved.
-- Previous 849-URL reachability workflow completed; expanded catalog requires new reachability run. HTTP reachability is not free-access confirmation.
-- Deployed commit: 716448e231b6acd112b3de156eefa4dd064e32e2. Full real-browser/mobile visual testing and exhaustive access verification have not been performed.
+- 3,323 distinct normalized URLs and stable IDs; 4,209 domain-topic-format placements, 261 subtopics, 15 domains. All domains contain at least 149 links and all five core resource formats.
+- Catalog JSON matches browser catalog JavaScript.
+- JavaScript syntax and simulated DOM functional tests: 20/20 passed. Domain rendering, default access filtering, AI agent subtopics, topic and format filtering, group headings, saving, completion, reviewed-only scope, full catalog, pagination, search, theme, import, URL/ID uniqueness, five-format coverage, minimum domain depth, valid placements, DOM IDs and source metadata.
+- 71 publisher-reviewed links, 2,492 curated candidates and 760 legacy unverified links. Imported sources and licenses are documented in RESOURCE-SOURCES.md.
+- Existing progress key and IDs retained.
+- Pages deployment commit: 18487db77b36bc872fb09d8bfdb91b0331700b7f. Independent live browser/device testing and full resource access verification have not been performed.
