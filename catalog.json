@@ -4145,14 +4145,14 @@
         "web-development"
       ],
       "topic": "Course",
-      "access": "Unconfirmed",
-      "status": "curated",
+      "access": "Free learning; account or coursework terms vary",
+      "status": "reviewed",
       "origins": [
         "resources/web-development/README.md",
         "V2 candidate"
       ],
-      "description": "Selected for further review; cost, account requirements and availability have not yet been confirmed.",
-      "evidence": ""
+      "description": "University of Helsinki modern web development course.",
+      "evidence": "Publisher page retrieved in this session (2026-11-28); access qualifications apply to learning materials only."
     },
     {
       "id": "r0251",
@@ -7519,14 +7519,14 @@
         "machine-learning"
       ],
       "topic": "Tutorial",
-      "access": "Unconfirmed",
-      "status": "curated",
+      "access": "Free learning; compute may cost",
+      "status": "reviewed",
       "origins": [
         "resources/machine-learning/README.md",
         "V2 candidate"
       ],
-      "description": "Selected for further review; cost, account requirements and availability have not yet been confirmed.",
-      "evidence": ""
+      "description": "PyTorch hands-on tutorials.",
+      "evidence": "Publisher page retrieved in this session (2026-11-28); access qualifications apply to learning materials only."
     },
     {
       "id": "r0460",
@@ -8296,14 +8296,14 @@
         "data-science"
       ],
       "topic": "Book",
-      "access": "Unconfirmed",
-      "status": "curated",
+      "access": "Free learning; optional paid edition",
+      "status": "reviewed",
       "origins": [
         "resources/data-science/README.md",
         "V2 candidate"
       ],
-      "description": "Selected for further review; cost, account requirements and availability have not yet been confirmed.",
-      "evidence": ""
+      "description": "Introductory statistics and supporting resources.",
+      "evidence": "Publisher page retrieved in this session (2026-11-28); access qualifications apply to learning materials only."
     },
     {
       "id": "r0508",
@@ -9183,14 +9183,14 @@
         "cloud-devops"
       ],
       "topic": "Documentation",
-      "access": "Unconfirmed",
-      "status": "curated",
+      "access": "Free learning; usage quotas may apply",
+      "status": "reviewed",
       "origins": [
         "resources/cloud-devops/README.md",
         "V2 candidate"
       ],
-      "description": "Selected for further review; cost, account requirements and availability have not yet been confirmed.",
-      "evidence": ""
+      "description": "CI/CD and workflow documentation.",
+      "evidence": "Publisher page retrieved in this session (2026-11-28); access qualifications apply to learning materials only."
     },
     {
       "id": "r0563",
@@ -13129,13 +13129,13 @@
         "cs-fundamentals"
       ],
       "topic": "Course",
-      "access": "Unconfirmed",
-      "status": "curated",
+      "access": "Free learning; enrollment not included",
+      "status": "reviewed",
       "origins": [
         "V2 candidate"
       ],
-      "description": "Selected for further review; cost, account requirements and availability have not yet been confirmed.",
-      "evidence": ""
+      "description": "Open course material across computing and other disciplines.",
+      "evidence": "Publisher page retrieved in this session (2026-11-28); access qualifications apply to learning materials only."
     },
     {
       "id": "r0808",
@@ -13161,13 +13161,13 @@
         "cs-fundamentals"
       ],
       "topic": "Book",
-      "access": "Unconfirmed",
-      "status": "curated",
+      "access": "Free learning",
+      "status": "reviewed",
       "origins": [
         "V2 candidate"
       ],
-      "description": "Selected for further review; cost, account requirements and availability have not yet been confirmed.",
-      "evidence": ""
+      "description": "Open textbook about algorithms and data structures.",
+      "evidence": "Publisher page retrieved in this session (2026-11-28); access qualifications apply to learning materials only."
     },
     {
       "id": "r0810",
@@ -13305,13 +13305,13 @@
         "web-development"
       ],
       "topic": "Documentation",
-      "access": "Unconfirmed",
-      "status": "curated",
+      "access": "Free learning",
+      "status": "reviewed",
       "origins": [
         "V2 candidate"
       ],
-      "description": "Selected for further review; cost, account requirements and availability have not yet been confirmed.",
-      "evidence": ""
+      "description": "Web accessibility tutorials.",
+      "evidence": "Publisher page retrieved in this session (2026-11-28); access qualifications apply to learning materials only."
     },
     {
       "id": "r0819",
@@ -13417,13 +13417,13 @@
         "ai-agents"
       ],
       "topic": "Documentation",
-      "access": "Unconfirmed",
-      "status": "curated",
+      "access": "Free learning; integrations may cost",
+      "status": "reviewed",
       "origins": [
         "V2 candidate"
       ],
-      "description": "Selected for further review; cost, account requirements and availability have not yet been confirmed.",
-      "evidence": ""
+      "description": "Model Context Protocol documentation.",
+      "evidence": "Publisher page retrieved in this session (2026-11-28); access qualifications apply to learning materials only."
     },
     {
       "id": "r0826",
@@ -13513,13 +13513,13 @@
         "machine-learning"
       ],
       "topic": "Documentation",
-      "access": "Unconfirmed",
-      "status": "curated",
+      "access": "Free learning",
+      "status": "reviewed",
       "origins": [
         "V2 candidate"
       ],
-      "description": "Selected for further review; cost, account requirements and availability have not yet been confirmed.",
-      "evidence": ""
+      "description": "Machine learning library user guide.",
+      "evidence": "Publisher page retrieved in this session (2026-11-28); access qualifications apply to learning materials only."
     },
     {
       "id": "r0832",
@@ -13545,13 +13545,13 @@
         "data-science"
       ],
       "topic": "Book",
-      "access": "Unconfirmed",
-      "status": "curated",
+      "access": "Free learning; optional paid edition",
+      "status": "reviewed",
       "origins": [
         "V2 candidate"
       ],
-      "description": "Selected for further review; cost, account requirements and availability have not yet been confirmed.",
-      "evidence": ""
+      "description": "Online R data science book.",
+      "evidence": "Publisher page retrieved in this session (2026-11-28); access qualifications apply to learning materials only."
     },
     {
       "id": "r0834",
@@ -13657,13 +13657,13 @@
         "system-design"
       ],
       "topic": "Book",
-      "access": "Unconfirmed",
-      "status": "curated",
+      "access": "Free learning; optional paid edition",
+      "status": "reviewed",
       "origins": [
         "V2 candidate"
       ],
-      "description": "Selected for further review; cost, account requirements and availability have not yet been confirmed.",
-      "evidence": ""
+      "description": "Open-source software architecture case studies.",
+      "evidence": "Publisher page retrieved in this session (2026-11-28); access qualifications apply to learning materials only."
     },
     {
       "id": "r0841",
@@ -13673,13 +13673,13 @@
         "blockchain"
       ],
       "topic": "Documentation",
-      "access": "Unconfirmed",
-      "status": "curated",
+      "access": "Free learning; network fees may apply",
+      "status": "reviewed",
       "origins": [
         "V2 candidate"
       ],
-      "description": "Selected for further review; cost, account requirements and availability have not yet been confirmed.",
-      "evidence": ""
+      "description": "Bitcoin developer guides and protocol concepts.",
+      "evidence": "Publisher page retrieved in this session (2026-11-28); access qualifications apply to learning materials only."
     },
     {
       "id": "r0842",
@@ -13689,13 +13689,13 @@
         "blockchain"
       ],
       "topic": "Documentation",
-      "access": "Unconfirmed",
-      "status": "curated",
+      "access": "Free learning; network fees may apply",
+      "status": "reviewed",
       "origins": [
         "V2 candidate"
       ],
-      "description": "Selected for further review; cost, account requirements and availability have not yet been confirmed.",
-      "evidence": ""
+      "description": "Official smart contract language reference.",
+      "evidence": "Publisher page retrieved in this session (2026-11-28); access qualifications apply to learning materials only."
     },
     {
       "id": "r0843",
@@ -13737,13 +13737,13 @@
         "animation-vfx"
       ],
       "topic": "Documentation",
-      "access": "Unconfirmed",
-      "status": "curated",
+      "access": "Free learning",
+      "status": "reviewed",
       "origins": [
         "V2 candidate"
       ],
-      "description": "Selected for further review; cost, account requirements and availability have not yet been confirmed.",
-      "evidence": ""
+      "description": "Open-source digital art and animation manual.",
+      "evidence": "Publisher page retrieved in this session (2026-11-28); access qualifications apply to learning materials only."
     },
     {
       "id": "r0846",
@@ -13769,13 +13769,13 @@
         "interview-prep"
       ],
       "topic": "Guide",
-      "access": "Unconfirmed",
-      "status": "curated",
+      "access": "Free learning; linked services may cost",
+      "status": "reviewed",
       "origins": [
         "V2 candidate"
       ],
-      "description": "Selected for further review; cost, account requirements and availability have not yet been confirmed.",
-      "evidence": ""
+      "description": "Free curated interview preparation materials.",
+      "evidence": "Publisher page retrieved in this session (2026-11-28); access qualifications apply to learning materials only."
     },
     {
       "id": "r0848",
@@ -13785,13 +13785,13 @@
         "interview-prep"
       ],
       "topic": "Course",
-      "access": "Unconfirmed",
-      "status": "curated",
+      "access": "Free learning; optional classes may cost",
+      "status": "reviewed",
       "origins": [
         "V2 candidate"
       ],
-      "description": "Selected for further review; cost, account requirements and availability have not yet been confirmed.",
-      "evidence": ""
+      "description": "Algorithm and competitive programming guides.",
+      "evidence": "Publisher page retrieved in this session (2026-11-28); access qualifications apply to learning materials only."
     },
     {
       "id": "r0849",
@@ -13827,5 +13827,5 @@
     "interview-prep": 49,
     "system-thinking": 9
   },
-  "reviewedCount": 31
+  "reviewedCount": 47
 }
