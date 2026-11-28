@@ -18,7 +18,7 @@ Education should never be limited by where someone comes from, what they can aff
 
 Explore free courses, books, lectures, practical projects, and structured learning pathways. Develop real skills, question assumptions, connect ideas across disciplines, and gradually become the architect of your own education.
 
-[Read the full philosophy of TOHKHHUI](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#method) — why access matters, how information becomes understanding, and what it means to learn independently.
+[Read the full philosophy of TOHKHHUI](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/about.html) — why access matters, how information becomes understanding, and what it means to learn independently.
 
 ## 02 / The knowledge network
 
@@ -34,7 +34,7 @@ The active collection contains **375 distinct educational URLs**, distributed ac
 | Learning pathways | Explore domains, search subtopics and follow five-stage roadmaps | [Open pathways](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#paths) |
 | My learning | Resume recently opened resources, manage saved links and track progress | [Open dashboard](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#dashboard) |
 | Study studio | Focus timer, recall journal, weekly study activity and dated review planner | [Open studio](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#study-studio) |
-| About | The philosophy and methodology behind TOHKHHUI | [Read the philosophy](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#method) |
+| About | The philosophy and methodology behind TOHKHHUI | [Read the philosophy](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/about.html) |
 
 ## 04 / Explore the 15 domains
 
