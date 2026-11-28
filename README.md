@@ -64,6 +64,10 @@ flowchart LR
 
 [Explore all 75 learning stages](CURRICULUM.md) or use the [interactive roadmap selector](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#roadmaps). Each domain has five practical levels, from first steps to professional and research projects.
 
+## Learning command center
+
+The website now includes a responsive animated knowledge network, a persistent motion toggle, mobile navigation, global search, one-click format filters, a YouTube-only filter, recently opened resources, continue-learning shortcuts, local completion metrics, and a dated review planner. Animation pauses outside the hero viewport and when the document is hidden; reduced-motion preferences are respected.
+
 ## Self-Learning Studio
 
 Turn learning into an active, sustainable practice. Set a weekly outcome, make an if–then plan, start a focus session, recall ideas without notes, and track the past seven days. Your journal and progress remain on your device and can be exported.
