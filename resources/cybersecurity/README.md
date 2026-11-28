@@ -1,8 +1,8 @@
 # Cybersecurity
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=cybersecurity#library) · [Five-level curriculum](../../CURRICULUM.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=cybersecurity#library) · [Curriculum](../../CURRICULUM.md)
 
-**12 distinct resources · 14 populated subdomains**
+**15 distinct links · 20 populated subdomains**
 
 ## Security fundamentals
 
@@ -24,6 +24,12 @@
 
 - [MIT Cryptography and Cryptanalysis](https://ocw.mit.edu/courses/6-875-cryptography-and-cryptanalysis-spring-2005/)
 
+## Ethical hacking
+
+### Course
+
+- [PortSwigger Web Security Academy](https://portswigger.net/web-security)
+
 ## Authorized penetration-testing labs
 
 ### Practice
@@ -42,11 +48,35 @@
 
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/)
 
+## Threat modeling
+
+### Documentation
+
+- [OWASP Threat Modeling](https://community.owasp.org/Threat_Modeling)
+
 ## Security operations
 
 ### Documentation
 
 - [MITRE ATT&CK](https://attack.mitre.org/)
+
+## Defensive security
+
+### Documentation
+
+- [MITRE ATT&CK](https://attack.mitre.org/)
+
+## Mobile security
+
+### Documentation
+
+- [OWASP Mobile Application Security](https://owasp.org/projects/mobile-application-security)
+
+## Identity and access management
+
+### Documentation
+
+- [NIST Identity and Access Management](https://www.nist.gov/identity-and-access-management)
 
 ## Governance, risk and compliance
 
@@ -54,6 +84,12 @@
 
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
 - [NIST Privacy Framework](https://www.nist.gov/privacy-framework)
+
+## Security certification preparation
+
+### Video lessons
+
+- [Professor Messer Security+ resources](https://www.professormesser.com/sy0-701-secplus-resources/)
 
 ## Web security
 
@@ -98,24 +134,18 @@
 
 - [MIT Computer Systems Security](https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/)
 
-<details><summary>Additional curriculum topics (14)</summary>
+<details><summary>Additional curriculum topics (8)</summary>
 
 - Networking
 - Linux administration
-- Ethical hacking
-- Threat modeling
-- Defensive security
 - Digital forensics
 - Incident response
 - Malware analysis fundamentals
 - Reverse engineering in controlled environments
 - Cloud security
-- Mobile security
-- Identity and access management
 - Bug bounty fundamentals
-- Security certification preparation
 
-These topics are part of the curriculum plan and do not yet have dedicated entries in the active collection.
+These topics still require dedicated learning materials.
 
 </details>
 

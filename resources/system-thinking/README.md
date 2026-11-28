@@ -1,8 +1,8 @@
 # Systems Thinking & Intellectual Development
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=system-thinking#library) · [Five-level curriculum](../../CURRICULUM.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=system-thinking#library) · [Curriculum](../../CURRICULUM.md)
 
-**10 distinct resources · 11 populated subdomains**
+**15 distinct links · 17 populated subdomains**
 
 ## Systems thinking
 
@@ -46,6 +46,42 @@
 
 - [MIT Problems of Philosophy](https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/)
 
+## Logical reasoning
+
+### Research & essays
+
+- [Stanford Encyclopedia of Philosophy — Classical Logic](https://plato.stanford.edu/entries/logic-classical/)
+
+## Scientific thinking
+
+### Research & essays
+
+- [Stanford Encyclopedia of Philosophy — Scientific Method](https://plato.stanford.edu/entries/scientific-method/)
+
+## Probabilistic thinking
+
+### Book
+
+- [Probability, Statistics and Random Processes](https://www.probabilitycourse.com/)
+
+## Research literacy
+
+### Book
+
+- [The Turing Way](https://book.the-turing-way.org/)
+
+## Philosophy of science
+
+### Research & essays
+
+- [Stanford Encyclopedia of Philosophy — Scientific Method](https://plato.stanford.edu/entries/scientific-method/)
+
+## Learning science
+
+### Practice
+
+- [The Learning Scientists — Downloadable Materials](https://www.learningscientists.org/downloadable-materials)
+
 ## Feedback and leverage
 
 ### Research & essays
@@ -71,23 +107,17 @@
 - [NetLogo Web](https://www.netlogoweb.org/)
 - [Seeing Theory](https://seeing-theory.brown.edu/)
 
-<details><summary>Additional curriculum topics (13)</summary>
+<details><summary>Additional curriculum topics (7)</summary>
 
 - Network science
-- Logical reasoning
-- Scientific thinking
 - Cognitive biases
 - Mental models
 - First-principles reasoning
-- Probabilistic thinking
-- Research literacy
-- Philosophy of science
 - Philosophy of technology
 - Knowledge management
-- Learning science
 - Interdisciplinary problem-solving
 
-These topics are part of the curriculum plan and do not yet have dedicated entries in the active collection.
+These topics still require dedicated learning materials.
 
 </details>
 

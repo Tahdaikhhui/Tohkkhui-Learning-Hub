@@ -1,8 +1,8 @@
 # Data Science & Analytics
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=data-science#library) · [Five-level curriculum](../../CURRICULUM.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=data-science#library) · [Curriculum](../../CURRICULUM.md)
 
-**19 distinct resources · 15 populated subdomains**
+**24 distinct links · 22 populated subdomains**
 
 ## Python for data science
 
@@ -41,12 +41,25 @@
 
 - [MIT Probabilistic Systems Analysis and Applied Probability](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/)
 
+## Data cleaning
+
+### Documentation
+
+- [pandas Working with Missing Data](https://pandas.pydata.org/docs/user_guide/missing_data.html)
+
+## Exploratory data analysis
+
+### Book
+
+- [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/)
+
 ## Data visualization
 
 ### Documentation
 
 - [Matplotlib tutorials](https://matplotlib.org/stable/tutorials/index.html)
 - [From Data to Viz](https://www.data-to-viz.com/)
+- [pandas Chart Visualization](https://pandas.pydata.org/docs/user_guide/visualization.html)
 
 ## SQL
 
@@ -58,6 +71,12 @@
 ### Practice
 
 - [SQLBolt](https://sqlbolt.com/)
+
+## Pandas
+
+### Documentation
+
+- [pandas getting started](https://pandas.pydata.org/docs/getting_started/index.html)
 
 ## NumPy
 
@@ -71,11 +90,35 @@
 
 - [SciPy user guide](https://docs.scipy.org/doc/scipy/tutorial/index.html)
 
+## Business intelligence
+
+### Course
+
+- [Microsoft Learn Power BI](https://learn.microsoft.com/en-us/training/powerplatform/power-bi)
+
+## Power BI
+
+### Course
+
+- [Microsoft Learn Power BI](https://learn.microsoft.com/en-us/training/powerplatform/power-bi)
+
 ## Statistical inference
 
 ### Video lessons
 
 - [StatQuest video index](https://statquest.org/video_index.html)
+
+## Time-series analysis
+
+### Documentation
+
+- [pandas Time Series](https://pandas.pydata.org/docs/user_guide/timeseries.html)
+
+## Research reproducibility
+
+### Book
+
+- [The Turing Way](https://book.the-turing-way.org/)
 
 ## R
 
@@ -113,24 +156,17 @@
 
 - [From Data to Viz](https://www.data-to-viz.com/)
 
-<details><summary>Additional curriculum topics (14)</summary>
+<details><summary>Additional curriculum topics (7)</summary>
 
-- Data cleaning
-- Exploratory data analysis
-- Pandas
-- Business intelligence
 - Excel
-- Power BI
 - Tableau learning resources
 - Experiment design
 - Causal inference
-- Time-series analysis
 - Big data
 - Data engineering
 - Open datasets
-- Research reproducibility
 
-These topics are part of the curriculum plan and do not yet have dedicated entries in the active collection.
+These topics still require dedicated learning materials.
 
 </details>
 

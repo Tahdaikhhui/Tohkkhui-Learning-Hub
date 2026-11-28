@@ -1,14 +1,20 @@
 # Blockchain & Web3
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=blockchain#library) · [Five-level curriculum](../../CURRICULUM.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=blockchain#library) · [Curriculum](../../CURRICULUM.md)
 
-**10 distinct resources · 10 populated subdomains**
+**10 distinct links · 13 populated subdomains**
 
 ## Cryptographic foundations
 
 ### Course
 
 - [MIT Cryptography and Cryptanalysis](https://ocw.mit.edu/courses/6-875-cryptography-and-cryptanalysis-spring-2005/)
+
+## Distributed ledgers
+
+### Documentation
+
+- [Bitcoin developer guides](https://developer.bitcoin.org/devguide/)
 
 ## Bitcoin
 
@@ -28,6 +34,12 @@
 
 - [Ethereum consensus mechanisms](https://ethereum.org/developers/docs/consensus-mechanisms/)
 
+## Solidity
+
+### Documentation
+
+- [Solidity documentation](https://docs.soliditylang.org/en/latest/)
+
 ## Smart contracts
 
 ### Documentation
@@ -39,6 +51,12 @@
 ### Practice
 
 - [Ethereum development tutorials](https://ethereum.org/developers/tutorials/)
+
+## Blockchain architecture
+
+### Documentation
+
+- [Ethereum developer documentation](https://ethereum.org/developers/docs/)
 
 ## Smart contract security
 
@@ -65,16 +83,13 @@
 
 - [Ethereum development tutorials](https://ethereum.org/developers/tutorials/)
 
-<details><summary>Additional curriculum topics (6)</summary>
+<details><summary>Additional curriculum topics (3)</summary>
 
-- Distributed ledgers
-- Solidity
-- Blockchain architecture
 - Distributed identity
 - Blockchain research
 - Authorized local and test-network development
 
-These topics are part of the curriculum plan and do not yet have dedicated entries in the active collection.
+These topics still require dedicated learning materials.
 
 </details>
 

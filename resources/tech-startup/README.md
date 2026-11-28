@@ -1,14 +1,32 @@
 # Entrepreneurship & Technology Startups
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=tech-startup#library) · [Five-level curriculum](../../CURRICULUM.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=tech-startup#library) · [Curriculum](../../CURRICULUM.md)
 
-**10 distinct resources · 9 populated subdomains**
+**11 distinct links · 14 populated subdomains**
 
 ## Entrepreneurship foundations
 
 ### Book
 
 - [OpenStax Entrepreneurship](https://openstax.org/books/entrepreneurship/pages/1-introduction)
+
+### Course
+
+- [Y Combinator Startup School](https://www.startupschool.org/)
+
+## Business models
+
+### Book
+
+- [OpenStax Entrepreneurship](https://openstax.org/books/entrepreneurship/pages/1-introduction)
+
+## Product development
+
+### Course
+
+- [Y Combinator Startup School](https://www.startupschool.org/)
+
+## Customer discovery
 
 ### Course
 
@@ -38,11 +56,27 @@
 
 - [MIT Negotiation and Conflict Management](https://ocw.mit.edu/courses/15-667-negotiation-and-conflict-management-spring-2001/)
 
+## Operations
+
+### Book
+
+- [OpenStax Principles of Management](https://openstax.org/books/principles-management/pages/1-introduction)
+
 ## Leadership
 
 ### Course
 
 - [MIT Managerial Psychology Laboratory](https://ocw.mit.edu/courses/15-301-managerial-psychology-laboratory-fall-2004/)
+
+### Book
+
+- [OpenStax Principles of Management](https://openstax.org/books/principles-management/pages/1-introduction)
+
+## Business case studies
+
+### Video lessons
+
+- [Stanford eCorner](https://stvp.stanford.edu/ecorner)
 
 ## Startup foundations
 
@@ -66,27 +100,22 @@
 
 - [Harvard CS50 Computer Science for Business](https://cs50.harvard.edu/business/)
 
-<details><summary>Additional curriculum topics (17)</summary>
+<details><summary>Additional curriculum topics (12)</summary>
 
-- Business models
-- Product development
 - Product management
 - Market research
-- Customer discovery
 - Startup strategy
 - Lean startup methodology
 - Digital marketing
 - Branding
 - Sales
 - Business communication
-- Operations
 - Project management
 - Innovation
 - Technology commercialization
-- Business case studies
 - Startup funding education
 
-These topics are part of the curriculum plan and do not yet have dedicated entries in the active collection.
+These topics still require dedicated learning materials.
 
 </details>
 

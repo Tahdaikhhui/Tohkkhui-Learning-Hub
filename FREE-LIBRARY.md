@@ -1,6 +1,6 @@
 # Free learning library — source notes
 
-209 distinct educational entry pages across 15 domains. Earlier selection preserved. New entries were inspected at the provider-page level; individual nested lessons and video audio have not been independently tested. Some optional accounts, credentials and compute may cost.
+262 distinct educational URLs across 15 domains. The latest addition includes direct instructional chapters and provider documentation as well as books and courses. Previous selection preserved without blanket re-verification; cloud services may incur charges.
 
 [New review evidence](verification/review-2026-11-28-expansion.json)
 
@@ -334,3 +334,60 @@
 - [MIT Game Theory for Strategic Advantage](https://ocw.mit.edu/courses/15-025-game-theory-for-strategic-advantage-spring-2015/) — Game theory notes and assignments.
 - [MIT Problems of Philosophy](https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/) — Philosophical readings, arguments and writing exercises.
 - [OpenLearn Systems Thinking Hub](https://www.open.edu/openlearn/systems-thinking-hub) — Free learning collection from the Open University.
+
+
+## Targeted subdomain expansion
+
+- [Python concurrent.futures](https://docs.python.org/3/library/concurrent.futures.html) — Launching parallel tasks.
+- [Python Functional Programming HOWTO](https://docs.python.org/3/howto/functional.html) — Functional programming concepts and language features.
+- [Python Classes](https://docs.python.org/3/tutorial/classes.html) — Classes, inheritance and objects.
+- [R official manuals](https://cran.r-project.org/manuals.html) — Official language manuals.
+- [How to Contribute to Open Source](https://opensource.guide/how-to-contribute/) — Practical contribution guide.
+- [MDN JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide) — JavaScript language guide.
+- [MDN Responsive Web Design](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design) — Responsive layouts and media queries.
+- [Express Installation](https://expressjs.com/en/starter/installing/) — Getting started with Express.
+- [Laravel documentation](https://laravel.com/framework/docs) — PHP framework guides and architecture.
+- [ASP.NET Core documentation](https://learn.microsoft.com/en-us/aspnet/core/) — Web application development guides.
+- [MDN Progressive Web Apps](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps) — Installable and offline-capable web applications.
+- [MDN Web Performance](https://developer.mozilla.org/en-US/docs/Web/Performance) — Performance concepts and guides.
+- [MDN Web Security](https://developer.mozilla.org/en-US/docs/Web/Security) — Browser security concepts.
+- [GitHub Pages guide](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) — Static site hosting overview.
+- [Google ML Crash Course — Linear Regression](https://developers.google.com/machine-learning/crash-course/linear-regression) — Standalone regression lesson.
+- [scikit-learn supervised learning](https://scikit-learn.org/stable/supervised_learning.html) — Classification and regression.
+- [scikit-learn unsupervised learning](https://scikit-learn.org/stable/unsupervised_learning.html) — Clustering and related methods.
+- [scikit-learn semi-supervised learning](https://scikit-learn.org/stable/modules/semi_supervised.html) — Learning from labeled and unlabeled examples.
+- [scikit-learn preprocessing](https://scikit-learn.org/stable/modules/preprocessing.html) — Transforming and scaling features.
+- [scikit-learn metrics and scoring](https://scikit-learn.org/stable/modules/model_evaluation.html) — Model evaluation metrics.
+- [Dive into Deep Learning — Convolutional Neural Networks](https://d2l.ai/chapter_convolutional-neural-networks/index.html) — Textbook chapter and examples.
+- [Dive into Deep Learning — Sequence Models](https://d2l.ai/chapter_recurrent-neural-networks/index.html) — Sequence models and recurrent networks.
+- [Dive into Deep Learning — Optimization Algorithms](https://d2l.ai/chapter_optimization/index.html) — Optimization methods.
+- [Dive into Deep Learning — Attention](https://d2l.ai/chapter_attention/index.html) — Attention mechanisms.
+- [LangChain Tools](https://docs.langchain.com/oss/python/langchain/tools) — Tool definitions and usage.
+- [LangChain Short-term Memory](https://docs.langchain.com/oss/python/langchain/short-term-memory) — Agent conversation state.
+- [LangChain Deep Agents Retrieval](https://docs.langchain.com/oss/python/deepagents/retrieval) — Retrieval in agent systems.
+- [LangChain Human-in-the-loop](https://docs.langchain.com/oss/python/langchain/human-in-the-loop) — Human approval for agent actions.
+- [LangChain Multi-agent](https://docs.langchain.com/oss/python/langchain/multi-agent) — Multi-agent coordination patterns.
+- [pandas Working with Missing Data](https://pandas.pydata.org/docs/user_guide/missing_data.html) — Missing data handling.
+- [pandas Chart Visualization](https://pandas.pydata.org/docs/user_guide/visualization.html) — Plotting and chart examples.
+- [pandas Time Series](https://pandas.pydata.org/docs/user_guide/timeseries.html) — Date and time series operations.
+- [Microsoft Learn Power BI](https://learn.microsoft.com/en-us/training/powerplatform/power-bi) — Public learning paths; optional services may cost.
+- [The Turing Way](https://book.the-turing-way.org/) — Open guide to reproducible research and project design.
+- [AWS Documentation](https://docs.aws.amazon.com/) — Public technical guides; cloud usage can cost.
+- [Azure Documentation](https://learn.microsoft.com/en-us/azure/) — Public technical guides; cloud usage can cost.
+- [Google Cloud Documentation](https://docs.cloud.google.com/docs) — Public technical guides; cloud usage can cost.
+- [Cloudflare Developer Docs](https://developers.cloudflare.com/) — Developer and architecture guides; optional services may cost.
+- [PostgreSQL High Availability and Replication](https://www.postgresql.org/docs/current/high-availability.html) — Replication and availability.
+- [NGINX HTTP Load Balancing](https://nginx.org/en/docs/http/load_balancing.html) — HTTP load balancing configurations.
+- [Azure Event-driven Architecture](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven) — Design concepts and trade-offs.
+- [OWASP Mobile Application Security](https://owasp.org/projects/mobile-application-security) — Mobile security standards and testing guidance.
+- [OWASP Threat Modeling](https://community.owasp.org/Threat_Modeling) — Threat modeling concepts.
+- [NIST Identity and Access Management](https://www.nist.gov/identity-and-access-management) — Identity and authentication resources.
+- [MDN WebGL API](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API) — Web graphics reference and tutorials.
+- [Godot Engine Documentation](https://docs.godotengine.org/en/stable/) — Official learning paths.
+- [Unreal Engine Get Started](https://dev.epicgames.com/documentation/en-us/unreal-engine/get-started) — Game development and cinematic workflows.
+- [Audacity Guides](https://www.audacityteam.org/help/) — Recording and editing sound.
+- [OpenStax Principles of Management](https://openstax.org/books/principles-management/pages/1-introduction) — Open textbook on managing organizations.
+- [The Learning Scientists — Downloadable Materials](https://www.learningscientists.org/downloadable-materials) — Six evidence-informed study strategies.
+- [Stanford Encyclopedia of Philosophy — Scientific Method](https://plato.stanford.edu/entries/scientific-method/) — Scholarly overview of scientific methodology.
+- [Stanford Encyclopedia of Philosophy — Classical Logic](https://plato.stanford.edu/entries/logic-classical/) — Scholarly overview of classical logic.
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — Public AI risk management guidance.

@@ -1,8 +1,8 @@
 # Web Development
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=web-development#library) · [Five-level curriculum](../../CURRICULUM.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=web-development#library) · [Curriculum](../../CURRICULUM.md)
 
-**21 distinct resources · 21 populated subdomains**
+**30 distinct links · 33 populated subdomains**
 
 ## HTML
 
@@ -16,6 +16,18 @@
 
 - [MDN CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
+## JavaScript
+
+### Documentation
+
+- [MDN JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+
+## Responsive web design
+
+### Documentation
+
+- [MDN Responsive Web Design](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design)
+
 ## Accessibility
 
 ### Documentation
@@ -27,6 +39,12 @@
 ### Course
 
 - [web.dev learning courses](https://web.dev/learn)
+
+### Documentation
+
+- [React Learn](https://react.dev/learn)
+
+## React
 
 ### Documentation
 
@@ -62,6 +80,12 @@
 
 - [Learn Node.js](https://nodejs.org/learn)
 
+## Express
+
+### Documentation
+
+- [Express Installation](https://expressjs.com/en/starter/installing/)
+
 ## Django
 
 ### Documentation
@@ -80,6 +104,24 @@
 
 - [FastAPI tutorial](https://fastapi.tiangolo.com/tutorial/)
 
+## Laravel
+
+### Documentation
+
+- [Laravel documentation](https://laravel.com/framework/docs)
+
+## ASP.NET
+
+### Documentation
+
+- [ASP.NET Core documentation](https://learn.microsoft.com/en-us/aspnet/core/)
+
+## REST APIs
+
+### Documentation
+
+- [FastAPI tutorial](https://fastapi.tiangolo.com/tutorial/)
+
 ## GraphQL
 
 ### Documentation
@@ -92,11 +134,35 @@
 
 - [MDN WebSocket API](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API)
 
+## Authentication
+
+### Documentation
+
+- [Laravel documentation](https://laravel.com/framework/docs)
+
 ## Database integration
 
 ### Documentation
 
 - [PostgreSQL tutorial](https://www.postgresql.org/docs/current/tutorial.html)
+
+## Web security
+
+### Documentation
+
+- [MDN Web Security](https://developer.mozilla.org/en-US/docs/Web/Security)
+
+## Progressive web applications
+
+### Documentation
+
+- [MDN Progressive Web Apps](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps)
+
+## Web performance
+
+### Documentation
+
+- [MDN Web Performance](https://developer.mozilla.org/en-US/docs/Web/Performance)
 
 ## Full-stack engineering
 
@@ -105,6 +171,12 @@
 - [The Odin Project](https://www.theodinproject.com/)
 - [University of Helsinki Full Stack Open](https://fullstackopen.com/en/)
 - [Harvard CS50 Web Programming](https://cs50.harvard.edu/web/)
+
+## Web deployment
+
+### Documentation
+
+- [GitHub Pages guide](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)
 
 ## Web fundamentals
 
@@ -142,23 +214,11 @@
 
 - [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
 
-<details><summary>Additional curriculum topics (13)</summary>
+<details><summary>Additional curriculum topics (1)</summary>
 
-- JavaScript
-- Responsive web design
-- React
-- Express
-- Laravel
-- ASP.NET
-- REST APIs
-- Authentication
-- Web security
-- Progressive web applications
-- Web performance
 - Browser internals
-- Web deployment
 
-These topics are part of the curriculum plan and do not yet have dedicated entries in the active collection.
+These topics still require dedicated learning materials.
 
 </details>
 

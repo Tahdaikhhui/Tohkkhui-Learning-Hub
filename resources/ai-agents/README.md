@@ -1,8 +1,8 @@
 # AI Agents & Automation
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=ai-agents#library) · [Five-level curriculum](../../CURRICULUM.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=ai-agents#library) · [Curriculum](../../CURRICULUM.md)
 
-**11 distinct resources · 12 populated subdomains**
+**16 distinct links · 23 populated subdomains**
 
 ## Agent architectures
 
@@ -10,11 +10,35 @@
 
 - [Anthropic — Building effective agents](https://www.anthropic.com/research/building-effective-agents)
 
+## Tool calling
+
+### Documentation
+
+- [LangChain Tools](https://docs.langchain.com/oss/python/langchain/tools)
+
+## Function calling
+
+### Documentation
+
+- [LangChain Tools](https://docs.langchain.com/oss/python/langchain/tools)
+
 ## Model Context Protocol
 
 ### Documentation
 
 - [Model Context Protocol](https://modelcontextprotocol.io/docs/getting-started/intro)
+
+## Agent memory
+
+### Documentation
+
+- [LangChain Short-term Memory](https://docs.langchain.com/oss/python/langchain/short-term-memory)
+
+## Multi-agent systems
+
+### Documentation
+
+- [LangChain Multi-agent](https://docs.langchain.com/oss/python/langchain/multi-agent)
 
 ## Workflow automation
 
@@ -22,11 +46,23 @@
 
 - [n8n documentation](https://docs.n8n.io/)
 
+## Retrieval systems
+
+### Documentation
+
+- [LangChain Deep Agents Retrieval](https://docs.langchain.com/oss/python/deepagents/retrieval)
+
 ## LangChain
 
 ### Documentation
 
 - [LangChain overview](https://docs.langchain.com/oss/python/langchain/overview)
+
+## LangGraph
+
+### Documentation
+
+- [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview)
 
 ## AutoGen
 
@@ -45,6 +81,36 @@
 ### Documentation
 
 - [Semantic Kernel introduction](https://learn.microsoft.com/en-us/semantic-kernel/overview/)
+
+## n8n
+
+### Documentation
+
+- [n8n documentation](https://docs.n8n.io/)
+
+## Open-source automation
+
+### Documentation
+
+- [n8n documentation](https://docs.n8n.io/)
+
+## Reliable agent engineering
+
+### Research & essays
+
+- [Anthropic — Building effective agents](https://www.anthropic.com/research/building-effective-agents)
+
+## Human-in-the-loop systems
+
+### Documentation
+
+- [LangChain Human-in-the-loop](https://docs.langchain.com/oss/python/langchain/human-in-the-loop)
+
+## Agent security
+
+### Documentation
+
+- [LangChain Human-in-the-loop](https://docs.langchain.com/oss/python/langchain/human-in-the-loop)
 
 ## Agent foundations
 
@@ -80,25 +146,14 @@
 
 - [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview)
 
-<details><summary>Additional curriculum topics (15)</summary>
+<details><summary>Additional curriculum topics (4)</summary>
 
-- Tool calling
-- Function calling
 - Planning and reasoning
-- Agent memory
-- Multi-agent systems
-- Retrieval systems
 - Agent evaluation
-- LangGraph
-- n8n
-- Open-source automation
-- Reliable agent engineering
-- Human-in-the-loop systems
-- Agent security
 - Enterprise automation
 - Research agents
 
-These topics are part of the curriculum plan and do not yet have dedicated entries in the active collection.
+These topics still require dedicated learning materials.
 
 </details>
 

@@ -1,8 +1,38 @@
 # Cloud & DevOps
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=cloud-devops#library) · [Five-level curriculum](../../CURRICULUM.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=cloud-devops#library) · [Curriculum](../../CURRICULUM.md)
 
-**14 distinct resources · 16 populated subdomains**
+**20 distinct links · 25 populated subdomains**
+
+## Linux
+
+### Documentation
+
+- [Linux Kernel documentation](https://www.kernel.org/doc/html/latest/)
+
+## AWS
+
+### Documentation
+
+- [AWS Documentation](https://docs.aws.amazon.com/)
+
+## Azure
+
+### Documentation
+
+- [Azure Documentation](https://learn.microsoft.com/en-us/azure/)
+
+## Google Cloud
+
+### Documentation
+
+- [Google Cloud Documentation](https://docs.cloud.google.com/docs)
+
+## Cloudflare
+
+### Documentation
+
+- [Cloudflare Developer Docs](https://developers.cloudflare.com/)
 
 ## Docker
 
@@ -17,6 +47,12 @@
 - [Kubernetes tutorials](https://kubernetes.io/docs/tutorials/)
 
 ## Infrastructure as code
+
+### Documentation
+
+- [Terraform tutorials](https://developer.hashicorp.com/terraform/tutorials)
+
+## Terraform
 
 ### Documentation
 
@@ -38,6 +74,12 @@
 ### Course
 
 - [Microsoft Learn — Development for Enterprise DevOps](https://learn.microsoft.com/en-us/training/paths/az-400-work-git-for-enterprise-devops/)
+
+## GitHub Actions
+
+### Documentation
+
+- [GitHub Actions documentation](https://docs.github.com/en/actions)
 
 ## Monitoring
 
@@ -62,6 +104,18 @@
 ### Documentation
 
 - [Cloudflare Workers](https://developers.cloudflare.com/workers/)
+
+## Distributed infrastructure
+
+### Documentation
+
+- [Kubernetes tutorials](https://kubernetes.io/docs/tutorials/)
+
+## Cloud architecture
+
+### Documentation
+
+- [Azure Cloud Design Patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns/)
 
 ## Performance optimization
 
@@ -113,24 +167,15 @@
 
 - [Ansible getting started](https://docs.ansible.com/projects/ansible/latest/getting_started/index.html)
 
-<details><summary>Additional curriculum topics (14)</summary>
+<details><summary>Additional curriculum topics (5)</summary>
 
-- Linux
 - System administration
 - Networking
 - Cloud fundamentals
-- AWS
-- Azure
-- Google Cloud
-- Cloudflare
-- Terraform
-- GitHub Actions
-- Distributed infrastructure
-- Cloud architecture
 - Platform engineering
 - Cost management
 
-These topics are part of the curriculum plan and do not yet have dedicated entries in the active collection.
+These topics still require dedicated learning materials.
 
 </details>
 

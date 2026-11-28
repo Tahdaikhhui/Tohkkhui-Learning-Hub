@@ -1,8 +1,8 @@
 # Computer Science Fundamentals
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=cs-fundamentals#library) · [Five-level curriculum](../../CURRICULUM.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=cs-fundamentals#library) · [Curriculum](../../CURRICULUM.md)
 
-**21 distinct resources · 16 populated subdomains**
+**25 distinct links · 24 populated subdomains**
 
 ## Computational thinking
 
@@ -15,6 +15,12 @@
 ### Video lessons
 
 - [MIT Mathematics for Computer Science — lectures](https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/video_galleries/lecture-videos/)
+
+### Course
+
+- [MIT Mathematics for Computer Science (2010)](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/)
+
+## Mathematical logic
 
 ### Course
 
@@ -41,6 +47,12 @@
 ### Video lessons
 
 - [MIT 6.006 Introduction to Algorithms — Spring 2020](https://www.youtube.com/playlist?list=PLUl4u3cNGP63EdVPNLG3ToM6LaEUuStEY)
+
+## Algorithmic complexity
+
+### Course
+
+- [MIT Design and Analysis of Algorithms](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/)
 
 ## Computer organization
 
@@ -78,6 +90,12 @@
 
 - [MIT Automata, Computability, and Complexity](https://ocw.mit.edu/courses/6-045j-automata-computability-and-complexity-spring-2011/)
 
+## Automata theory
+
+### Course
+
+- [MIT Automata, Computability, and Complexity](https://ocw.mit.edu/courses/6-045j-automata-computability-and-complexity-spring-2011/)
+
 ## Compiler design
 
 ### Course
@@ -90,11 +108,41 @@
 
 - [SICP Distilled](https://www.sicpdistilled.com/)
 
+## Distributed computing
+
+### Course
+
+- [MIT 6.5840 Distributed Systems](https://pdos.csail.mit.edu/6.824/)
+
+## Parallel computing
+
+### Course
+
+- [MIT Performance Engineering of Software Systems](https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/)
+
+## Numerical computing
+
+### Documentation
+
+- [SciPy user guide](https://docs.scipy.org/doc/scipy/tutorial/index.html)
+
 ## Human-computer interaction
 
 ### Course
 
 - [MIT User Interface Design and Implementation](https://ocw.mit.edu/courses/6-831-user-interface-design-and-implementation-spring-2011/)
+
+## Software engineering foundations
+
+### Course
+
+- [MIT Missing Semester](https://missing.csail.mit.edu/)
+
+## Computer science research methods
+
+### Book
+
+- [The Turing Way](https://book.the-turing-way.org/)
 
 ## Computer science basics
 
@@ -120,20 +168,12 @@
 
 - [CMU Introduction to Computer Systems — public schedule](https://www.cs.cmu.edu/~213/schedule.html)
 
-<details><summary>Additional curriculum topics (10)</summary>
+<details><summary>Additional curriculum topics (2)</summary>
 
-- Mathematical logic
-- Algorithmic complexity
 - Computer networking
-- Automata theory
-- Distributed computing
-- Parallel computing
-- Numerical computing
-- Software engineering foundations
 - Information theory
-- Computer science research methods
 
-These topics are part of the curriculum plan and do not yet have dedicated entries in the active collection.
+These topics still require dedicated learning materials.
 
 </details>
 

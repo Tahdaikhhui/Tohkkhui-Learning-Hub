@@ -1,0 +1,328 @@
+{
+  "date": "2026-11-28",
+  "scope": "Public web retrieval of new educational pages and visible titles/content. Nested material, account-specific access and video audio not independently checked. Cross-references use previously listed resources; no new verification claim for those.",
+  "newPages": [
+    {
+      "url": "https://docs.python.org/3/library/concurrent.futures.html",
+      "title": "Python concurrent.futures",
+      "domain": "programming",
+      "topic": "Concurrent programming"
+    },
+    {
+      "url": "https://docs.python.org/3/howto/functional.html",
+      "title": "Python Functional Programming HOWTO",
+      "domain": "programming",
+      "topic": "Functional programming"
+    },
+    {
+      "url": "https://docs.python.org/3/tutorial/classes.html",
+      "title": "Python Classes",
+      "domain": "programming",
+      "topic": "Object-oriented programming"
+    },
+    {
+      "url": "https://cran.r-project.org/manuals.html",
+      "title": "R official manuals",
+      "domain": "programming",
+      "topic": "R"
+    },
+    {
+      "url": "https://opensource.guide/how-to-contribute/",
+      "title": "How to Contribute to Open Source",
+      "domain": "programming",
+      "topic": "Open-source development"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+      "title": "MDN JavaScript Guide",
+      "domain": "web-development",
+      "topic": "JavaScript"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
+      "title": "MDN Responsive Web Design",
+      "domain": "web-development",
+      "topic": "Responsive web design"
+    },
+    {
+      "url": "https://expressjs.com/en/starter/installing/",
+      "title": "Express Installation",
+      "domain": "web-development",
+      "topic": "Express"
+    },
+    {
+      "url": "https://laravel.com/framework/docs",
+      "title": "Laravel documentation",
+      "domain": "web-development",
+      "topic": "Laravel"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/",
+      "title": "ASP.NET Core documentation",
+      "domain": "web-development",
+      "topic": "ASP.NET"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps",
+      "title": "MDN Progressive Web Apps",
+      "domain": "web-development",
+      "topic": "Progressive web applications"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Performance",
+      "title": "MDN Web Performance",
+      "domain": "web-development",
+      "topic": "Web performance"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Security",
+      "title": "MDN Web Security",
+      "domain": "web-development",
+      "topic": "Web security"
+    },
+    {
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages",
+      "title": "GitHub Pages guide",
+      "domain": "web-development",
+      "topic": "Web deployment"
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/crash-course/linear-regression",
+      "title": "Google ML Crash Course — Linear Regression",
+      "domain": "machine-learning",
+      "topic": "Supervised learning"
+    },
+    {
+      "url": "https://scikit-learn.org/stable/supervised_learning.html",
+      "title": "scikit-learn supervised learning",
+      "domain": "machine-learning",
+      "topic": "Supervised learning"
+    },
+    {
+      "url": "https://scikit-learn.org/stable/unsupervised_learning.html",
+      "title": "scikit-learn unsupervised learning",
+      "domain": "machine-learning",
+      "topic": "Unsupervised learning"
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/semi_supervised.html",
+      "title": "scikit-learn semi-supervised learning",
+      "domain": "machine-learning",
+      "topic": "Semi-supervised learning"
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+      "title": "scikit-learn preprocessing",
+      "domain": "machine-learning",
+      "topic": "Feature engineering"
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "title": "scikit-learn metrics and scoring",
+      "domain": "machine-learning",
+      "topic": "Model evaluation"
+    },
+    {
+      "url": "https://d2l.ai/chapter_convolutional-neural-networks/index.html",
+      "title": "Dive into Deep Learning — Convolutional Neural Networks",
+      "domain": "machine-learning",
+      "topic": "CNNs"
+    },
+    {
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/index.html",
+      "title": "Dive into Deep Learning — Sequence Models",
+      "domain": "machine-learning",
+      "topic": "Recurrent models"
+    },
+    {
+      "url": "https://d2l.ai/chapter_optimization/index.html",
+      "title": "Dive into Deep Learning — Optimization Algorithms",
+      "domain": "machine-learning",
+      "topic": "Optimization"
+    },
+    {
+      "url": "https://d2l.ai/chapter_attention/index.html",
+      "title": "Dive into Deep Learning — Attention",
+      "domain": "machine-learning",
+      "topic": "Transformers"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langchain/tools",
+      "title": "LangChain Tools",
+      "domain": "ai-agents",
+      "topic": "Tool calling"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langchain/short-term-memory",
+      "title": "LangChain Short-term Memory",
+      "domain": "ai-agents",
+      "topic": "Agent memory"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/deepagents/retrieval",
+      "title": "LangChain Deep Agents Retrieval",
+      "domain": "ai-agents",
+      "topic": "Retrieval systems"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langchain/human-in-the-loop",
+      "title": "LangChain Human-in-the-loop",
+      "domain": "ai-agents",
+      "topic": "Human-in-the-loop systems"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langchain/multi-agent",
+      "title": "LangChain Multi-agent",
+      "domain": "ai-agents",
+      "topic": "Multi-agent systems"
+    },
+    {
+      "url": "https://pandas.pydata.org/docs/user_guide/missing_data.html",
+      "title": "pandas Working with Missing Data",
+      "domain": "data-science",
+      "topic": "Data cleaning"
+    },
+    {
+      "url": "https://pandas.pydata.org/docs/user_guide/visualization.html",
+      "title": "pandas Chart Visualization",
+      "domain": "data-science",
+      "topic": "Data visualization"
+    },
+    {
+      "url": "https://pandas.pydata.org/docs/user_guide/timeseries.html",
+      "title": "pandas Time Series",
+      "domain": "data-science",
+      "topic": "Time-series analysis"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi",
+      "title": "Microsoft Learn Power BI",
+      "domain": "data-science",
+      "topic": "Power BI"
+    },
+    {
+      "url": "https://book.the-turing-way.org/",
+      "title": "The Turing Way",
+      "domain": "data-science",
+      "topic": "Research reproducibility"
+    },
+    {
+      "url": "https://docs.aws.amazon.com/",
+      "title": "AWS Documentation",
+      "domain": "cloud-devops",
+      "topic": "AWS"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/",
+      "title": "Azure Documentation",
+      "domain": "cloud-devops",
+      "topic": "Azure"
+    },
+    {
+      "url": "https://docs.cloud.google.com/docs",
+      "title": "Google Cloud Documentation",
+      "domain": "cloud-devops",
+      "topic": "Google Cloud"
+    },
+    {
+      "url": "https://developers.cloudflare.com/",
+      "title": "Cloudflare Developer Docs",
+      "domain": "cloud-devops",
+      "topic": "Cloudflare"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/current/high-availability.html",
+      "title": "PostgreSQL High Availability and Replication",
+      "domain": "system-design",
+      "topic": "High availability"
+    },
+    {
+      "url": "https://nginx.org/en/docs/http/load_balancing.html",
+      "title": "NGINX HTTP Load Balancing",
+      "domain": "system-design",
+      "topic": "Load balancing"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven",
+      "title": "Azure Event-driven Architecture",
+      "domain": "system-design",
+      "topic": "Event-driven architecture"
+    },
+    {
+      "url": "https://owasp.org/projects/mobile-application-security",
+      "title": "OWASP Mobile Application Security",
+      "domain": "cybersecurity",
+      "topic": "Mobile security"
+    },
+    {
+      "url": "https://community.owasp.org/Threat_Modeling",
+      "title": "OWASP Threat Modeling",
+      "domain": "cybersecurity",
+      "topic": "Threat modeling"
+    },
+    {
+      "url": "https://www.nist.gov/identity-and-access-management",
+      "title": "NIST Identity and Access Management",
+      "domain": "cybersecurity",
+      "topic": "Identity and access management"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API",
+      "title": "MDN WebGL API",
+      "domain": "animation-vfx",
+      "topic": "WebGL"
+    },
+    {
+      "url": "https://docs.godotengine.org/en/stable/",
+      "title": "Godot Engine Documentation",
+      "domain": "animation-vfx",
+      "topic": "Godot"
+    },
+    {
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/get-started",
+      "title": "Unreal Engine Get Started",
+      "domain": "animation-vfx",
+      "topic": "Unreal Engine learning materials"
+    },
+    {
+      "url": "https://www.audacityteam.org/help/",
+      "title": "Audacity Guides",
+      "domain": "animation-vfx",
+      "topic": "Sound design"
+    },
+    {
+      "url": "https://openstax.org/books/principles-management/pages/1-introduction",
+      "title": "OpenStax Principles of Management",
+      "domain": "tech-startup",
+      "topic": "Operations"
+    },
+    {
+      "url": "https://www.learningscientists.org/downloadable-materials",
+      "title": "The Learning Scientists — Downloadable Materials",
+      "domain": "system-thinking",
+      "topic": "Learning science"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/scientific-method/",
+      "title": "Stanford Encyclopedia of Philosophy — Scientific Method",
+      "domain": "system-thinking",
+      "topic": "Scientific thinking"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/logic-classical/",
+      "title": "Stanford Encyclopedia of Philosophy — Classical Logic",
+      "domain": "system-thinking",
+      "topic": "Logical reasoning"
+    },
+    {
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "title": "NIST AI Risk Management Framework",
+      "domain": "ai",
+      "topic": "AI safety and alignment"
+    }
+  ],
+  "distinct": 262,
+  "placements": 398,
+  "filled": 322,
+  "total": 408
+}

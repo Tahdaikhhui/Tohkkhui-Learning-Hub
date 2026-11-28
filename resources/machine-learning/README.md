@@ -1,14 +1,26 @@
 # Machine Learning
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=machine-learning#library) · [Five-level curriculum](../../CURRICULUM.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=machine-learning#library) · [Curriculum](../../CURRICULUM.md)
 
-**15 distinct resources · 11 populated subdomains**
+**28 distinct links · 24 populated subdomains**
 
 ## Mathematical foundations
 
 ### Video lessons
 
 - [3Blue1Brown Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
+
+## Probability
+
+### Book
+
+- [Probability, Statistics and Random Processes](https://www.probabilitycourse.com/)
+
+## Statistics
+
+### Book
+
+- [OpenIntro Statistics](https://www.openintro.org/book/os/)
 
 ## Linear algebra
 
@@ -22,17 +34,57 @@
 
 - [MIT Single Variable Calculus](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/)
 
+## Optimization
+
+### Book chapter
+
+- [Dive into Deep Learning — Optimization Algorithms](https://d2l.ai/chapter_optimization/index.html)
+
+## Supervised learning
+
+### Course
+
+- [Google ML Crash Course — Linear Regression](https://developers.google.com/machine-learning/crash-course/linear-regression)
+
+### Documentation
+
+- [scikit-learn supervised learning](https://scikit-learn.org/stable/supervised_learning.html)
+
+## Unsupervised learning
+
+### Documentation
+
+- [scikit-learn unsupervised learning](https://scikit-learn.org/stable/unsupervised_learning.html)
+
+## Semi-supervised learning
+
+### Documentation
+
+- [scikit-learn semi-supervised learning](https://scikit-learn.org/stable/modules/semi_supervised.html)
+
 ## Reinforcement learning
 
 ### Course
 
 - [Spinning Up in Deep RL](https://spinningup.openai.com/en/latest/)
 
+## Feature engineering
+
+### Documentation
+
+- [scikit-learn preprocessing](https://scikit-learn.org/stable/modules/preprocessing.html)
+
 ## Classical machine learning
 
 ### Documentation
 
 - [scikit-learn user guide](https://scikit-learn.org/stable/user_guide.html)
+
+## Neural networks
+
+### Book
+
+- [Deep Learning — Goodfellow, Bengio and Courville](https://www.deeplearningbook.org/)
 
 ## Deep learning
 
@@ -50,6 +102,30 @@
 - [TensorFlow tutorials](https://www.tensorflow.org/tutorials)
 - [PyTorch tutorials](https://docs.pytorch.org/tutorials/)
 
+## CNNs
+
+### Book chapter
+
+- [Dive into Deep Learning — Convolutional Neural Networks](https://d2l.ai/chapter_convolutional-neural-networks/index.html)
+
+## Recurrent models
+
+### Book chapter
+
+- [Dive into Deep Learning — Sequence Models](https://d2l.ai/chapter_recurrent-neural-networks/index.html)
+
+## Transformers
+
+### Book chapter
+
+- [Dive into Deep Learning — Attention](https://d2l.ai/chapter_attention/index.html)
+
+## Model training
+
+### Course
+
+- [fast.ai Practical Deep Learning](https://course.fast.ai/)
+
 ## Model evaluation
 
 ### Practice
@@ -59,6 +135,16 @@
 ### Video lessons
 
 - [StatQuest video index](https://statquest.org/video_index.html)
+
+### Documentation
+
+- [scikit-learn metrics and scoring](https://scikit-learn.org/stable/modules/model_evaluation.html)
+
+## Research implementation
+
+### Book
+
+- [The Turing Way](https://book.the-turing-way.org/)
 
 ## Foundations
 
@@ -84,26 +170,13 @@
 
 - [JAX documentation](https://docs.jax.dev/en/latest/)
 
-<details><summary>Additional curriculum topics (16)</summary>
+<details><summary>Additional curriculum topics (3)</summary>
 
-- Probability
-- Statistics
-- Optimization
-- Supervised learning
-- Unsupervised learning
-- Semi-supervised learning
-- Feature engineering
-- Neural networks
-- CNNs
-- Recurrent models
-- Transformers
 - Generative models
-- Model training
 - MLOps
 - Scientific machine learning
-- Research implementation
 
-These topics are part of the curriculum plan and do not yet have dedicated entries in the active collection.
+These topics still require dedicated learning materials.
 
 </details>
 

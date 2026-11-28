@@ -1,8 +1,8 @@
 # Career & Interview Preparation
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=interview-prep#library) · [Five-level curriculum](../../CURRICULUM.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=interview-prep#library) · [Curriculum](../../CURRICULUM.md)
 
-**11 distinct resources · 9 populated subdomains**
+**12 distinct links · 11 populated subdomains**
 
 ## Technical interview preparation
 
@@ -45,6 +45,18 @@
 
 - [Managing your GitHub profile README](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme)
 
+## Problem-solving
+
+### Practice
+
+- [CSES Problem Set](https://cses.fi/problemset/)
+
+## Professional networking
+
+### Documentation
+
+- [How to Contribute to Open Source](https://opensource.guide/how-to-contribute/)
+
 ## Coding interviews
 
 ### Practice
@@ -75,20 +87,18 @@
 
 - [The Debugging Book](https://www.debuggingbook.org/)
 
-<details><summary>Additional curriculum topics (10)</summary>
+<details><summary>Additional curriculum topics (8)</summary>
 
 - Behavioral interviews
 - Communication skills
 - Resume development
 - Professional writing
 - Career planning
-- Problem-solving
 - Technical presentations
 - Workplace skills
-- Professional networking
 - Certification preparation
 
-These topics are part of the curriculum plan and do not yet have dedicated entries in the active collection.
+These topics still require dedicated learning materials.
 
 </details>
 

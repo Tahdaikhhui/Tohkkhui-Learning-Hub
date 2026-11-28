@@ -1,8 +1,8 @@
 # Programming & Software Engineering
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=programming#library) · [Five-level curriculum](../../CURRICULUM.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=programming#library) · [Curriculum](../../CURRICULUM.md)
 
-**41 distinct resources · 32 populated subdomains**
+**48 distinct links · 39 populated subdomains**
 
 ## Python
 
@@ -122,6 +122,12 @@
 
 - [Introduction to Dart](https://dart.dev/language)
 
+## R
+
+### Documentation
+
+- [R official manuals](https://cran.r-project.org/manuals.html)
+
 ## Julia
 
 ### Documentation
@@ -146,6 +152,12 @@
 
 - [Programming in Lua — first edition](https://lua.org/pil/contents.html)
 
+## Bash and Shell
+
+### Course
+
+- [MIT Missing Semester](https://missing.csail.mit.edu/)
+
 ## PowerShell
 
 ### Documentation
@@ -167,6 +179,24 @@
 ### Practice
 
 - [SQLBolt](https://sqlbolt.com/)
+
+## Functional programming
+
+### Documentation
+
+- [Python Functional Programming HOWTO](https://docs.python.org/3/howto/functional.html)
+
+## Object-oriented programming
+
+### Documentation
+
+- [Python Classes](https://docs.python.org/3/tutorial/classes.html)
+
+## Concurrent programming
+
+### Documentation
+
+- [Python concurrent.futures](https://docs.python.org/3/library/concurrent.futures.html)
 
 ## Testing and debugging
 
@@ -190,6 +220,18 @@
 ### Book
 
 - [Pro Git](https://git-scm.com/book/en/v2)
+
+## Software architecture
+
+### Book
+
+- [The Architecture of Open Source Applications](https://aosabook.org/en/)
+
+## Open-source development
+
+### Documentation
+
+- [How to Contribute to Open Source](https://opensource.guide/how-to-contribute/)
 
 ## Version control
 
@@ -243,18 +285,11 @@
 
 - [Refactoring Guru design patterns](https://refactoring.guru/design-patterns)
 
-<details><summary>Additional curriculum topics (8)</summary>
+<details><summary>Additional curriculum topics (1)</summary>
 
-- R
-- Bash and Shell
-- Functional programming
-- Object-oriented programming
-- Concurrent programming
 - Clean code
-- Software architecture
-- Open-source development
 
-These topics are part of the curriculum plan and do not yet have dedicated entries in the active collection.
+These topics still require dedicated learning materials.
 
 </details>
 
