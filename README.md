@@ -72,6 +72,10 @@ flowchart LR
 
 [Explore all 75 learning stages](CURRICULUM.md) or use the [interactive roadmap selector](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#roadmaps). Each domain has five practical levels, from first steps to professional and research projects.
 
+## Website experience
+
+The live GitHub Pages site now uses focused, deep-linkable workspaces: home, library, learning pathways, personal dashboard, study studio and about. A lightweight particle field, the original particle-to-wolf sequence, and responsive navigation connect the experience. The library includes combined book/course filters, removable filter chips, sorting, explicit open-resource actions, searchable domain cards, and compact/grid views. The dashboard includes a seven-day study chart and completion progress. Review planner data can be exported and merged from a validated backup. All existing progress keys remain intact.
+
 ## Learning command center
 
 The website now includes a responsive particle-to-wolf animation with kinetic philosophical typography, a persistent motion toggle, mobile navigation, global search, one-click format filters, a YouTube-only filter, recently opened resources, continue-learning shortcuts, local completion metrics, and a dated review planner. Animation pauses outside the hero viewport and when the document is hidden; reduced-motion preferences are respected.
