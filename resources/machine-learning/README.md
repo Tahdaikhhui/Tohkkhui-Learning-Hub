@@ -1,130 +1,174 @@
-# 📂 Machine Learning Resources
+# Machine learning — Resource Library
 
-A fully structured, free, highly curated master resource list for Machine Learning & Deep Learning.
+[Learning Hub](../../README.md) · [Web library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Original list (archive)](../../archive/v2-original-resources/machine-learning.md) · [Audit](../../RESOURCE-AUDIT.md)
 
----
+Understand models, validation and experimentation.
 
-## 🚀 Machine Learning Fundamentals
+**56 distinct links · 5 subtopics · 8 publisher-reviewed resources.**
 
-### 📚 Books
+This library follows the original domain → subtopic → format organization. Publisher-reviewed items have an access qualification; other listings are not verified free. Commercial, preview-only and limited-access links are retained separately within each section. No paid books are redistributed.
 
-- [The Hundred-Page Machine Learning Book by Andriy Burkov (Free PDF available widely)](https://themlbook.com/)
-- [An Introduction to Statistical Learning (ISLR)](https://www.statlearning.com/)
-- [Deep Learning by Ian Goodfellow (Free PDF available)](https://www.deeplearningbook.org/)
+## Topic index
 
-### 🌐 Web Courses
+- [Machine Learning Fundamentals](#topic-1)
+- [Math for Machine Learning](#topic-2)
+- [Deep Learning](#topic-3)
+- [Applied Machine Learning (Real Projects)](#topic-4)
+- [Foundations & general resources](#topic-5)
 
-- [Andrew Ng's Machine Learning Course (Coursera, free to audit)](https://www.coursera.org/learn/machine-learning)
-- [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course)
-- [fast.ai Practical Deep Learning](https://course.fast.ai/)
+<a id="topic-1"></a>
 
-### 🎥 YouTube Channels
+## Machine Learning Fundamentals
 
-- [FreeCodeCamp ML Full Course](https://www.youtube.com/watch?v=Gv9_4yMHFhI)
-- [StatQuest with Josh Starmer (ML Simplified)](https://www.youtube.com/user/joshstarmer)
-- [Simplilearn Machine Learning](https://www.youtube.com/watch?v=ukzFI9rgwfU)
-- [Krish Naik (ML Engineering)](https://www.youtube.com/c/KrishNaik)
-- [CodeEmporium (ML & AI)](https://www.youtube.com/c/CodeEmporium)
+### Books
 
-### 🔧 Extra Resources
+- [Deep Learning textbook](https://www.deeplearningbook.org/) — **Free learning; optional paid edition** · Publisher reviewed — Online deep learning textbook.
+- [Introduction to Statistical Learning](https://www.statlearning.com/) — **Free learning; optional paid edition** · Publisher reviewed — Downloadable statistical learning books.
+- [The Hundred-Page Machine Learning Book by Andriy Burkov (Free PDF available widely)](https://themlbook.com/) — **Unconfirmed** · Original listing
 
-- [Google AI Hub](https://aihub.cloud.google.com/)
-- [Awesome Machine Learning Repo](https://github.com/josephmisiti/awesome-machine-learning)
-- [Scikit-Learn Tutorials](https://scikit-learn.org/stable/tutorial/index.html)
+### Courses
 
----
+- [fast.ai Practical Deep Learning](https://course.fast.ai/) — **Free learning; compute may cost** · Publisher reviewed — Practical neural network course.
+- [Google ML Crash Course](https://developers.google.com/machine-learning/crash-course) — **Free learning** · Publisher reviewed — Interactive ML fundamentals.
+- [Stanford CS229](https://cs229.stanford.edu/) — **Unconfirmed** · New candidate
 
-## 🚀 Deep Learning
+<details><summary>Commercial, preview or conditional access (1)</summary>
 
-### 📚 Books
+- [Andrew Ng's Machine Learning Course (Coursera, free to audit)](https://www.coursera.org/learn/machine-learning) — **Limited / conditional** · Original listing
 
-- [Deep Learning with Python (François Chollet)](https://livebook.manning.com/book/deep-learning-with-python-second-edition/)
-- [Neural Networks and Deep Learning by Michael Nielsen (Free Book)](http://neuralnetworksanddeeplearning.com/)
-- [Dive into Deep Learning (Free)](https://d2l.ai/)
+</details>
 
-### 🌐 Web Courses
+### YouTube & video
 
-- [Deep Learning Specialization - Andrew Ng (Free to audit)](https://www.coursera.org/specializations/deep-learning)
-- [fast.ai Deep Learning Part 2](https://course.fast.ai/)
-- [MIT Deep Learning for Self-Driving Cars](https://selfdrivingcars.mit.edu/)
+- [CodeEmporium (ML & AI)](https://www.youtube.com/c/CodeEmporium) — **Unconfirmed** · Original listing
+- [FreeCodeCamp ML Full Course](https://www.youtube.com/watch?v=Gv9_4yMHFhI) — **Unconfirmed** · Original listing
+- [Krish Naik (ML Engineering)](https://www.youtube.com/c/KrishNaik) — **Unconfirmed** · Original listing
+- [Simplilearn Machine Learning](https://www.youtube.com/watch?v=ukzFI9rgwfU) — **Unconfirmed** · Original listing
+- [StatQuest with Josh Starmer](https://www.youtube.com/user/joshstarmer) — **Unconfirmed** · Original listing
 
-### 🎥 YouTube Channels
+### Communities & extra resources
 
-- [Deep Learning AI YouTube](https://www.youtube.com/c/DeepLearningAI)
-- [Yannic Kilcher (Advanced Deep Learning)](https://www.youtube.com/c/YannicKilcher)
-- [Henry AI Labs (AI Research)](https://www.youtube.com/c/HenryAILabs)
-- [Deep Lizard](https://www.youtube.com/c/deeplizard)
-- [Aladdin Persson (PyTorch & TensorFlow)](https://www.youtube.com/c/AladdinPersson)
+- [Awesome Machine Learning Repo](https://github.com/josephmisiti/awesome-machine-learning) — **Unconfirmed** · Original listing
+- [Google AI Hub](https://aihub.cloud.google.com/) — **Unconfirmed** · Original listing
+- [Scikit-Learn Tutorials](https://scikit-learn.org/stable/tutorial/index.html) — **Unconfirmed** · Original listing
 
-### 🔧 Extra Resources
+<a id="topic-2"></a>
 
-- [TensorFlow Tutorials](https://www.tensorflow.org/tutorials)
-- [PyTorch Tutorials](https://pytorch.org/tutorials/)
-- [Kaggle Learn DL](https://www.kaggle.com/learn/intro-to-deep-learning)
+## Math for Machine Learning
 
----
+### Books
 
-## 🚀 Applied Machine Learning (Real Projects)
+- [Linear Algebra Done Right (Free Versions Circulating)](https://linear.axler.net/) — **Unconfirmed** · Original listing
+- [Mathematics for Machine Learning (Free PDF)](https://mml-book.github.io/) — **Unconfirmed** · Original listing
+- [Statistics for ML (Pearson Guide)](https://www.pearson.com/us/higher-education/product/James-Statistics-for-Machine-Learning/9780134845620.html) — **Unconfirmed** · Original listing
 
-### 📚 Books
+### Courses
 
-- [Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow (Aurélien Géron)](https://www.oreilly.com/library/view/hands-on-machine-learning/9781492032632/)
+- [Khan Academy Linear Algebra](https://www.khanacademy.org/math/linear-algebra) — **Unconfirmed** · Original listing
+- [MIT 6.042J Discrete Math](https://ocw.mit.edu/courses/mathematics/6-042j-mathematics-for-computer-science-fall-2005/) — **Unconfirmed** · Original listing
 
-### 🌐 Web Courses
+### YouTube & video
 
-- [Kaggle Micro-Courses](https://www.kaggle.com/learn/overview)
-- [Microsoft Azure ML Free Learning Path](https://docs.microsoft.com/en-us/learn/paths/create-no-code-predictive-model-azure-machine-learning/)
-- [Google AI Experiments](https://experiments.withgoogle.com/collection/ai)
+- [3Blue1Brown linear algebra](https://www.3blue1brown.com/topics/linear-algebra) — **Public video lessons** · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [3Blue1Brown Essence of Linear Algebra](https://www.youtube.com/watch?v=kjBOesZCoqc&list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr) — **Unconfirmed** · Original listing
+- [3Blue1Brown Math](https://www.youtube.com/c/3blue1brown) — **Unconfirmed** · Original listing
+- [Deep Learning Math Playlist](https://www.youtube.com/playlist?list=PLQVvvaa0QuDdttJXlLtAJxJetJcqmqlQq) — **Unconfirmed** · Original listing
+- [Essence of Calculus (3Blue1Brown)](https://www.youtube.com/watch?v=WUvTyaaNkzM) — **Unconfirmed** · Original listing
+- [StatQuest with Josh Starmer](https://www.youtube.com/user/joshstarmer) — **Unconfirmed** · Original listing
+- [Steve Brunton Applied Math](https://www.youtube.com/c/eigensteve) — **Unconfirmed** · Original listing
+- [Welch Labs Math for ML](https://www.youtube.com/user/WelchLabs) — **Unconfirmed** · Original listing
+- [Zach Star (ML Math Simplified)](https://www.youtube.com/c/ZachStar) — **Unconfirmed** · Original listing
 
-### 🎥 YouTube Channels
+<a id="topic-3"></a>
 
-- [Data School](https://www.youtube.com/c/DataSchool)
-- [Kaggle Learn YouTube](https://www.youtube.com/c/kaggle)
-- [CodeBasics ML Projects](https://www.youtube.com/c/codebasics)
-- [Machine Learning Street Talk (Advanced Topics)](https://www.youtube.com/c/MachineLearningStreetTalk)
-- [Brandon Rohrer (Intuitive ML)](https://www.youtube.com/c/BrandonRohrer)
+## Deep Learning
 
-### 🔧 Extra Resources
+### Books
 
-- [Awesome ML Projects Repo](https://github.com/ashishpatel26/Real-World-Machine-Learning-Projects)
-- [Made With ML](https://madewithml.com/)
-- [Papers with Code](https://paperswithcode.com/)
+- [Dive into Deep Learning](https://d2l.ai/index.html) — **Public interactive textbook; compute may cost** · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [Dive into Deep Learning](https://d2l.ai/) — **Unconfirmed** · New candidate
+- [Neural Networks and Deep Learning by Michael Nielsen (Free Book)](http://neuralnetworksanddeeplearning.com/) — **Unconfirmed** · Original listing
 
----
+<details><summary>Commercial, preview or conditional access (1)</summary>
 
-## 🚀 Math for Machine Learning
+- [Deep Learning with Python (François Chollet)](https://livebook.manning.com/book/deep-learning-with-python-second-edition/) — **Commercial / preview** · Original listing
 
-### 📚 Books
+</details>
 
-- [Mathematics for Machine Learning (Free PDF)](https://mml-book.github.io/)
-- [Linear Algebra Done Right (Free Versions Circulating)](https://linear.axler.net/)
-- [Statistics for ML (Pearson Guide)](https://www.pearson.com/us/higher-education/product/James-Statistics-for-Machine-Learning/9780134845620.html)
+### Courses
 
-### 🌐 Web Courses
+- [fast.ai Practical Deep Learning](https://course.fast.ai/) — **Free learning; compute may cost** · Publisher reviewed — Practical neural network course.
+- [MIT Deep Learning for Self-Driving Cars](https://selfdrivingcars.mit.edu/) — **Unconfirmed** · Original listing
 
-- [Khan Academy Linear Algebra](https://www.khanacademy.org/math/linear-algebra)
-- [3Blue1Brown Essence of Linear Algebra](https://www.youtube.com/watch?v=kjBOesZCoqc&list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr)
-- [MIT 6.042J Discrete Math](https://ocw.mit.edu/courses/mathematics/6-042j-mathematics-for-computer-science-fall-2005/)
+<details><summary>Commercial, preview or conditional access (1)</summary>
 
-### 🎥 YouTube Channels
+- [Deep Learning Specialization - Andrew Ng (Free to audit)](https://www.coursera.org/specializations/deep-learning) — **Limited / conditional** · Original listing
 
-- [StatQuest Math](https://www.youtube.com/user/joshstarmer)
-- [3Blue1Brown Math](https://www.youtube.com/c/3blue1brown)
-- [Steve Brunton Applied Math](https://www.youtube.com/c/eigensteve)
-- [Zach Star (ML Math Simplified)](https://www.youtube.com/c/ZachStar)
-- [Welch Labs Math for ML](https://www.youtube.com/user/WelchLabs)
+</details>
 
-### 🔧 Extra Resources
+### YouTube & video
 
-- [Essence of Calculus (3Blue1Brown)](https://www.youtube.com/watch?v=WUvTyaaNkzM)
-- [Deep Learning Math Playlist](https://www.youtube.com/playlist?list=PLQVvvaa0QuDdttJXlLtAJxJetJcqmqlQq)
+- [Aladdin Persson (PyTorch & TensorFlow)](https://www.youtube.com/c/AladdinPersson) — **Unconfirmed** · Original listing
+- [Deep Learning AI YouTube](https://www.youtube.com/c/DeepLearningAI) — **Unconfirmed** · Original listing
+- [Deep Lizard](https://www.youtube.com/c/deeplizard) — **Unconfirmed** · Original listing
+- [Henry AI Labs (AI Research)](https://www.youtube.com/c/HenryAILabs) — **Unconfirmed** · Original listing
+- [Yannic Kilcher (Advanced Deep Learning)](https://www.youtube.com/c/YannicKilcher) — **Unconfirmed** · Original listing
 
----
+### Communities & extra resources
 
-> 🤖 “Machine learning is not magic. It’s mathematics + creativity + practice.”  
-> — TOHKHHUI LearnHub
+- [PyTorch tutorials](https://pytorch.org/tutorials/) — **Free learning; compute may cost** · Publisher reviewed — PyTorch hands-on tutorials.
+- [Kaggle Learn DL](https://www.kaggle.com/learn/intro-to-deep-learning) — **Unconfirmed** · Original listing
+- [TensorFlow Tutorials](https://www.tensorflow.org/tutorials) — **Unconfirmed** · Original listing
 
-🚀 Stay patient. Understand the math. Practice small projects. Build from the foundations.  
-Your future ML career is built one project at a time.
+<a id="topic-4"></a>
 
----
+## Applied Machine Learning (Real Projects)
+
+### Books
+
+
+<details><summary>Commercial, preview or conditional access (1)</summary>
+
+- [Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow (Aurélien Géron)](https://www.oreilly.com/library/view/hands-on-machine-learning/9781492032632/) — **Commercial / preview** · Original listing
+
+</details>
+
+### Courses
+
+- [Google AI Experiments](https://experiments.withgoogle.com/collection/ai) — **Unconfirmed** · Original listing
+- [Kaggle Micro-Courses](https://www.kaggle.com/learn/overview) — **Unconfirmed** · Original listing
+- [Microsoft Azure ML Free Learning Path](https://docs.microsoft.com/en-us/learn/paths/create-no-code-predictive-model-azure-machine-learning/) — **Unconfirmed** · Original listing
+
+### YouTube & video
+
+- [Brandon Rohrer (Intuitive ML)](https://www.youtube.com/c/BrandonRohrer) — **Unconfirmed** · Original listing
+- [CodeBasics ML Projects](https://www.youtube.com/c/codebasics) — **Unconfirmed** · Original listing
+- [Data School](https://www.youtube.com/c/DataSchool) — **Unconfirmed** · Original listing
+- [Kaggle Learn YouTube](https://www.youtube.com/c/kaggle) — **Unconfirmed** · Original listing
+- [Machine Learning Street Talk (Advanced Topics)](https://www.youtube.com/c/MachineLearningStreetTalk) — **Unconfirmed** · Original listing
+
+### Practice & projects
+
+- [Kaggle Learn](https://www.kaggle.com/learn) — **Unconfirmed** · New candidate
+
+### Communities & extra resources
+
+- [Made With ML](https://madewithml.com/) — **Unconfirmed** · New candidate
+- [Awesome ML Projects Repo](https://github.com/ashishpatel26/Real-World-Machine-Learning-Projects) — **Unconfirmed** · Original listing
+- [Papers With Code](https://paperswithcode.com/) — **Unconfirmed** · Original listing
+
+<a id="topic-5"></a>
+
+## Foundations & general resources
+
+### Websites & documentation
+
+- [scikit-learn user guide](https://scikit-learn.org/stable/user_guide.html) — **Free learning** · Publisher reviewed — Machine learning library user guide.
+
+## Practical project
+
+Train a baseline model and report held-out performance.
+
+## Learning advice
+
+Choose one introductory resource, one practice resource, and one reference. Apply what you learn, document your results, and check resource costs and requirements before enrolling.

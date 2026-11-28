@@ -1,96 +1,90 @@
-# 🌐 TOHKHHUI — System Thinking for Long-Term Tech Growth
+# Systems thinking — Resource Library
 
-> **"Don't just learn tech — build your system."**
+[Learning Hub](../../README.md) · [Web library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Original list (archive)](../../archive/v2-original-resources/system-thinking.md) · [Audit](../../RESOURCE-AUDIT.md)
 
----
+Practice reflection, mental models and learning design.
 
-## 📌 Why System Thinking Matters
+**16 distinct links · 6 subtopics · 2 publisher-reviewed resources.**
 
-In tech careers, short-term knowledge becomes outdated fast.  
-But system thinking helps you build:
+This library follows the original domain → subtopic → format organization. Publisher-reviewed items have an access qualification; other listings are not verified free. Commercial, preview-only and limited-access links are retained separately within each section. No paid books are redistributed.
 
-- Deep mental models
-- Flexible problem-solving skills
-- Career-long adaptability
-- Stronger critical thinking
-- Tech evolution anticipation
+## Topic index
 
----
+- [Free Core Books & Resources](#topic-1)
+- [Free Video Resources](#topic-2)
+- [Foundations & general resources](#topic-3)
+- [Systems thinking](#topic-4)
+- [Learning science](#topic-5)
+- [Mental models & decision-making](#topic-6)
 
-## 🚀 Key Topics Covered
+<a id="topic-1"></a>
 
-- How to learn for 10+ years
-- Avoiding tutorial hell
-- Compound skill stacking
-- Decision-making models
-- Learning how to learn
-- Context-switching across domains
-- Deep work & mental energy management
-- Building your personal knowledge management (PKM)
+## Free Core Books & Resources
 
----
+### Books
 
-## 📚 Free Core Books & Resources
+- [How to Read a Book by Mortimer Adler (learning how to read deeply)](https://archive.org/details/HowToReadABook) — **Unconfirmed** · Original listing
+- [Mental Models for Software Engineers](https://github.com/davidleonardi/mental-models) — **Unconfirmed** · Original listing
+- [The Almanack of Naval Ravikant (Free PDF)](https://navalmanack.com/) — **Unconfirmed** · Original listing
+- [The Personal MBA by Josh Kaufman (mental models for everything)](https://personalmba.com/) — **Unconfirmed** · Original listing
+- [Ultralearning by Scott H. Young (master learning faster)](https://www.scotthyoung.com/blog/ultralearning/) — **Unconfirmed** · Original listing
 
-- [The Personal MBA by Josh Kaufman (mental models for everything)](https://personalmba.com/)
-- [Ultralearning by Scott H. Young (master learning faster)](https://www.scotthyoung.com/blog/ultralearning/)
-- [How to Read a Book by Mortimer Adler (learning how to read deeply)](https://archive.org/details/HowToReadABook)
-- [Mental Models for Software Engineers](https://github.com/davidleonardi/mental-models)
-- [Naval's Almanack](https://navalmanack.com/)
+<a id="topic-2"></a>
 
----
+## Free Video Resources
 
-## 🎓 Free Video Resources
+### YouTube & video
 
-- [Ali Abdaal — How to Learn Anything Fast](https://www.youtube.com/watch?v=CEkO2RZxrP4)
-- [Scott Young — Ultralearning Masterclass (YouTube)](https://www.youtube.com/watch?v=VXnSE0ShPNk)
-- [Cal Newport — Deep Work Explained](https://www.youtube.com/watch?v=8d5QEWd9wQo)
-- [The Coding Career Handbook (Shawn Wang interviews)](https://www.youtube.com/watch?v=Zd1QTX2Zs1g)
+- [Ali Abdaal — How to Learn Anything Fast](https://www.youtube.com/watch?v=CEkO2RZxrP4) — **Unconfirmed** · Original listing
+- [Cal Newport — Deep Work Explained](https://www.youtube.com/watch?v=8d5QEWd9wQo) — **Unconfirmed** · Original listing
+- [Scott Young — Ultralearning Masterclass (YouTube)](https://www.youtube.com/watch?v=VXnSE0ShPNk) — **Unconfirmed** · Original listing
+- [The Coding Career Handbook (Shawn Wang interviews)](https://www.youtube.com/watch?v=Zd1QTX2Zs1g) — **Unconfirmed** · Original listing
 
----
+<a id="topic-3"></a>
 
-## 🛠 Frameworks to Apply
+## Foundations & general resources
 
-| Technique | Summary |
-| --------- | ------- |
-| ✅ Spaced Repetition | Review knowledge over time |
-| ✅ Interleaving | Mix multiple topics together |
-| ✅ Feynman Technique | Teach to understand |
-| ✅ Active Recall | Practice retrieval instead of passive reading |
-| ✅ Slow Learning | Go deep, not fast |
-| ✅ Metacognition | Always reflect on how you're learning |
+### Courses
 
----
+- [OpenLearn](https://www.open.edu/openlearn/) — **Free learning; course terms vary** · Publisher reviewed — Open University learning collection.
+- [Learning How to Learn resources](https://www.coursera.org/learn/learning-how-to-learn) — **Unconfirmed** · New candidate
 
-## 🔥 Mental Model Stack
+<a id="topic-4"></a>
 
-- Systems Thinking
-- Feedback Loops
-- Inversion
-- First Principles
-- Opportunity Cost
-- Probabilistic Thinking
-- Second-Order Effects
-- Margin of Safety
-- Compound Interest
+## Systems thinking
 
----
+### Books
 
-## 🧠 Career Mastery Truth:
+- [Systems thinking open resource directory](https://www.systems-thinking.org/) — **Unconfirmed** · New candidate
 
-> **"The best programmers aren't the ones who learned the most languages — they're the ones who built the deepest thinking systems."**
+### Courses
 
----
+- [OpenLearn Systems Thinking Hub](https://www.open.edu/openlearn/systems-thinking-hub) — **Free course selection; optional credentials vary** · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
 
-## 💡 Final Thought
+<a id="topic-5"></a>
 
-Build your tech career like you're investing:  
-- Play long games.  
-- Build strong habits.  
-- Think in systems.  
-- Don't chase hype — build durable skills.
+## Learning science
 
----
+### Websites & documentation
 
-🚀 Welcome to TOHKHHUI LearnHub:  
-**Where you build not just skills — but systems for life.**
+- [Learning Scientists](https://www.learningscientists.org/) — **Unconfirmed** · New candidate
+
+### YouTube & video
+
+- [Learning Scientists videos](https://www.youtube.com/@TheLearningScientists) — **Unconfirmed** · New candidate
+
+<a id="topic-6"></a>
+
+## Mental models & decision-making
+
+### Practice & projects
+
+- [Nicky Case interactive systems simulations](https://ncase.me/) — **Unconfirmed** · New candidate
+
+## Practical project
+
+Map feedback loops in a real learning or work process.
+
+## Learning advice
+
+Choose one introductory resource, one practice resource, and one reference. Apply what you learn, document your results, and check resource costs and requirements before enrolling.

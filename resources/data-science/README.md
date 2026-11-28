@@ -1,181 +1,256 @@
-# 📂 Data Science Resources
+# Data science — Resource Library
 
-A highly curated, fully structured, fully free resource list for Data Science — including statistics, data analysis, visualization, SQL, machine learning, communication, and real-world projects.
+[Learning Hub](../../README.md) · [Web library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Original list (archive)](../../archive/v2-original-resources/data-science.md) · [Audit](../../RESOURCE-AUDIT.md)
 
----
+Explore statistics, data preparation and visualization.
 
-## 🚀 Data Science Fundamentals
+**69 distinct links · 7 subtopics · 6 publisher-reviewed resources.**
 
-### 📚 Books
+This library follows the original domain → subtopic → format organization. Publisher-reviewed items have an access qualification; other listings are not verified free. Commercial, preview-only and limited-access links are retained separately within each section. No paid books are redistributed.
 
-- [Python Data Science Handbook by Jake VanderPlas (Free Online Version)](https://jakevdp.github.io/PythonDataScienceHandbook/)
-- [Practical Statistics for Data Scientists (Free Early Versions)](https://www.oreilly.com/library/view/practical-statistics-for/9781492072935/)
-- [An Introduction to Statistical Learning (ISLR)](https://www.statlearning.com/)
+## Topic index
 
-### 🌐 Web Courses
+- [SQL for Data Science](#topic-1)
+- [Data Science Fundamentals](#topic-2)
+- [Statistics & Probability for Data Science](#topic-3)
+- [Real Projects & Portfolios](#topic-4)
+- [Data Visualization](#topic-5)
+- [Data Manipulation & Analysis (Pandas, NumPy)](#topic-6)
+- [Foundations & general resources](#topic-7)
 
-- [IBM Data Science Professional Certificate (Coursera — Free Audit)](https://www.coursera.org/professional-certificates/ibm-data-science)
-- [Harvard’s Data Science Professional Certificate (edX — Free Audit)](https://pll.harvard.edu/professional-certificate/data-science)
-- [Google Data Analytics Professional Certificate (Coursera — Free Audit)](https://www.coursera.org/professional-certificates/google-data-analytics)
+<a id="topic-1"></a>
 
-### 🎥 YouTube Channels
+## SQL for Data Science
 
-- [Krish Naik (Data Science Full Stack)](https://www.youtube.com/c/KrishNaik)
-- [Ken Jee (Career + Real Projects)](https://www.youtube.com/c/KenJee1)
-- [Data School](https://www.youtube.com/c/DataSchool)
-- [StatQuest (Statistics Made Simple)](https://www.youtube.com/user/joshstarmer)
-- [freeCodeCamp Data Science Full Course](https://www.youtube.com/watch?v=ua-CiDNNj30)
+### Books
 
-### 🔧 Extra Resources
 
-- [Awesome Data Science Repo](https://github.com/academic/awesome-datascience)
-- [KDNuggets](https://www.kdnuggets.com/)
-- [Towards Data Science Blog](https://towardsdatascience.com/)
+<details><summary>Commercial, preview or conditional access (1)</summary>
 
----
+- [SQL for Data Scientists (Free sample chapters widely shared)](https://www.wiley.com/en-us/SQL+for+Data+Scientists-p-9781119669365) — **Commercial / preview** · Original listing
 
-## 🚀 Data Manipulation & Analysis (Pandas, NumPy)
+</details>
 
-### 📚 Books
+### Courses
 
-- [Python for Data Analysis (Wes McKinney — Author of Pandas)](https://wesmckinney.com/book/)
-- [NumPy Beginner's Guide](https://numpy.org/doc/stable/user/absolute_beginners.html)
+- [Kaggle SQL Course](https://www.kaggle.com/learn/intro-to-sql) — **Unconfirmed** · Original listing
+- [SQL Tutorial (Mode)](https://mode.com/sql-tutorial/) — **Unconfirmed** · Original listing
 
-### 🌐 Web Courses
+<details><summary>Commercial, preview or conditional access (1)</summary>
 
-- [Data Analysis with Python - FreeCodeCamp](https://www.freecodecamp.org/learn/data-analysis-with-python/)
-- [Pandas Documentation Tutorials](https://pandas.pydata.org/docs/getting_started/index.html)
-- [NumPy QuickStart](https://numpy.org/doc/stable/user/quickstart.html)
+- [SQL for Data Science (Coursera - Free Audit)](https://www.coursera.org/learn/sql-for-data-science) — **Limited / conditional** · Original listing
 
-### 🎥 YouTube Channels
+</details>
 
-- [Corey Schafer Pandas](https://www.youtube.com/watch?v=vmEHCJofslg)
-- [Keith Galli Pandas Projects](https://www.youtube.com/c/KeithGalli)
-- [Alex The Analyst (Full Data Analyst Playlist)](https://www.youtube.com/c/AlexTheAnalyst)
-- [Luke Barousse (Real-world projects)](https://www.youtube.com/c/LukeBarousse)
-- [Data Professor Pandas](https://www.youtube.com/c/DataProfessor)
+### YouTube & video
 
-### 🔧 Extra Resources
+- [Data School](https://www.youtube.com/c/DataSchool) — **Unconfirmed** · Original listing
+- [FreeCodeCamp SQL Full Course](https://www.youtube.com/watch?v=HXV3zeQKqGY) — **Unconfirmed** · Original listing
+- [Ken Jee SQL Interview Series](https://www.youtube.com/playlist?list=PL2zq7klxX5ASFejJj80ob9ZAnBHdz5O1t) — **Unconfirmed** · Original listing
+- [Luke Barousse (Real-world projects)](https://www.youtube.com/c/LukeBarousse) — **Unconfirmed** · Original listing
+- [Mosh SQL](https://www.youtube.com/watch?v=7S_tz1z_5bA) — **Unconfirmed** · Original listing
 
-- [Kaggle Pandas Course](https://www.kaggle.com/learn/pandas)
-- [NumPy Cheat Sheet](https://cheatography.com/rainnerlins/cheat-sheets/numpy/)
+### Practice & projects
 
----
+- [SQLZoo](https://sqlzoo.net/) — **Unconfirmed** · Original listing
 
-## 🚀 Statistics & Probability for Data Science
+### Communities & extra resources
 
-### 📚 Books
+- [SQLBolt](https://sqlbolt.com/) — **Free learning** · Publisher reviewed — SQL exercises in the browser.
+- [SQLZoo](https://sqlzoo.net/) — **Unconfirmed** · Original listing
 
-- [Practical Statistics for Data Scientists (Free version shared above)](https://www.oreilly.com/library/view/practical-statistics-for/9781492072935/)
-- [Think Stats (Free Book)](https://greenteapress.com/wp/think-stats-2e/)
-- [OpenIntro Statistics (Free Textbook)](https://www.openintro.org/book/os/)
+<a id="topic-2"></a>
 
-### 🌐 Web Courses
+## Data Science Fundamentals
 
-- [Harvard Introduction to Statistics (edX)](https://pll.harvard.edu/course/statistics-and-r?delta=0)
-- [Khan Academy Probability & Statistics](https://www.khanacademy.org/math/statistics-probability)
-- [StatQuest Official Website](https://statquest.org/video-index/)
+### Books
 
-### 🎥 YouTube Channels
+- [Introduction to Statistical Learning](https://www.statlearning.com/) — **Free learning; optional paid edition** · Publisher reviewed — Downloadable statistical learning books.
+- [Python Data Science Handbook by Jake VanderPlas (Free Online Version)](https://jakevdp.github.io/PythonDataScienceHandbook/) — **Unconfirmed** · Original listing
 
-- [StatQuest Complete Statistics](https://www.youtube.com/user/joshstarmer)
-- [3Blue1Brown (Essence of Statistics & Probability)](https://www.youtube.com/c/3blue1brown)
-- [CrashCourse Statistics](https://www.youtube.com/playlist?list=PL8dPuuaLjXtOfse2ncvffeelTrqvhrz8H)
-- [Brandon Foltz Statistics](https://www.youtube.com/user/BCFoltz)
-- [Zach Star (Applied Statistics)](https://www.youtube.com/c/ZachStar)
+<details><summary>Commercial, preview or conditional access (1)</summary>
 
-### 🔧 Extra Resources
+- [Practical Statistics for Data Scientists (Free Early Versions)](https://www.oreilly.com/library/view/practical-statistics-for/9781492072935/) — **Commercial / preview** · Original listing
 
-- [Probability Cheatsheet](https://github.com/wzchen/probability_cheatsheet)
+</details>
 
----
+### Courses
 
-## 🚀 Data Visualization
 
-### 📚 Books
+<details><summary>Commercial, preview or conditional access (3)</summary>
 
-- [Storytelling with Data (Free resources online)](https://www.storytellingwithdata.com/)
-- [Fundamentals of Data Visualization (Free)](https://clauswilke.com/dataviz/)
+- [Google Data Analytics Professional Certificate (Coursera — Free Audit)](https://www.coursera.org/professional-certificates/google-data-analytics) — **Limited / conditional** · Original listing
+- [Harvard’s Data Science Professional Certificate (edX — Free Audit)](https://pll.harvard.edu/professional-certificate/data-science) — **Limited / conditional** · Original listing
+- [IBM Data Science Professional Certificate (Coursera — Free Audit)](https://www.coursera.org/professional-certificates/ibm-data-science) — **Limited / conditional** · Original listing
 
-### 🌐 Web Courses
+</details>
 
-- [Data Visualization with Python - FreeCodeCamp](https://www.freecodecamp.org/learn/data-analysis-with-python/data-visualization/)
-- [Tableau Free Training](https://www.tableau.com/learn/training/20212)
+### YouTube & video
 
-### 🎥 YouTube Channels
+- [Data School](https://www.youtube.com/c/DataSchool) — **Unconfirmed** · Original listing
+- [freeCodeCamp Data Science Full Course](https://www.youtube.com/watch?v=ua-CiDNNj30) — **Unconfirmed** · Original listing
+- [Ken Jee (Career + Real Projects)](https://www.youtube.com/c/KenJee1) — **Unconfirmed** · Original listing
+- [Krish Naik (ML Engineering)](https://www.youtube.com/c/KrishNaik) — **Unconfirmed** · Original listing
+- [StatQuest with Josh Starmer](https://www.youtube.com/user/joshstarmer) — **Unconfirmed** · Original listing
 
-- [Alex The Analyst (Full Tableau Series)](https://www.youtube.com/c/AlexTheAnalyst)
-- [Storytelling With Data YouTube](https://www.youtube.com/c/storytellingwithdata)
-- [Ken Jee Visualization Series](https://www.youtube.com/c/KenJee1)
-- [Luke Barousse Dashboards](https://www.youtube.com/c/LukeBarousse)
-- [Data School Visualization](https://www.youtube.com/c/DataSchool)
+### Communities & extra resources
 
-### 🔧 Extra Resources
+- [Awesome Data Science Repo](https://github.com/academic/awesome-datascience) — **Unconfirmed** · Original listing
+- [KDNuggets](https://www.kdnuggets.com/) — **Unconfirmed** · Original listing
+- [Towards Data Science Blog](https://towardsdatascience.com/) — **Unconfirmed** · Original listing
 
-- [Seaborn (Python Viz)](https://seaborn.pydata.org/)
-- [Matplotlib (Python Viz)](https://matplotlib.org/)
-- [PowerBI Free Resources](https://docs.microsoft.com/en-us/power-bi/guided-learning/)
+<a id="topic-3"></a>
 
----
+## Statistics & Probability for Data Science
 
-## 🚀 SQL for Data Science
+### Books
 
-### 📚 Books
+- [OpenIntro Statistics](https://www.openintro.org/book/os/) — **Free learning; optional paid edition** · Publisher reviewed — Introductory statistics and supporting resources.
+- [OpenStax Introductory Statistics 2e](https://openstax.org/books/introductory-statistics-2e/pages/preface) — **Free web and PDF; print optional** · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [Think Stats (Free Book)](https://greenteapress.com/wp/think-stats-2e/) — **Unconfirmed** · Original listing
 
-- [SQL for Data Scientists (Free sample chapters widely shared)](https://www.wiley.com/en-us/SQL+for+Data+Scientists-p-9781119669365)
+<details><summary>Commercial, preview or conditional access (1)</summary>
 
-### 🌐 Web Courses
+- [Practical Statistics for Data Scientists (Free Early Versions)](https://www.oreilly.com/library/view/practical-statistics-for/9781492072935/) — **Commercial / preview** · Original listing
 
-- [SQL for Data Science (Coursera - Free Audit)](https://www.coursera.org/learn/sql-for-data-science)
-- [Kaggle SQL Course](https://www.kaggle.com/learn/intro-to-sql)
-- [Mode Analytics SQL Tutorial](https://mode.com/sql-tutorial/)
+</details>
 
-### 🎥 YouTube Channels
+### Courses
 
-- [Alex The Analyst SQL Series](https://www.youtube.com/watch?v=HXV3zeQKqGY)
-- [Programming With Mosh SQL](https://www.youtube.com/watch?v=7S_tz1z_5bA)
-- [Ken Jee SQL Interview Series](https://www.youtube.com/playlist?list=PL2zq7klxX5ASFejJj80ob9ZAnBHdz5O1t)
-- [Data School SQL](https://www.youtube.com/c/DataSchool)
-- [Luke Barousse SQL Bootcamp](https://www.youtube.com/c/LukeBarousse)
+- [Harvard Introduction to Statistics (edX)](https://pll.harvard.edu/course/statistics-and-r?delta=0) — **Unconfirmed** · Original listing
+- [Khan Academy Probability & Statistics](https://www.khanacademy.org/math/statistics-probability) — **Unconfirmed** · Original listing
+- [StatQuest Official Website](https://statquest.org/video-index/) — **Unconfirmed** · Original listing
 
-### 🔧 Extra Resources
+### YouTube & video
 
-- [SQLBolt (Interactive SQL Tutorial)](https://sqlbolt.com/)
-- [SQLZOO](https://sqlzoo.net/)
+- [3Blue1Brown Math](https://www.youtube.com/c/3blue1brown) — **Unconfirmed** · Original listing
+- [Brandon Foltz Statistics](https://www.youtube.com/user/BCFoltz) — **Unconfirmed** · Original listing
+- [CrashCourse Statistics](https://www.youtube.com/playlist?list=PL8dPuuaLjXtOfse2ncvffeelTrqvhrz8H) — **Unconfirmed** · Original listing
+- [StatQuest with Josh Starmer](https://www.youtube.com/user/joshstarmer) — **Unconfirmed** · Original listing
+- [Zach Star (ML Math Simplified)](https://www.youtube.com/c/ZachStar) — **Unconfirmed** · Original listing
 
----
+### Communities & extra resources
 
-## 🚀 Real Projects & Portfolios
+- [Probability Cheatsheet](https://github.com/wzchen/probability_cheatsheet) — **Unconfirmed** · Original listing
 
-### 📚 Books
+<a id="topic-4"></a>
 
-- [Building Data Science Teams (Free eBook - O'Reilly)](https://www.oreilly.com/radar/building-data-science-teams/)
+## Real Projects & Portfolios
 
-### 🌐 Web Courses
+### Books
 
-- [Kaggle Competitions](https://www.kaggle.com/competitions)
-- [DataCamp Projects (Free Projects Available)](https://www.datacamp.com/projects)
 
-### 🎥 YouTube Channels
+<details><summary>Commercial, preview or conditional access (1)</summary>
 
-- [Ken Jee Project Portfolio Guide](https://www.youtube.com/watch?v=OqUvjZkTfKg)
-- [Krish Naik Real Projects](https://www.youtube.com/c/KrishNaik)
-- [Luke Barousse Projects](https://www.youtube.com/c/LukeBarousse)
-- [Data Professor Projects](https://www.youtube.com/c/DataProfessor)
-- [Data Science Dojo](https://www.youtube.com/c/DataScienceDojo)
+- [Building Data Science Teams (Free eBook - O'Reilly)](https://www.oreilly.com/radar/building-data-science-teams/) — **Commercial / preview** · Original listing
 
-### 🔧 Extra Resources
+</details>
 
-- [Awesome Data Science Portfolio Guide](https://github.com/academic/awesome-datascience#career)
-- [Kaggle Datasets](https://www.kaggle.com/datasets)
-- [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/index.php)
+### Courses
 
----
+- [DataCamp Projects (Free Projects Available)](https://www.datacamp.com/projects) — **Unconfirmed** · Original listing
+- [Kaggle Competitions](https://www.kaggle.com/competitions) — **Unconfirmed** · Original listing
 
-> 📊 “Data doesn’t speak. You give it a voice.”  
-> — TOHKHHUI LearnHub
+### YouTube & video
 
-🚀 Master the math. Respect the data. Tell clear, honest stories.  
-Data Science is not just analysis — it's powerful communication.
+- [Data Professor Pandas](https://www.youtube.com/c/DataProfessor) — **Unconfirmed** · Original listing
+- [Data Science Dojo](https://www.youtube.com/c/DataScienceDojo) — **Unconfirmed** · Original listing
+- [Ken Jee Project Portfolio Guide](https://www.youtube.com/watch?v=OqUvjZkTfKg) — **Unconfirmed** · Original listing
+- [Krish Naik (ML Engineering)](https://www.youtube.com/c/KrishNaik) — **Unconfirmed** · Original listing
+- [Luke Barousse (Real-world projects)](https://www.youtube.com/c/LukeBarousse) — **Unconfirmed** · Original listing
 
----
+### Practice & projects
+
+- [UCI Machine Learning Repository](https://archive.ics.uci.edu/) — **Unconfirmed** · New candidate
+- [World Bank Open Data](https://data.worldbank.org/) — **Unconfirmed** · New candidate
+
+### Communities & extra resources
+
+- [Awesome Data Science Portfolio Guide](https://github.com/academic/awesome-datascience#career) — **Unconfirmed** · Original listing
+- [Kaggle Datasets](https://www.kaggle.com/datasets) — **Unconfirmed** · Original listing
+- [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/index.php) — **Unconfirmed** · Original listing
+
+<a id="topic-5"></a>
+
+## Data Visualization
+
+### Books
+
+- [Fundamentals of Data Visualization (Free)](https://clauswilke.com/dataviz/) — **Unconfirmed** · Original listing
+- [Storytelling with Data (Free resources online)](https://www.storytellingwithdata.com/) — **Unconfirmed** · Original listing
+
+### Websites & documentation
+
+- [Matplotlib tutorials](https://matplotlib.org/stable/tutorials/index.html) — **Unconfirmed** · New candidate
+
+### Courses
+
+- [Data Visualization with Python - FreeCodeCamp](https://www.freecodecamp.org/learn/data-analysis-with-python/data-visualization/) — **Unconfirmed** · Original listing
+- [Tableau Free Training](https://www.tableau.com/learn/training/20212) — **Unconfirmed** · Original listing
+
+### YouTube & video
+
+- [Alex The Analyst (Full Data Analyst Playlist)](https://www.youtube.com/c/AlexTheAnalyst) — **Unconfirmed** · Original listing
+- [Data School](https://www.youtube.com/c/DataSchool) — **Unconfirmed** · Original listing
+- [Ken Jee (Career + Real Projects)](https://www.youtube.com/c/KenJee1) — **Unconfirmed** · Original listing
+- [Luke Barousse (Real-world projects)](https://www.youtube.com/c/LukeBarousse) — **Unconfirmed** · Original listing
+- [Storytelling With Data YouTube](https://www.youtube.com/c/storytellingwithdata) — **Unconfirmed** · Original listing
+
+### Communities & extra resources
+
+- [Matplotlib (Python Viz)](https://matplotlib.org/) — **Unconfirmed** · Original listing
+- [PowerBI Free Resources](https://docs.microsoft.com/en-us/power-bi/guided-learning/) — **Unconfirmed** · Original listing
+- [Seaborn (Python Viz)](https://seaborn.pydata.org/) — **Unconfirmed** · Original listing
+
+<a id="topic-6"></a>
+
+## Data Manipulation & Analysis (Pandas, NumPy)
+
+### Books
+
+- [NumPy Beginner's Guide](https://numpy.org/doc/stable/user/absolute_beginners.html) — **Unconfirmed** · Original listing
+- [Python for Data Analysis (Wes McKinney — Author of Pandas)](https://wesmckinney.com/book/) — **Unconfirmed** · Original listing
+
+### Websites & documentation
+
+- [Polars user guide](https://docs.pola.rs/user-guide/) — **Unconfirmed** · New candidate
+
+### Courses
+
+- [pandas getting started](https://pandas.pydata.org/docs/getting_started/index.html) — **Free learning** · Publisher reviewed — Tabular data tutorials.
+- [Data Analysis with Python - FreeCodeCamp](https://www.freecodecamp.org/learn/data-analysis-with-python/) — **Unconfirmed** · Original listing
+- [NumPy QuickStart](https://numpy.org/doc/stable/user/quickstart.html) — **Unconfirmed** · Original listing
+
+### YouTube & video
+
+- [Alex The Analyst (Full Data Analyst Playlist)](https://www.youtube.com/c/AlexTheAnalyst) — **Unconfirmed** · Original listing
+- [Corey Schafer Pandas](https://www.youtube.com/watch?v=vmEHCJofslg) — **Unconfirmed** · Original listing
+- [Data Professor Pandas](https://www.youtube.com/c/DataProfessor) — **Unconfirmed** · Original listing
+- [Keith Galli Pandas Projects](https://www.youtube.com/c/KeithGalli) — **Unconfirmed** · Original listing
+- [Luke Barousse (Real-world projects)](https://www.youtube.com/c/LukeBarousse) — **Unconfirmed** · Original listing
+
+### Communities & extra resources
+
+- [Kaggle Pandas Course](https://www.kaggle.com/learn/pandas) — **Unconfirmed** · Original listing
+- [NumPy Cheat Sheet](https://cheatography.com/rainnerlins/cheat-sheets/numpy/) — **Unconfirmed** · Original listing
+
+<a id="topic-7"></a>
+
+## Foundations & general resources
+
+### Books
+
+- [R for Data Science](https://r4ds.hadley.nz/) — **Free learning; optional paid edition** · Publisher reviewed — Online R data science book.
+
+### Websites & documentation
+
+- [NumPy learning](https://numpy.org/learn/) — **Unconfirmed** · New candidate
+- [Our World in Data](https://ourworldindata.org/) — **Unconfirmed** · New candidate
+
+## Practical project
+
+Analyze a public dataset and explain limitations.
+
+## Learning advice
+
+Choose one introductory resource, one practice resource, and one reference. Apply what you learn, document your results, and check resource costs and requirements before enrolling.
