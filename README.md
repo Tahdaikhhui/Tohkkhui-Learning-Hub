@@ -73,15 +73,20 @@ flowchart LR
 
 Choose one meaningful outcome. Study actively, recall what you learned without notes, build something, and test whether it works. Return to difficult concepts through spaced review. Progress is not measured solely by the number of courses collected or videos watched.
 
-## 06 / The meaning of the wolf
+## 06 / The roots and spirit of TOHKHHUI
 
 <img src="assets/wolf-mark.svg" width="108" alt="Geometric network wolf emblem" align="right">
 
-The name TOHKHHUI evokes a wild dog or wolf, as described by the creator. The emblem is a metaphor for self-reliance and connection. Its animation begins with one particle, forms relationships, and emerges as a coherent whole.
+TOHKHHUI takes its name from the Marma language of the Indigenous Marma community in the Chittagong Hill Tracts of Bangladesh. As explained by the creator, the word refers to a wild dog or hyena.
+
+The name honours those who pursue education amid hardship, limited resources and even opposition. As a wild creature searches for sustenance, an independent learner seeks knowledge with determination, adaptability and patience. The pursuit is not about domination: it is about understanding, dignity and the freedom to shape one's own life.
 
 **Curiosity → Connection → Understanding → Independence**
 
-The metaphor is about education: isolated information becomes useful knowledge through relationships, critical inquiry and practice. It is not a claim about animal behavior or a linguistic translation.
+The geometric wolf emblem and particle animation are visual interpretations of this philosophy, rather than a literal translation or a depiction of a particular animal species. The deeper purpose is to turn personal struggle into shared opportunity, making education more accessible for those who follow.
+
+[Read the complete philosophy](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/about.html)
+
 
 ## 07 / Built for independent learners
 
