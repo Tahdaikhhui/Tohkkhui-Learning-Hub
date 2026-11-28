@@ -1,0 +1,19 @@
+name: Video language policy
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/catalog.json'
+      - 'tools/validate_video_policy.py'
+      - '.github/workflows/video-language-policy.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/validate_video_policy.py
