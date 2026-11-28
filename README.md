@@ -2,15 +2,23 @@
 
 <img src="assets/tohkkhui-network.svg" alt="TOHKHHUI — Open Tech Learning Ecosystem" width="100%">
 
-### Knowledge without boundaries.
+### One spark. A world of connections.
 
-**Learn independently. Build with understanding. Grow continuously.**
+**Curiosity → Connection → Understanding → Independence**
 
 [**ENTER THE LEARNING HUB**](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Self-Learning Studio](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#study-studio) · [Contribute](CONTRIBUTING.md)
 
 </div>
 
 ---
+
+## The meaning behind TOHKHHUI
+
+The name evokes the wild dog or wolf, as described by the creator. The wolf is used here as a metaphor for self-reliance and cooperation — not a claim about animal behavior or a linguistic translation. The emblem is constructed from interconnected geometric nodes: one particle becomes a network; the network becomes a recognizable whole. In the same way, a question becomes understanding when ideas are connected, tested and applied.
+
+**Knowledge is not merely accumulated. It is connected, questioned, and transformed into capability.**
+
+The animated banner follows four stages: curiosity, connection, understanding and independence. The website uses the same original vector geometry, an accessible motion preference, and a static wolf emblem for small screens and the favicon.
 
 ## The ecosystem at a glance
 
@@ -66,7 +74,7 @@ flowchart LR
 
 ## Learning command center
 
-The website now includes a responsive animated knowledge network, a persistent motion toggle, mobile navigation, global search, one-click format filters, a YouTube-only filter, recently opened resources, continue-learning shortcuts, local completion metrics, and a dated review planner. Animation pauses outside the hero viewport and when the document is hidden; reduced-motion preferences are respected.
+The website now includes a responsive particle-to-wolf animation with kinetic philosophical typography, a persistent motion toggle, mobile navigation, global search, one-click format filters, a YouTube-only filter, recently opened resources, continue-learning shortcuts, local completion metrics, and a dated review planner. Animation pauses outside the hero viewport and when the document is hidden; reduced-motion preferences are respected.
 
 ## Self-Learning Studio
 
