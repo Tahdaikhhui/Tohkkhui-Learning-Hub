@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=web-development#library) · [Curriculum](../../CURRICULUM.md)
 
-**32 distinct links · 34 populated subdomains**
+**39 distinct URLs · 34 populated subdomains**
 
 ## HTML
 
@@ -10,12 +10,24 @@
 
 - [MDN HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
 
+### Practice
+
+- [W3Schools HTML Tutorial](https://www.w3schools.com/html/)
+
+### Course
+
+- [web.dev Learn Forms](https://web.dev/learn/forms)
+
 ## CSS
 
 ### Documentation
 
 - [MDN CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 - [MDN Fundamental Text and Font Styling](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Fundamentals)
+
+### Course
+
+- [web.dev Learn CSS](https://web.dev/learn/css)
 
 ## JavaScript
 
@@ -29,11 +41,19 @@
 
 - [MDN Responsive Web Design](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design)
 
+### Course
+
+- [web.dev Learn Images](https://web.dev/learn/images)
+
 ## Accessibility
 
 ### Documentation
 
 - [W3C WAI tutorials](https://www.w3.org/WAI/tutorials/)
+
+### Course
+
+- [MDN Accessibility](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility)
 
 ## Frontend engineering
 
@@ -159,11 +179,19 @@
 
 - [MDN Progressive Web Apps](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps)
 
+### Course
+
+- [web.dev Learn PWA](https://web.dev/learn/pwa)
+
 ## Web performance
 
 ### Documentation
 
 - [MDN Web Performance](https://developer.mozilla.org/en-US/docs/Web/Performance)
+
+### Course
+
+- [web.dev Learn Performance](https://web.dev/learn/performance)
 
 ## Browser internals
 

@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=interview-prep#library) · [Curriculum](../../CURRICULUM.md)
 
-**19 distinct links · 19 populated subdomains**
+**21 distinct URLs · 19 populated subdomains**
 
 ## Technical interview preparation
 
@@ -23,6 +23,7 @@
 ### Practice
 
 - [VisuAlgo](https://visualgo.net/en)
+- [Red Blob Games — A* Search](https://www.redblobgames.com/pathfinding/a-star/introduction.html)
 
 ## Coding interview practice
 
@@ -44,6 +45,10 @@
 ### Documentation
 
 - [UC Berkeley Interview Process Overview](https://www.career.berkeley.edu/prepare-for-success/interviewing/)
+
+### Research & essays
+
+- [Indeed Career Guide — Interviewing](https://www.indeed.com/career-advice/interviewing)
 
 ## Communication skills
 

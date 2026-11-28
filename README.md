@@ -16,7 +16,7 @@
 
 | Learning domains | Free learning entry pages | Historical resource URLs | Self-learning studio |
 |:---:|:---:|:---:|:---:|
-| **15** | **328** | **2,764** | **Interactive** |
+| **15** | **375** | **2,764** | **Interactive** |
 
 TOHKHHUI is an independent open-learning ecosystem that connects foundational knowledge, hands-on technology, creative practice and lifelong learning. It is designed for the self-taught learner, not just the classroom.
 

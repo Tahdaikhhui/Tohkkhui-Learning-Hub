@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=ai#library) · [Curriculum](../../CURRICULUM.md)
 
-**25 distinct links · 27 populated subdomains**
+**29 distinct URLs · 27 populated subdomains**
 
 ## AI foundations
 
@@ -24,6 +24,10 @@
 ### Course
 
 - [Harvard CS50 Artificial Intelligence](https://cs50.harvard.edu/ai/)
+
+### Practice
+
+- [Red Blob Games — A* Search](https://www.redblobgames.com/pathfinding/a-star/introduction.html)
 
 ## Knowledge representation
 
@@ -79,6 +83,7 @@
 ### Course
 
 - [Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1)
+- [Microsoft Learn — Introduction to Generative AI and Agents](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/)
 
 ## Large language models
 
@@ -91,6 +96,10 @@
 ### Documentation
 
 - [Hugging Face Transformers](https://huggingface.co/docs/transformers/index)
+
+### Course lesson
+
+- [Hugging Face — Using Transformers](https://huggingface.co/learn/llm-course/chapter2/1)
 
 ## Multimodal AI
 
@@ -116,6 +125,10 @@
 
 - [Hugging Face Transformers](https://huggingface.co/docs/transformers/index)
 - [Aider](https://aider.chat/)
+
+### Course lesson
+
+- [Hugging Face — Fine-tuning a Pretrained Model](https://huggingface.co/learn/llm-course/chapter3/1)
 
 ## Model evaluation
 

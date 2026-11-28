@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=animation-vfx#library) · [Curriculum](../../CURRICULUM.md)
 
-**26 distinct links · 32 populated subdomains**
+**28 distinct URLs · 32 populated subdomains**
 
 ## Graphic design
 
@@ -25,6 +25,7 @@
 ### Course
 
 - [MIT Making Science and Engineering Pictures](https://ocw.mit.edu/courses/res-10-001-making-science-and-engineering-pictures-a-practical-guide-to-presenting-your-work-spring-2026/)
+- [web.dev Learn Images](https://web.dev/learn/images)
 
 ## Typography
 
@@ -140,6 +141,10 @@
 ### Book
 
 - [The Book of Shaders](https://thebookofshaders.com/)
+
+### Documentation
+
+- [p5.js Reference](https://p5js.org/reference/)
 
 ## WebGL
 

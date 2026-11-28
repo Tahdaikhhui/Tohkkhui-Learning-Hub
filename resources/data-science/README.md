@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=data-science#library) · [Curriculum](../../CURRICULUM.md)
 
-**29 distinct links · 29 populated subdomains**
+**31 distinct URLs · 29 populated subdomains**
 
 ## Python for data science
 
@@ -22,6 +22,7 @@
 
 - [OpenIntro Statistics](https://www.openintro.org/book/os/)
 - [Introduction to Modern Statistics](https://www.openintro.org/book/ims/)
+- [OpenStax Introductory Statistics 2e](https://openstax.org/books/introductory-statistics-2e/pages/preface)
 
 ### Practice
 
@@ -149,6 +150,10 @@
 ### Documentation
 
 - [Apache Spark Quick Start](https://spark.apache.org/docs/latest/quick-start.html)
+
+### Course lesson
+
+- [Hugging Face — Datasets Library](https://huggingface.co/learn/llm-course/chapter5/1)
 
 ## Open datasets
 

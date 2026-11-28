@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=tech-startup#library) · [Curriculum](../../CURRICULUM.md)
 
-**18 distinct links · 26 populated subdomains**
+**20 distinct URLs · 26 populated subdomains**
 
 ## Entrepreneurship foundations
 
@@ -38,6 +38,10 @@
 
 - [OpenStax Principles of Marketing](https://openstax.org/books/principles-marketing/pages/preface)
 
+### Book chapter
+
+- [OpenStax Entrepreneurship — Identifying Entrepreneurial Opportunity](https://openstax.org/books/entrepreneurship/pages/5-introduction)
+
 ## Customer discovery
 
 ### Course
@@ -50,6 +54,10 @@
 
 - [MIT Entrepreneurship Core Courses](https://ocw.mit.edu/course-lists/entrepreneurship-core-courses-5/)
 - [MIT Scaling Entrepreneurial Ventures](https://ocw.mit.edu/courses/15-392-scaling-entrepreneurial-ventures-spring-2026/)
+
+### Book chapter
+
+- [OpenStax Entrepreneurship — Chapter 9](https://openstax.org/books/entrepreneurship/pages/9-introduction)
 
 ## Lean startup methodology
 

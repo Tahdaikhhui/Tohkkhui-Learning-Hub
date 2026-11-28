@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=machine-learning#library) · [Curriculum](../../CURRICULUM.md)
 
-**33 distinct links · 27 populated subdomains**
+**35 distinct URLs · 27 populated subdomains**
 
 ## Mathematical foundations
 
@@ -21,6 +21,7 @@
 ### Book
 
 - [OpenIntro Statistics](https://www.openintro.org/book/os/)
+- [OpenStax Introductory Statistics 2e](https://openstax.org/books/introductory-statistics-2e/pages/preface)
 
 ## Linear algebra
 
@@ -135,6 +136,10 @@
 ### Course
 
 - [fast.ai Practical Deep Learning](https://course.fast.ai/)
+
+### Course lesson
+
+- [Hugging Face — Fine-tuning a Pretrained Model](https://huggingface.co/learn/llm-course/chapter3/1)
 
 ## Model evaluation
 

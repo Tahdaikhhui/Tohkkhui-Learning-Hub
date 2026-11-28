@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=cloud-devops#library) · [Curriculum](../../CURRICULUM.md)
 
-**24 distinct links · 30 populated subdomains**
+**30 distinct URLs · 30 populated subdomains**
 
 ## Linux
 
@@ -27,6 +27,11 @@
 ### Documentation
 
 - [AWS Documentation](https://docs.aws.amazon.com/)
+
+### Course
+
+- [Microsoft Learn — Describe Cloud Computing](https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/)
+- [Microsoft Learn — Cloud Service Types](https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/)
 
 ## AWS
 
@@ -76,6 +81,10 @@
 
 - [Terraform tutorials](https://developer.hashicorp.com/terraform/tutorials)
 
+### Course
+
+- [HashiCorp Terraform AWS Tutorials](https://developer.hashicorp.com/terraform/tutorials/aws-get-started)
+
 ## Ansible
 
 ### Documentation
@@ -105,6 +114,10 @@
 
 - [Prometheus first steps](https://prometheus.io/docs/introduction/first_steps/)
 
+### Book chapter
+
+- [Google SRE — Monitoring Distributed Systems](https://sre.google/sre-book/monitoring-distributed-systems/)
+
 ## Observability
 
 ### Documentation
@@ -116,6 +129,7 @@
 ### Book
 
 - [Google SRE books](https://sre.google/books/)
+- [Google Site Reliability Workbook](https://sre.google/workbook/table-of-contents/)
 
 ## Serverless computing
 
@@ -150,6 +164,10 @@
 ### Course
 
 - [MIT Performance Engineering of Software Systems](https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/)
+
+### Research & essays
+
+- [Brendan Gregg — USE Method](https://www.brendangregg.com/usemethod.html)
 
 ## Cost management
 

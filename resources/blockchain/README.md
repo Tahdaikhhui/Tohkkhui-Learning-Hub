@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=blockchain#library) · [Curriculum](../../CURRICULUM.md)
 
-**13 distinct links · 16 populated subdomains**
+**17 distinct URLs · 16 populated subdomains**
 
 ## Cryptographic foundations
 
@@ -27,12 +27,14 @@
 ### Documentation
 
 - [Ethereum developer documentation](https://ethereum.org/developers/docs/)
+- [Ethereum Transactions](https://ethereum.org/developers/docs/transactions/)
 
 ## Consensus mechanisms
 
 ### Documentation
 
 - [Ethereum consensus mechanisms](https://ethereum.org/developers/docs/consensus-mechanisms/)
+- [Ethereum Proof of Stake](https://ethereum.org/developers/docs/consensus-mechanisms/pos/)
 
 ## Solidity
 
@@ -45,6 +47,7 @@
 ### Documentation
 
 - [Solidity documentation](https://docs.soliditylang.org/en/latest/)
+- [Ethereum — Introduction to Smart Contracts](https://ethereum.org/developers/docs/smart-contracts/)
 
 ## Decentralized applications
 
@@ -88,6 +91,7 @@
 ### Documentation
 
 - [Ethereum Networks](https://ethereum.org/developers/docs/networks/)
+- [Ethereum Development Networks](https://ethereum.org/developers/docs/development-networks/)
 
 ## Ethereum foundations
 

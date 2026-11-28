@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=ai-agents#library) · [Curriculum](../../CURRICULUM.md)
 
-**20 distinct links · 27 populated subdomains**
+**23 distinct URLs · 27 populated subdomains**
 
 ## Agent architectures
 
@@ -141,6 +141,7 @@
 ### Course
 
 - [Hugging Face Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction)
+- [Microsoft Learn — Introduction to Developing AI Agents](https://learn.microsoft.com/en-us/training/modules/introduction-develop-ai-agents/)
 
 ## Agent research
 
@@ -153,6 +154,7 @@
 ### Documentation
 
 - [Model Context Protocol](https://modelcontextprotocol.io/docs/getting-started/intro)
+- [OpenCode Documentation](https://opencode.ai/docs/)
 
 ## Agent architecture
 
@@ -169,6 +171,10 @@
 ### Documentation
 
 - [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview)
+
+### Course lesson
+
+- [Hugging Face — Agentic Frameworks](https://huggingface.co/learn/agents-course/unit2/introduction)
 
 ---
 

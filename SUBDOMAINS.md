@@ -1,19 +1,19 @@
 # Curriculum directory
 
-15 domains · 408 topic headings · 408 populated. Cross-domain references are not counted as additional distinct URLs. A populated topic is not necessarily a complete curriculum.
+15 domains · 408 topic headings · all populated. Cross-domain references are not counted as additional distinct URLs. A populated topic is not necessarily a complete curriculum.
 
 ## Computer Science Fundamentals
 
 [Open library](resources/cs-fundamentals/README.md)
 
-- Computational thinking — 1 resource links
+- Computational thinking — 2 resource links
 - Discrete mathematics — 2 resource links
 - Mathematical logic — 1 resource links
 - Data structures — 1 resource links
-- Algorithms — 5 resource links
+- Algorithms — 6 resource links
 - Algorithmic complexity — 1 resource links
 - Computer organization — 2 resource links
-- Computer architecture — 2 resource links
+- Computer architecture — 3 resource links
 - Operating systems — 2 resource links
 - Computer networking — 1 resource links
 - Database systems — 1 resource links
@@ -39,12 +39,12 @@
 
 - Python — 5 resource links
 - JavaScript — 2 resource links
-- TypeScript — 1 resource links
+- TypeScript — 2 resource links
 - C — 1 resource links
 - C++ — 2 resource links
-- C# — 1 resource links
+- C# — 2 resource links
 - Java — 3 resource links
-- Go — 3 resource links
+- Go — 4 resource links
 - Rust — 1 resource links
 - Kotlin — 1 resource links
 - Swift — 1 resource links
@@ -54,16 +54,16 @@
 - R — 1 resource links
 - Julia — 1 resource links
 - Haskell — 1 resource links
-- Scala — 1 resource links
+- Scala — 2 resource links
 - Lua — 1 resource links
-- Bash and Shell — 1 resource links
+- Bash and Shell — 2 resource links
 - PowerShell — 1 resource links
 - Assembly — 1 resource links
 - SQL — 2 resource links
 - Functional programming — 1 resource links
 - Object-oriented programming — 1 resource links
 - Concurrent programming — 1 resource links
-- Testing and debugging — 3 resource links
+- Testing and debugging — 4 resource links
 - Software design patterns — 1 resource links
 - Git and version control — 1 resource links
 - Clean code — 1 resource links
@@ -82,11 +82,11 @@
 
 [Open library](resources/web-development/README.md)
 
-- HTML — 1 resource links
-- CSS — 2 resource links
+- HTML — 3 resource links
+- CSS — 3 resource links
 - JavaScript — 1 resource links
-- Responsive web design — 1 resource links
-- Accessibility — 1 resource links
+- Responsive web design — 2 resource links
+- Accessibility — 2 resource links
 - Frontend engineering — 2 resource links
 - React — 1 resource links
 - Vue — 1 resource links
@@ -106,8 +106,8 @@
 - Authentication — 1 resource links
 - Database integration — 1 resource links
 - Web security — 1 resource links
-- Progressive web applications — 1 resource links
-- Web performance — 1 resource links
+- Progressive web applications — 2 resource links
+- Web performance — 2 resource links
 - Browser internals — 1 resource links
 - Full-stack engineering — 3 resource links
 - Web deployment — 1 resource links
@@ -123,11 +123,11 @@
 
 - Security fundamentals — 3 resource links
 - Networking — 1 resource links
-- Linux administration — 2 resource links
+- Linux administration — 3 resource links
 - Cryptography — 1 resource links
 - Ethical hacking — 1 resource links
-- Authorized penetration-testing labs — 1 resource links
-- Web application security — 1 resource links
+- Authorized penetration-testing labs — 2 resource links
+- Web application security — 2 resource links
 - Secure software development — 1 resource links
 - Threat modeling — 1 resource links
 - Security operations — 1 resource links
@@ -156,20 +156,20 @@
 
 - AI foundations — 3 resource links
 - History of artificial intelligence — 2 resource links
-- Search algorithms — 1 resource links
+- Search algorithms — 2 resource links
 - Knowledge representation — 1 resource links
 - Reasoning systems — 1 resource links
 - Expert systems — 1 resource links
 - Natural language processing — 2 resource links
 - Computer vision — 3 resource links
 - Neural networks — 2 resource links
-- Generative AI — 1 resource links
+- Generative AI — 2 resource links
 - Large language models — 1 resource links
-- Transformers — 1 resource links
+- Transformers — 2 resource links
 - Multimodal AI — 1 resource links
 - Prompt engineering — 1 resource links
 - Retrieval-augmented generation — 1 resource links
-- AI engineering — 2 resource links
+- AI engineering — 3 resource links
 - Model evaluation — 1 resource links
 - AI ethics — 1 resource links
 - AI safety and alignment — 1 resource links
@@ -208,11 +208,11 @@
 - Agent security — 1 resource links
 - Enterprise automation — 1 resource links
 - Research agents — 1 resource links
-- Agent foundations — 1 resource links
+- Agent foundations — 2 resource links
 - Agent research — 1 resource links
-- Tool integration — 1 resource links
+- Tool integration — 2 resource links
 - Agent architecture — 1 resource links
-- Agent frameworks — 2 resource links
+- Agent frameworks — 3 resource links
 
 ## Machine Learning
 
@@ -220,7 +220,7 @@
 
 - Mathematical foundations — 1 resource links
 - Probability — 1 resource links
-- Statistics — 1 resource links
+- Statistics — 2 resource links
 - Linear algebra — 1 resource links
 - Calculus — 1 resource links
 - Optimization — 1 resource links
@@ -236,7 +236,7 @@
 - Recurrent models — 1 resource links
 - Transformers — 1 resource links
 - Generative models — 1 resource links
-- Model training — 1 resource links
+- Model training — 2 resource links
 - Model evaluation — 4 resource links
 - MLOps — 1 resource links
 - Scientific machine learning — 1 resource links
@@ -252,7 +252,7 @@
 
 - Python for data science — 1 resource links
 - R programming — 1 resource links
-- Statistics — 4 resource links
+- Statistics — 5 resource links
 - Probability — 2 resource links
 - Data cleaning — 1 resource links
 - Exploratory data analysis — 1 resource links
@@ -270,7 +270,7 @@
 - Causal inference — 1 resource links
 - Time-series analysis — 1 resource links
 - Big data — 1 resource links
-- Data engineering — 1 resource links
+- Data engineering — 2 resource links
 - Open datasets — 1 resource links
 - Research reproducibility — 2 resource links
 - R — 1 resource links
@@ -287,7 +287,7 @@
 - Linux — 1 resource links
 - System administration — 1 resource links
 - Networking — 1 resource links
-- Cloud fundamentals — 1 resource links
+- Cloud fundamentals — 3 resource links
 - AWS — 1 resource links
 - Azure — 1 resource links
 - Google Cloud — 1 resource links
@@ -295,18 +295,18 @@
 - Docker — 1 resource links
 - Kubernetes — 1 resource links
 - Infrastructure as code — 1 resource links
-- Terraform — 1 resource links
+- Terraform — 2 resource links
 - Ansible — 1 resource links
 - CI/CD — 3 resource links
 - GitHub Actions — 1 resource links
-- Monitoring — 1 resource links
+- Monitoring — 2 resource links
 - Observability — 1 resource links
-- Site reliability engineering — 1 resource links
+- Site reliability engineering — 2 resource links
 - Serverless computing — 1 resource links
 - Distributed infrastructure — 1 resource links
 - Cloud architecture — 1 resource links
 - Platform engineering — 1 resource links
-- Performance optimization — 2 resource links
+- Performance optimization — 3 resource links
 - Cost management — 1 resource links
 - Containers — 1 resource links
 - Orchestration — 1 resource links
@@ -322,19 +322,19 @@
 - Software architecture — 1 resource links
 - Distributed systems — 3 resource links
 - Scalability — 1 resource links
-- Load balancing — 1 resource links
+- Load balancing — 2 resource links
 - Caching — 1 resource links
 - Database architecture — 1 resource links
 - Data replication — 1 resource links
 - Sharding — 1 resource links
 - Message queues — 1 resource links
 - Event-driven architecture — 1 resource links
-- Microservices — 1 resource links
+- Microservices — 2 resource links
 - API architecture — 1 resource links
 - Consistency models — 1 resource links
-- Fault tolerance — 1 resource links
+- Fault tolerance — 2 resource links
 - High availability — 1 resource links
-- Reliability engineering — 1 resource links
+- Reliability engineering — 2 resource links
 - Design patterns — 1 resource links
 - Performance engineering — 1 resource links
 - Architecture case studies — 1 resource links
@@ -350,17 +350,17 @@
 - Cryptographic foundations — 1 resource links
 - Distributed ledgers — 1 resource links
 - Bitcoin — 1 resource links
-- Ethereum — 1 resource links
-- Consensus mechanisms — 1 resource links
+- Ethereum — 2 resource links
+- Consensus mechanisms — 2 resource links
 - Solidity — 1 resource links
-- Smart contracts — 1 resource links
+- Smart contracts — 2 resource links
 - Decentralized applications — 1 resource links
 - Blockchain architecture — 1 resource links
 - Smart contract security — 2 resource links
 - Zero-knowledge proofs — 1 resource links
 - Distributed identity — 1 resource links
 - Blockchain research — 1 resource links
-- Authorized local and test-network development — 1 resource links
+- Authorized local and test-network development — 2 resource links
 - Ethereum foundations — 1 resource links
 - Application development — 1 resource links
 
@@ -370,7 +370,7 @@
 
 - Graphic design — 1 resource links
 - Digital illustration — 1 resource links
-- Visual communication — 2 resource links
+- Visual communication — 3 resource links
 - Typography — 1 resource links
 - Motion graphics — 1 resource links
 - 2D animation — 1 resource links
@@ -385,7 +385,7 @@
 - Visual effects — 1 resource links
 - Video editing — 1 resource links
 - Cinematography — 1 resource links
-- Creative coding — 2 resource links
+- Creative coding — 3 resource links
 - WebGL — 1 resource links
 - Three.js — 1 resource links
 - Game development — 3 resource links
@@ -409,9 +409,9 @@
 - Business models — 1 resource links
 - Product development — 1 resource links
 - Product management — 1 resource links
-- Market research — 1 resource links
+- Market research — 2 resource links
 - Customer discovery — 1 resource links
-- Startup strategy — 2 resource links
+- Startup strategy — 3 resource links
 - Lean startup methodology — 1 resource links
 - Business analytics — 1 resource links
 - Finance fundamentals — 1 resource links
@@ -437,10 +437,10 @@
 [Open library](resources/interview-prep/README.md)
 
 - Technical interview preparation — 1 resource links
-- Data structures and algorithms — 3 resource links
+- Data structures and algorithms — 4 resource links
 - Coding interview practice — 4 resource links
 - System design interviews — 1 resource links
-- Behavioral interviews — 1 resource links
+- Behavioral interviews — 2 resource links
 - Communication skills — 2 resource links
 - Resume development — 1 resource links
 - GitHub portfolio development — 1 resource links
@@ -465,9 +465,9 @@
 - Complexity science — 1 resource links
 - System dynamics — 1 resource links
 - Network science — 1 resource links
-- Decision theory — 1 resource links
-- Game theory — 1 resource links
-- Critical thinking — 1 resource links
+- Decision theory — 2 resource links
+- Game theory — 2 resource links
+- Critical thinking — 2 resource links
 - Logical reasoning — 1 resource links
 - Scientific thinking — 1 resource links
 - Cognitive biases — 1 resource links

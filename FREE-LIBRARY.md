@@ -1,6 +1,6 @@
 # Free learning library — source notes
 
-328 distinct educational URLs across 15 domains. All 408 curriculum headings contain at least one link. Earlier selection retained without blanket re-verification; some external tools, credentials, software and hosting may cost.
+375 distinct educational URLs across 15 domains. All 408 topic headings contain learning resources. Additional course units and chapters are distinct instructional URLs, not independent full courses. Prior entries preserved without blanket re-verification.
 
 [New review evidence](verification/review-2026-11-28-expansion.json)
 
@@ -469,3 +469,60 @@
 - [Blender Guru — Blender 4.0 Beginner Donut Tutorial](https://www.blenderguru.com/posts/blender-4-beginner-donut-tutorial) — Creator explicitly offers the complete video course for free; English lesson descriptions and chapter markers; older Blender version.
 - [OpenStax — Launching the Imperfect Business: Lean Startup](https://openstax.org/books/entrepreneurship/pages/10-1-launching-the-imperfect-business-lean-startup) — Build-measure-learn loop, feedback and minimum viable products.
 - [Farnam Street — First Principles Thinking](https://fs.blog/first-principles/) — Accessible essay about separating assumptions and reasoning from fundamental facts.
+
+
+## Further library expansion — 28 November 2026
+
+- [MIT Computation Structures](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/) — Public computer architecture lectures and exercises.
+- [OpenStax Introduction to Computer Science](https://openstax.org/books/introduction-computer-science/pages/preface) — Open introductory textbook.
+- [Red Blob Games — A* Search](https://www.redblobgames.com/pathfinding/a-star/introduction.html) — Interactive graph-search explanation and demonstrations.
+- [Learn Shell](https://www.learnshell.org/) — Interactive shell scripting lessons.
+- [Learn Go](https://www.learn-golang.org/) — Interactive Go programming exercises.
+- [Learn TypeScript](https://www.learn-ts.org/) — Interactive language tutorials.
+- [Learn C#](https://www.learncs.org/) — Interactive C# lessons.
+- [Learn Scala](https://www.learnscala.org/) — Interactive language tutorial.
+- [web.dev Learn Testing](https://web.dev/learn/testing) — Structured software testing course.
+- [MDN Accessibility](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility) — Accessible web development curriculum.
+- [W3Schools HTML Tutorial](https://www.w3schools.com/html/) — Public HTML lessons and examples; optional paid products excluded.
+- [web.dev Learn CSS](https://web.dev/learn/css) — Structured CSS curriculum.
+- [web.dev Learn Forms](https://web.dev/learn/forms) — Accessible form construction and user interactions.
+- [web.dev Learn Performance](https://web.dev/learn/performance) — Practical web performance lessons.
+- [web.dev Learn PWA](https://web.dev/learn/pwa) — Progressive web application curriculum.
+- [web.dev Learn Images](https://web.dev/learn/images) — Responsive images and image formats.
+- [OWASP Juice Shop](https://owasp.org/projects/juice-shop) — Intentionally vulnerable training application; use only in authorized labs.
+- [OWASP Web Security Testing Guide](https://owasp.org/projects/web-security-testing-guide) — Public application security testing reference; authorized environments only.
+- [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) — Beginner Linux and command-line practice in an authorized training game.
+- [Red Blob Games — A* Search](https://www.redblobgames.com/pathfinding/a-star/introduction.html) — Interactive pathfinding algorithm demonstrations.
+- [Microsoft Learn — Introduction to Generative AI and Agents](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/) — Public introductory training module.
+- [Hugging Face — Using Transformers](https://huggingface.co/learn/llm-course/chapter2/1) — Course unit on models, tokenizers and inference.
+- [Hugging Face — Fine-tuning a Pretrained Model](https://huggingface.co/learn/llm-course/chapter3/1) — Model training unit; optional compute may cost.
+- [Microsoft Learn — Introduction to Developing AI Agents](https://learn.microsoft.com/en-us/training/modules/introduction-develop-ai-agents/) — Introductory public training module.
+- [Hugging Face — Agentic Frameworks](https://huggingface.co/learn/agents-course/unit2/introduction) — Agent framework course unit; model usage may cost.
+- [OpenCode Documentation](https://opencode.ai/docs/) — Open-source coding agent configuration; model usage may cost.
+- [OpenStax Introductory Statistics 2e](https://openstax.org/books/introductory-statistics-2e/pages/preface) — Open statistics textbook.
+- [Hugging Face — Fine-tuning a Pretrained Model](https://huggingface.co/learn/llm-course/chapter3/1) — Model training and learning curves.
+- [OpenStax Introductory Statistics 2e](https://openstax.org/books/introductory-statistics-2e/pages/preface) — Open statistics textbook.
+- [Hugging Face — Datasets Library](https://huggingface.co/learn/llm-course/chapter5/1) — Dataset processing and management course unit.
+- [HashiCorp Terraform AWS Tutorials](https://developer.hashicorp.com/terraform/tutorials/aws-get-started) — Written infrastructure tutorial; provisioning can incur charges.
+- [Google Site Reliability Workbook](https://sre.google/workbook/table-of-contents/) — Complete online workbook on operational reliability.
+- [Brendan Gregg — USE Method](https://www.brendangregg.com/usemethod.html) — Systematic resource utilization and saturation analysis.
+- [Microsoft Learn — Describe Cloud Computing](https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/) — Public cloud computing module.
+- [Microsoft Learn — Cloud Service Types](https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/) — Public module about cloud service models.
+- [Google SRE — Monitoring Distributed Systems](https://sre.google/sre-book/monitoring-distributed-systems/) — Monitoring and alerting practices.
+- [Martin Fowler and James Lewis — Microservices](https://martinfowler.com/articles/microservices.html) — Foundational architecture essay.
+- [Google SRE — Handling Overload](https://sre.google/sre-book/handling-overload/) — Load and overload handling.
+- [Google SRE — Addressing Cascading Failures](https://sre.google/sre-book/addressing-cascading-failures/) — Failure prevention and recovery.
+- [Google Site Reliability Workbook](https://sre.google/workbook/table-of-contents/) — Operational reliability practices.
+- [Ethereum — Introduction to Smart Contracts](https://ethereum.org/developers/docs/smart-contracts/) — Technical introduction to smart contracts.
+- [Ethereum Development Networks](https://ethereum.org/developers/docs/development-networks/) — Local development environments.
+- [Ethereum Proof of Stake](https://ethereum.org/developers/docs/consensus-mechanisms/pos/) — Technical consensus explanation.
+- [Ethereum Transactions](https://ethereum.org/developers/docs/transactions/) — Transaction structure and execution.
+- [p5.js Reference](https://p5js.org/reference/) — Creative programming reference and examples.
+- [web.dev Learn Images](https://web.dev/learn/images) — Technical image use, sizing and accessibility for the web.
+- [OpenStax Entrepreneurship — Identifying Entrepreneurial Opportunity](https://openstax.org/books/entrepreneurship/pages/5-introduction) — Chapter entry and navigation for opportunity analysis.
+- [OpenStax Entrepreneurship — Chapter 9](https://openstax.org/books/entrepreneurship/pages/9-introduction) — Open textbook chapter entry with linked learning sections.
+- [Indeed Career Guide — Interviewing](https://www.indeed.com/career-advice/interviewing) — Public interview preparation articles.
+- [Red Blob Games — A* Search](https://www.redblobgames.com/pathfinding/a-star/introduction.html) — Visual algorithm study and explanation practice.
+- [Stanford Encyclopedia of Philosophy — Decision Theory](https://plato.stanford.edu/entries/decision-theory/) — Scholarly account of decision theory.
+- [Stanford Encyclopedia of Philosophy — Game Theory](https://plato.stanford.edu/entries/game-theory/) — Scholarly treatment of strategic interaction.
+- [Stanford Encyclopedia of Philosophy — Critical Thinking](https://plato.stanford.edu/entries/critical-thinking/) — Research-oriented discussion of critical thinking.

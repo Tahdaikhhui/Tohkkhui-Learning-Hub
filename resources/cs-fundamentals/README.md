@@ -2,13 +2,17 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=cs-fundamentals#library) · [Curriculum](../../CURRICULUM.md)
 
-**27 distinct links · 26 populated subdomains**
+**30 distinct URLs · 26 populated subdomains**
 
 ## Computational thinking
 
 ### Course
 
 - [Harvard CS50x](https://cs50.harvard.edu/x/)
+
+### Book
+
+- [OpenStax Introduction to Computer Science](https://openstax.org/books/introduction-computer-science/pages/preface)
 
 ## Discrete mathematics
 
@@ -43,6 +47,7 @@
 
 - [VisuAlgo](https://visualgo.net/en)
 - [CSES Problem Set](https://cses.fi/problemset/)
+- [Red Blob Games — A* Search](https://www.redblobgames.com/pathfinding/a-star/introduction.html)
 
 ### Video lessons
 
@@ -67,6 +72,7 @@
 
 - [Nand to Tetris](https://www.nand2tetris.org/)
 - [MIT Circuits and Electronics](https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/)
+- [MIT Computation Structures](https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/)
 
 ## Operating systems
 

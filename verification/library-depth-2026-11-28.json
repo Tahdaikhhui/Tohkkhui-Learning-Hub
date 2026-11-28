@@ -1,0 +1,432 @@
+{
+  "date": "2026-11-28",
+  "scope": "Added exact destinations retrieved as readable public learning pages; content titles/educational purpose reviewed. No claims of individual video audio, every nested lesson, account access or permanence. Course units, chapters and full books are identified by format. No external content copied.",
+  "records": [
+    {
+      "domain": "cs-fundamentals",
+      "topic": "Computer architecture",
+      "format": "Course",
+      "title": "MIT Computation Structures",
+      "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/",
+      "description": "Public computer architecture lectures and exercises."
+    },
+    {
+      "domain": "cs-fundamentals",
+      "topic": "Computational thinking",
+      "format": "Book",
+      "title": "OpenStax Introduction to Computer Science",
+      "url": "https://openstax.org/books/introduction-computer-science/pages/preface",
+      "description": "Open introductory textbook."
+    },
+    {
+      "domain": "cs-fundamentals",
+      "topic": "Algorithms",
+      "format": "Practice",
+      "title": "Red Blob Games — A* Search",
+      "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+      "description": "Interactive graph-search explanation and demonstrations."
+    },
+    {
+      "domain": "programming",
+      "topic": "Bash and Shell",
+      "format": "Practice",
+      "title": "Learn Shell",
+      "url": "https://www.learnshell.org/",
+      "description": "Interactive shell scripting lessons."
+    },
+    {
+      "domain": "programming",
+      "topic": "Go",
+      "format": "Practice",
+      "title": "Learn Go",
+      "url": "https://www.learn-golang.org/",
+      "description": "Interactive Go programming exercises."
+    },
+    {
+      "domain": "programming",
+      "topic": "TypeScript",
+      "format": "Practice",
+      "title": "Learn TypeScript",
+      "url": "https://www.learn-ts.org/",
+      "description": "Interactive language tutorials."
+    },
+    {
+      "domain": "programming",
+      "topic": "C#",
+      "format": "Practice",
+      "title": "Learn C#",
+      "url": "https://www.learncs.org/",
+      "description": "Interactive C# lessons."
+    },
+    {
+      "domain": "programming",
+      "topic": "Scala",
+      "format": "Practice",
+      "title": "Learn Scala",
+      "url": "https://www.learnscala.org/",
+      "description": "Interactive language tutorial."
+    },
+    {
+      "domain": "programming",
+      "topic": "Testing and debugging",
+      "format": "Course",
+      "title": "web.dev Learn Testing",
+      "url": "https://web.dev/learn/testing",
+      "description": "Structured software testing course."
+    },
+    {
+      "domain": "web-development",
+      "topic": "Accessibility",
+      "format": "Course",
+      "title": "MDN Accessibility",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility",
+      "description": "Accessible web development curriculum."
+    },
+    {
+      "domain": "web-development",
+      "topic": "HTML",
+      "format": "Practice",
+      "title": "W3Schools HTML Tutorial",
+      "url": "https://www.w3schools.com/html/",
+      "description": "Public HTML lessons and examples; optional paid products excluded."
+    },
+    {
+      "domain": "web-development",
+      "topic": "CSS",
+      "format": "Course",
+      "title": "web.dev Learn CSS",
+      "url": "https://web.dev/learn/css",
+      "description": "Structured CSS curriculum."
+    },
+    {
+      "domain": "web-development",
+      "topic": "HTML",
+      "format": "Course",
+      "title": "web.dev Learn Forms",
+      "url": "https://web.dev/learn/forms",
+      "description": "Accessible form construction and user interactions."
+    },
+    {
+      "domain": "web-development",
+      "topic": "Web performance",
+      "format": "Course",
+      "title": "web.dev Learn Performance",
+      "url": "https://web.dev/learn/performance",
+      "description": "Practical web performance lessons."
+    },
+    {
+      "domain": "web-development",
+      "topic": "Progressive web applications",
+      "format": "Course",
+      "title": "web.dev Learn PWA",
+      "url": "https://web.dev/learn/pwa",
+      "description": "Progressive web application curriculum."
+    },
+    {
+      "domain": "web-development",
+      "topic": "Responsive web design",
+      "format": "Course",
+      "title": "web.dev Learn Images",
+      "url": "https://web.dev/learn/images",
+      "description": "Responsive images and image formats."
+    },
+    {
+      "domain": "cybersecurity",
+      "topic": "Authorized penetration-testing labs",
+      "format": "Practice",
+      "title": "OWASP Juice Shop",
+      "url": "https://owasp.org/projects/juice-shop",
+      "description": "Intentionally vulnerable training application; use only in authorized labs."
+    },
+    {
+      "domain": "cybersecurity",
+      "topic": "Web application security",
+      "format": "Documentation",
+      "title": "OWASP Web Security Testing Guide",
+      "url": "https://owasp.org/projects/web-security-testing-guide",
+      "description": "Public application security testing reference; authorized environments only."
+    },
+    {
+      "domain": "cybersecurity",
+      "topic": "Linux administration",
+      "format": "Practice",
+      "title": "OverTheWire Bandit",
+      "url": "https://overthewire.org/wargames/bandit/",
+      "description": "Beginner Linux and command-line practice in an authorized training game."
+    },
+    {
+      "domain": "ai",
+      "topic": "Search algorithms",
+      "format": "Practice",
+      "title": "Red Blob Games — A* Search",
+      "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+      "description": "Interactive pathfinding algorithm demonstrations."
+    },
+    {
+      "domain": "ai",
+      "topic": "Generative AI",
+      "format": "Course",
+      "title": "Microsoft Learn — Introduction to Generative AI and Agents",
+      "url": "https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/",
+      "description": "Public introductory training module."
+    },
+    {
+      "domain": "ai",
+      "topic": "Transformers",
+      "format": "Course lesson",
+      "title": "Hugging Face — Using Transformers",
+      "url": "https://huggingface.co/learn/llm-course/chapter2/1",
+      "description": "Course unit on models, tokenizers and inference."
+    },
+    {
+      "domain": "ai",
+      "topic": "AI engineering",
+      "format": "Course lesson",
+      "title": "Hugging Face — Fine-tuning a Pretrained Model",
+      "url": "https://huggingface.co/learn/llm-course/chapter3/1",
+      "description": "Model training unit; optional compute may cost."
+    },
+    {
+      "domain": "ai-agents",
+      "topic": "Agent foundations",
+      "format": "Course",
+      "title": "Microsoft Learn — Introduction to Developing AI Agents",
+      "url": "https://learn.microsoft.com/en-us/training/modules/introduction-develop-ai-agents/",
+      "description": "Introductory public training module."
+    },
+    {
+      "domain": "ai-agents",
+      "topic": "Agent frameworks",
+      "format": "Course lesson",
+      "title": "Hugging Face — Agentic Frameworks",
+      "url": "https://huggingface.co/learn/agents-course/unit2/introduction",
+      "description": "Agent framework course unit; model usage may cost."
+    },
+    {
+      "domain": "ai-agents",
+      "topic": "Tool integration",
+      "format": "Documentation",
+      "title": "OpenCode Documentation",
+      "url": "https://opencode.ai/docs/",
+      "description": "Open-source coding agent configuration; model usage may cost."
+    },
+    {
+      "domain": "machine-learning",
+      "topic": "Statistics",
+      "format": "Book",
+      "title": "OpenStax Introductory Statistics 2e",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/preface",
+      "description": "Open statistics textbook."
+    },
+    {
+      "domain": "machine-learning",
+      "topic": "Model training",
+      "format": "Course lesson",
+      "title": "Hugging Face — Fine-tuning a Pretrained Model",
+      "url": "https://huggingface.co/learn/llm-course/chapter3/1",
+      "description": "Model training and learning curves."
+    },
+    {
+      "domain": "data-science",
+      "topic": "Statistics",
+      "format": "Book",
+      "title": "OpenStax Introductory Statistics 2e",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/preface",
+      "description": "Open statistics textbook."
+    },
+    {
+      "domain": "data-science",
+      "topic": "Data engineering",
+      "format": "Course lesson",
+      "title": "Hugging Face — Datasets Library",
+      "url": "https://huggingface.co/learn/llm-course/chapter5/1",
+      "description": "Dataset processing and management course unit."
+    },
+    {
+      "domain": "cloud-devops",
+      "topic": "Terraform",
+      "format": "Course",
+      "title": "HashiCorp Terraform AWS Tutorials",
+      "url": "https://developer.hashicorp.com/terraform/tutorials/aws-get-started",
+      "description": "Written infrastructure tutorial; provisioning can incur charges."
+    },
+    {
+      "domain": "cloud-devops",
+      "topic": "Site reliability engineering",
+      "format": "Book",
+      "title": "Google Site Reliability Workbook",
+      "url": "https://sre.google/workbook/table-of-contents/",
+      "description": "Complete online workbook on operational reliability."
+    },
+    {
+      "domain": "cloud-devops",
+      "topic": "Performance optimization",
+      "format": "Research & essays",
+      "title": "Brendan Gregg — USE Method",
+      "url": "https://www.brendangregg.com/usemethod.html",
+      "description": "Systematic resource utilization and saturation analysis."
+    },
+    {
+      "domain": "cloud-devops",
+      "topic": "Cloud fundamentals",
+      "format": "Course",
+      "title": "Microsoft Learn — Describe Cloud Computing",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/",
+      "description": "Public cloud computing module."
+    },
+    {
+      "domain": "cloud-devops",
+      "topic": "Cloud fundamentals",
+      "format": "Course",
+      "title": "Microsoft Learn — Cloud Service Types",
+      "url": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-service-types/",
+      "description": "Public module about cloud service models."
+    },
+    {
+      "domain": "cloud-devops",
+      "topic": "Monitoring",
+      "format": "Book chapter",
+      "title": "Google SRE — Monitoring Distributed Systems",
+      "url": "https://sre.google/sre-book/monitoring-distributed-systems/",
+      "description": "Monitoring and alerting practices."
+    },
+    {
+      "domain": "system-design",
+      "topic": "Microservices",
+      "format": "Research & essays",
+      "title": "Martin Fowler and James Lewis — Microservices",
+      "url": "https://martinfowler.com/articles/microservices.html",
+      "description": "Foundational architecture essay."
+    },
+    {
+      "domain": "system-design",
+      "topic": "Load balancing",
+      "format": "Book chapter",
+      "title": "Google SRE — Handling Overload",
+      "url": "https://sre.google/sre-book/handling-overload/",
+      "description": "Load and overload handling."
+    },
+    {
+      "domain": "system-design",
+      "topic": "Fault tolerance",
+      "format": "Book chapter",
+      "title": "Google SRE — Addressing Cascading Failures",
+      "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+      "description": "Failure prevention and recovery."
+    },
+    {
+      "domain": "system-design",
+      "topic": "Reliability engineering",
+      "format": "Book",
+      "title": "Google Site Reliability Workbook",
+      "url": "https://sre.google/workbook/table-of-contents/",
+      "description": "Operational reliability practices."
+    },
+    {
+      "domain": "blockchain",
+      "topic": "Smart contracts",
+      "format": "Documentation",
+      "title": "Ethereum — Introduction to Smart Contracts",
+      "url": "https://ethereum.org/developers/docs/smart-contracts/",
+      "description": "Technical introduction to smart contracts."
+    },
+    {
+      "domain": "blockchain",
+      "topic": "Authorized local and test-network development",
+      "format": "Documentation",
+      "title": "Ethereum Development Networks",
+      "url": "https://ethereum.org/developers/docs/development-networks/",
+      "description": "Local development environments."
+    },
+    {
+      "domain": "blockchain",
+      "topic": "Consensus mechanisms",
+      "format": "Documentation",
+      "title": "Ethereum Proof of Stake",
+      "url": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/",
+      "description": "Technical consensus explanation."
+    },
+    {
+      "domain": "blockchain",
+      "topic": "Ethereum",
+      "format": "Documentation",
+      "title": "Ethereum Transactions",
+      "url": "https://ethereum.org/developers/docs/transactions/",
+      "description": "Transaction structure and execution."
+    },
+    {
+      "domain": "animation-vfx",
+      "topic": "Creative coding",
+      "format": "Documentation",
+      "title": "p5.js Reference",
+      "url": "https://p5js.org/reference/",
+      "description": "Creative programming reference and examples."
+    },
+    {
+      "domain": "animation-vfx",
+      "topic": "Visual communication",
+      "format": "Course",
+      "title": "web.dev Learn Images",
+      "url": "https://web.dev/learn/images",
+      "description": "Technical image use, sizing and accessibility for the web."
+    },
+    {
+      "domain": "tech-startup",
+      "topic": "Market research",
+      "format": "Book chapter",
+      "title": "OpenStax Entrepreneurship — Identifying Entrepreneurial Opportunity",
+      "url": "https://openstax.org/books/entrepreneurship/pages/5-introduction",
+      "description": "Chapter entry and navigation for opportunity analysis."
+    },
+    {
+      "domain": "tech-startup",
+      "topic": "Startup strategy",
+      "format": "Book chapter",
+      "title": "OpenStax Entrepreneurship — Chapter 9",
+      "url": "https://openstax.org/books/entrepreneurship/pages/9-introduction",
+      "description": "Open textbook chapter entry with linked learning sections."
+    },
+    {
+      "domain": "interview-prep",
+      "topic": "Behavioral interviews",
+      "format": "Research & essays",
+      "title": "Indeed Career Guide — Interviewing",
+      "url": "https://www.indeed.com/career-advice/interviewing",
+      "description": "Public interview preparation articles."
+    },
+    {
+      "domain": "interview-prep",
+      "topic": "Data structures and algorithms",
+      "format": "Practice",
+      "title": "Red Blob Games — A* Search",
+      "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+      "description": "Visual algorithm study and explanation practice."
+    },
+    {
+      "domain": "system-thinking",
+      "topic": "Decision theory",
+      "format": "Research & essays",
+      "title": "Stanford Encyclopedia of Philosophy — Decision Theory",
+      "url": "https://plato.stanford.edu/entries/decision-theory/",
+      "description": "Scholarly account of decision theory."
+    },
+    {
+      "domain": "system-thinking",
+      "topic": "Game theory",
+      "format": "Research & essays",
+      "title": "Stanford Encyclopedia of Philosophy — Game Theory",
+      "url": "https://plato.stanford.edu/entries/game-theory/",
+      "description": "Scholarly treatment of strategic interaction."
+    },
+    {
+      "domain": "system-thinking",
+      "topic": "Critical thinking",
+      "format": "Research & essays",
+      "title": "Stanford Encyclopedia of Philosophy — Critical Thinking",
+      "url": "https://plato.stanford.edu/entries/critical-thinking/",
+      "description": "Research-oriented discussion of critical thinking."
+    }
+  ],
+  "distinct": 375,
+  "placements": 557
+}

@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=cybersecurity#library) · [Curriculum](../../CURRICULUM.md)
 
-**23 distinct links · 28 populated subdomains**
+**26 distinct URLs · 28 populated subdomains**
 
 ## Security fundamentals
 
@@ -34,6 +34,10 @@
 
 - [Linux Foundation — Introduction to Linux](https://training.linuxfoundation.org/training/introduction-to-linux/)
 
+### Practice
+
+- [OverTheWire Bandit](https://overthewire.org/wargames/bandit/)
+
 ## Cryptography
 
 ### Course
@@ -51,12 +55,17 @@
 ### Practice
 
 - [OverTheWire Wargames](https://overthewire.org/wargames/)
+- [OWASP Juice Shop](https://owasp.org/projects/juice-shop)
 
 ## Web application security
 
 ### Course
 
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security)
+
+### Documentation
+
+- [OWASP Web Security Testing Guide](https://owasp.org/projects/web-security-testing-guide)
 
 ## Secure software development
 

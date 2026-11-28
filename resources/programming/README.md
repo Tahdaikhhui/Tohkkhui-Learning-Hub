@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=programming#library) · [Curriculum](../../CURRICULUM.md)
 
-**49 distinct links · 40 populated subdomains**
+**55 distinct URLs · 40 populated subdomains**
 
 ## Python
 
@@ -39,6 +39,10 @@
 
 - [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
 
+### Practice
+
+- [Learn TypeScript](https://www.learn-ts.org/)
+
 ## C
 
 ### Course
@@ -60,6 +64,10 @@
 ### Documentation
 
 - [Microsoft C# language guide](https://learn.microsoft.com/en-us/dotnet/csharp/)
+
+### Practice
+
+- [Learn C#](https://www.learncs.org/)
 
 ## Java
 
@@ -85,6 +93,7 @@
 ### Practice
 
 - [Go by Example](https://gobyexample.com/)
+- [Learn Go](https://www.learn-golang.org/)
 
 ## Rust
 
@@ -146,6 +155,10 @@
 
 - [Tour of Scala](https://docs.scala-lang.org/tour/tour-of-scala.html)
 
+### Practice
+
+- [Learn Scala](https://www.learnscala.org/)
+
 ## Lua
 
 ### Book
@@ -157,6 +170,10 @@
 ### Course
 
 - [MIT Missing Semester](https://missing.csail.mit.edu/)
+
+### Practice
+
+- [Learn Shell](https://www.learnshell.org/)
 
 ## PowerShell
 
@@ -208,6 +225,10 @@
 ### Documentation
 
 - [Python unittest](https://docs.python.org/3/library/unittest.html)
+
+### Course
+
+- [web.dev Learn Testing](https://web.dev/learn/testing)
 
 ## Software design patterns
 

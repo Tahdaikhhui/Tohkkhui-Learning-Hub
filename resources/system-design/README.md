@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=system-design#library) · [Curriculum](../../CURRICULUM.md)
 
-**18 distinct links · 23 populated subdomains**
+**22 distinct URLs · 23 populated subdomains**
 
 ## Software architecture
 
@@ -35,6 +35,10 @@
 ### Documentation
 
 - [NGINX HTTP Load Balancing](https://nginx.org/en/docs/http/load_balancing.html)
+
+### Book chapter
+
+- [Google SRE — Handling Overload](https://sre.google/sre-book/handling-overload/)
 
 ## Caching
 
@@ -78,6 +82,10 @@
 
 - [Microservice architecture patterns](https://microservices.io/patterns/index.html)
 
+### Research & essays
+
+- [Martin Fowler and James Lewis — Microservices](https://martinfowler.com/articles/microservices.html)
+
 ## API architecture
 
 ### Documentation
@@ -96,6 +104,10 @@
 
 - [Google SRE books](https://sre.google/books/)
 
+### Book chapter
+
+- [Google SRE — Addressing Cascading Failures](https://sre.google/sre-book/addressing-cascading-failures/)
+
 ## High availability
 
 ### Documentation
@@ -107,6 +119,7 @@
 ### Book
 
 - [Google SRE books](https://sre.google/books/)
+- [Google Site Reliability Workbook](https://sre.google/workbook/table-of-contents/)
 
 ## Design patterns
 

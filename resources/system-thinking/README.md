@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=system-thinking#library) · [Curriculum](../../CURRICULUM.md)
 
-**21 distinct links · 24 populated subdomains**
+**24 distinct URLs · 24 populated subdomains**
 
 ## Systems thinking
 
@@ -40,17 +40,29 @@
 
 - [MIT Data, Models, and Decisions](https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/)
 
+### Research & essays
+
+- [Stanford Encyclopedia of Philosophy — Decision Theory](https://plato.stanford.edu/entries/decision-theory/)
+
 ## Game theory
 
 ### Course
 
 - [MIT Game Theory for Strategic Advantage](https://ocw.mit.edu/courses/15-025-game-theory-for-strategic-advantage-spring-2015/)
 
+### Research & essays
+
+- [Stanford Encyclopedia of Philosophy — Game Theory](https://plato.stanford.edu/entries/game-theory/)
+
 ## Critical thinking
 
 ### Course
 
 - [MIT Problems of Philosophy](https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/)
+
+### Research & essays
+
+- [Stanford Encyclopedia of Philosophy — Critical Thinking](https://plato.stanford.edu/entries/critical-thinking/)
 
 ## Logical reasoning
 
