@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=ai#library) · [Curriculum](../../CURRICULUM.md)
 
-**17 distinct links · 21 populated subdomains**
+**20 distinct links · 22 populated subdomains**
 
 ## AI foundations
 
@@ -45,6 +45,7 @@
 ### Course
 
 - [Hugging Face Computer Vision Course](https://huggingface.co/learn/computer-vision-course/unit0/welcome/welcome)
+- [MIT Machine Vision](https://ocw.mit.edu/courses/6-801-machine-vision-fall-2004/)
 
 ### Documentation
 
@@ -55,6 +56,10 @@
 ### Book
 
 - [Deep Learning — Goodfellow, Bengio and Courville](https://www.deeplearningbook.org/)
+
+### Video lessons
+
+- [3Blue1Brown — What Is a Neural Network?](https://www.3blue1brown.com/lessons/neural-networks/)
 
 ## Generative AI
 
@@ -111,6 +116,12 @@
 
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
 
+## Interpretability
+
+### Book
+
+- [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/)
+
 ## Reinforcement learning foundations
 
 ### Course
@@ -141,12 +152,11 @@
 
 - [Spinning Up in Deep RL](https://spinningup.openai.com/en/latest/)
 
-<details><summary>Additional curriculum topics (6)</summary>
+<details><summary>Additional curriculum topics (5)</summary>
 
 - History of artificial intelligence
 - Expert systems
 - Multimodal AI
-- Interpretability
 - Robotics
 - Artificial general intelligence research
 

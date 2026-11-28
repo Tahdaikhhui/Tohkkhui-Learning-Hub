@@ -2,13 +2,67 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=animation-vfx#library) · [Curriculum](../../CURRICULUM.md)
 
-**15 distinct links · 17 populated subdomains**
+**21 distinct links · 27 populated subdomains**
+
+## Graphic design
+
+### Documentation
+
+- [Inkscape Tutorials and Help](https://wiki.inkscape.org/wiki/Tutorials_and_help)
 
 ## Digital illustration
 
 ### Documentation
 
 - [Krita manual](https://docs.krita.org/en/)
+
+## Visual communication
+
+### Documentation
+
+- [Inkscape Tutorials and Help](https://wiki.inkscape.org/wiki/Tutorials_and_help)
+
+## Motion graphics
+
+### Documentation
+
+- [MDN Canvas Basic Animations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations)
+
+## 2D animation
+
+### Documentation
+
+- [MDN Canvas Basic Animations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations)
+
+## 3D animation
+
+### Documentation
+
+- [Three.js Animation System](https://threejs.org/manual/pages/animation-system.html)
+
+## Texturing
+
+### Documentation
+
+- [Three.js Textures](https://threejs.org/manual/pages/textures.html)
+
+## Rigging
+
+### Documentation
+
+- [Three.js Animation System](https://threejs.org/manual/pages/animation-system.html)
+
+## Lighting
+
+### Documentation
+
+- [Three.js Lights](https://threejs.org/manual/pages/lights.html)
+
+## Rendering
+
+### Documentation
+
+- [Three.js Fundamentals](https://threejs.org/manual/pages/fundamentals.html)
 
 ## Compositing
 
@@ -43,6 +97,12 @@
 ### Documentation
 
 - [MDN WebGL API](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API)
+
+## Three.js
+
+### Documentation
+
+- [Three.js Fundamentals](https://threejs.org/manual/pages/fundamentals.html)
 
 ## Game development
 
@@ -116,22 +176,12 @@
 - [GIMP manual](https://docs.gimp.org/3.2/en/)
 - [GIMP community tutorials](https://www.gimp.org/tutorials/)
 
-<details><summary>Additional curriculum topics (15)</summary>
+<details><summary>Additional curriculum topics (5)</summary>
 
-- Graphic design
-- Visual communication
 - Typography
-- Motion graphics
-- 2D animation
-- 3D animation
 - Blender
 - Modeling
-- Texturing
-- Rigging
-- Lighting
-- Rendering
 - Cinematography
-- Three.js
 - Portfolio development
 
 These topics still require dedicated learning materials.

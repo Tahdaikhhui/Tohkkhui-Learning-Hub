@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=interview-prep#library) · [Curriculum](../../CURRICULUM.md)
 
-**12 distinct links · 11 populated subdomains**
+**18 distinct links · 18 populated subdomains**
 
 ## Technical interview preparation
 
@@ -39,11 +39,42 @@
 
 - [The Architecture of Open Source Applications](https://aosabook.org/en/)
 
+## Behavioral interviews
+
+### Documentation
+
+- [UC Berkeley Interview Process Overview](https://www.career.berkeley.edu/prepare-for-success/interviewing/)
+
+## Communication skills
+
+### Documentation
+
+- [UC Berkeley Interview Process Overview](https://www.career.berkeley.edu/prepare-for-success/interviewing/)
+
+## Resume development
+
+### Documentation
+
+- [UC Berkeley Resume Guide](https://www.career.berkeley.edu/prepare-for-success/resumes/)
+
 ## GitHub portfolio development
 
 ### Documentation
 
 - [Managing your GitHub profile README](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme)
+
+## Professional writing
+
+### Documentation
+
+- [Purdue OWL Professional and Technical Writing](https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/)
+- [UC Berkeley Cover Letter Guide](https://www.career.berkeley.edu/prepare-for-success/cover-letters/)
+
+## Career planning
+
+### Documentation
+
+- [UC Berkeley Informational Interviews](https://www.career.berkeley.edu/start-exploring/informational-interviews/)
 
 ## Problem-solving
 
@@ -51,11 +82,24 @@
 
 - [CSES Problem Set](https://cses.fi/problemset/)
 
+## Workplace skills
+
+### Documentation
+
+- [Purdue OWL Professional and Technical Writing](https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/)
+
 ## Professional networking
 
 ### Documentation
 
 - [How to Contribute to Open Source](https://opensource.guide/how-to-contribute/)
+- [UC Berkeley Informational Interviews](https://www.career.berkeley.edu/start-exploring/informational-interviews/)
+
+## Certification preparation
+
+### Video lessons
+
+- [Professor Messer Security+ resources](https://www.professormesser.com/sy0-701-secplus-resources/)
 
 ## Coding interviews
 
@@ -87,16 +131,9 @@
 
 - [The Debugging Book](https://www.debuggingbook.org/)
 
-<details><summary>Additional curriculum topics (8)</summary>
+<details><summary>Additional curriculum topics (1)</summary>
 
-- Behavioral interviews
-- Communication skills
-- Resume development
-- Professional writing
-- Career planning
 - Technical presentations
-- Workplace skills
-- Certification preparation
 
 These topics still require dedicated learning materials.
 

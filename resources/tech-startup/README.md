@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=tech-startup#library) · [Curriculum](../../CURRICULUM.md)
 
-**11 distinct links · 14 populated subdomains**
+**15 distinct links · 23 populated subdomains**
 
 ## Entrepreneurship foundations
 
@@ -26,11 +26,23 @@
 
 - [Y Combinator Startup School](https://www.startupschool.org/)
 
+## Market research
+
+### Book
+
+- [OpenStax Principles of Marketing](https://openstax.org/books/principles-marketing/pages/preface)
+
 ## Customer discovery
 
 ### Course
 
 - [Y Combinator Startup School](https://www.startupschool.org/)
+
+## Startup strategy
+
+### Course
+
+- [MIT Entrepreneurship Core Courses](https://ocw.mit.edu/course-lists/entrepreneurship-core-courses-5/)
 
 ## Business analytics
 
@@ -50,11 +62,35 @@
 
 - [MIT Financial and Managerial Accounting](https://ocw.mit.edu/courses/15-501-introduction-to-financial-and-managerial-accounting-spring-2004/)
 
+## Digital marketing
+
+### Book
+
+- [OpenStax Principles of Marketing](https://openstax.org/books/principles-marketing/pages/preface)
+
+## Branding
+
+### Book
+
+- [OpenStax Principles of Marketing](https://openstax.org/books/principles-marketing/pages/preface)
+
+## Sales
+
+### Book
+
+- [OpenStax Principles of Marketing](https://openstax.org/books/principles-marketing/pages/preface)
+
 ## Negotiation
 
 ### Course
 
 - [MIT Negotiation and Conflict Management](https://ocw.mit.edu/courses/15-667-negotiation-and-conflict-management-spring-2001/)
+
+## Business communication
+
+### Documentation
+
+- [Purdue OWL Professional and Technical Writing](https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/)
 
 ## Operations
 
@@ -71,6 +107,24 @@
 ### Book
 
 - [OpenStax Principles of Management](https://openstax.org/books/principles-management/pages/1-introduction)
+
+## Project management
+
+### Course
+
+- [OpenLearn Project Management — The Start of the Project Journey](https://www.open.edu/openlearn/mod/oucontent/view.php?id=2796)
+
+## Innovation
+
+### Course
+
+- [MIT Entrepreneurship Core Courses](https://ocw.mit.edu/course-lists/entrepreneurship-core-courses-5/)
+
+## Technology commercialization
+
+### Course
+
+- [MIT Entrepreneurship Core Courses](https://ocw.mit.edu/course-lists/entrepreneurship-core-courses-5/)
 
 ## Business case studies
 
@@ -100,19 +154,10 @@
 
 - [Harvard CS50 Computer Science for Business](https://cs50.harvard.edu/business/)
 
-<details><summary>Additional curriculum topics (12)</summary>
+<details><summary>Additional curriculum topics (3)</summary>
 
 - Product management
-- Market research
-- Startup strategy
 - Lean startup methodology
-- Digital marketing
-- Branding
-- Sales
-- Business communication
-- Project management
-- Innovation
-- Technology commercialization
 - Startup funding education
 
 These topics still require dedicated learning materials.

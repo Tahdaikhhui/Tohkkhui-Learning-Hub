@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=cs-fundamentals#library) · [Curriculum](../../CURRICULUM.md)
 
-**25 distinct links · 24 populated subdomains**
+**27 distinct links · 26 populated subdomains**
 
 ## Computational thinking
 
@@ -78,6 +78,12 @@
 
 - [Linux Kernel documentation](https://www.kernel.org/doc/html/latest/)
 
+## Computer networking
+
+### Book
+
+- [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/)
+
 ## Database systems
 
 ### Course
@@ -138,6 +144,12 @@
 
 - [MIT Missing Semester](https://missing.csail.mit.edu/)
 
+## Information theory
+
+### Course
+
+- [MIT Information Theory](https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/)
+
 ## Computer science research methods
 
 ### Book
@@ -167,15 +179,6 @@
 ### Course
 
 - [CMU Introduction to Computer Systems — public schedule](https://www.cs.cmu.edu/~213/schedule.html)
-
-<details><summary>Additional curriculum topics (2)</summary>
-
-- Computer networking
-- Information theory
-
-These topics still require dedicated learning materials.
-
-</details>
 
 ---
 

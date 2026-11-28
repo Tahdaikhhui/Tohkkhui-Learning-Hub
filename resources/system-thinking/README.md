@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=system-thinking#library) · [Curriculum](../../CURRICULUM.md)
 
-**15 distinct links · 17 populated subdomains**
+**16 distinct links · 19 populated subdomains**
 
 ## Systems thinking
 
@@ -76,11 +76,23 @@
 
 - [Stanford Encyclopedia of Philosophy — Scientific Method](https://plato.stanford.edu/entries/scientific-method/)
 
+## Philosophy of technology
+
+### Research & essays
+
+- [Stanford Encyclopedia of Philosophy — Philosophy of Technology](https://plato.stanford.edu/entries/technology/)
+
 ## Learning science
 
 ### Practice
 
 - [The Learning Scientists — Downloadable Materials](https://www.learningscientists.org/downloadable-materials)
+
+## Interdisciplinary problem-solving
+
+### Book
+
+- [The Turing Way](https://book.the-turing-way.org/)
 
 ## Feedback and leverage
 
@@ -107,15 +119,13 @@
 - [NetLogo Web](https://www.netlogoweb.org/)
 - [Seeing Theory](https://seeing-theory.brown.edu/)
 
-<details><summary>Additional curriculum topics (7)</summary>
+<details><summary>Additional curriculum topics (5)</summary>
 
 - Network science
 - Cognitive biases
 - Mental models
 - First-principles reasoning
-- Philosophy of technology
 - Knowledge management
-- Interdisciplinary problem-solving
 
 These topics still require dedicated learning materials.
 

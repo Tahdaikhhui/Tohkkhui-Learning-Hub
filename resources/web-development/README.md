@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=web-development#library) · [Curriculum](../../CURRICULUM.md)
 
-**30 distinct links · 33 populated subdomains**
+**31 distinct links · 34 populated subdomains**
 
 ## HTML
 
@@ -164,6 +164,12 @@
 
 - [MDN Web Performance](https://developer.mozilla.org/en-US/docs/Web/Performance)
 
+## Browser internals
+
+### Documentation
+
+- [Chromium RenderingNG Architecture](https://developer.chrome.com/docs/chromium/renderingng-architecture)
+
 ## Full-stack engineering
 
 ### Course
@@ -213,14 +219,6 @@
 ### Documentation
 
 - [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
-
-<details><summary>Additional curriculum topics (1)</summary>
-
-- Browser internals
-
-These topics still require dedicated learning materials.
-
-</details>
 
 ---
 

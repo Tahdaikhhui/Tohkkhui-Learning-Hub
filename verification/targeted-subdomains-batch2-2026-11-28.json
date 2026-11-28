@@ -1,0 +1,241 @@
+{
+  "date": "2026-11-28",
+  "scope": "Public destination pages retrieved; provider course and textbook descriptions inspected. No independent audio playback, account-specific or nested-course verification. Cross references to previous entries are not new verification claims.",
+  "newPages": [
+    {
+      "url": "https://beej.us/guide/bgnet/",
+      "title": "Beej's Guide to Network Programming",
+      "domain": "cs-fundamentals",
+      "topic": "Computer networking",
+      "basis": "Public online socket programming book; optional print edition."
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/",
+      "title": "MIT Information Theory",
+      "domain": "cs-fundamentals",
+      "topic": "Information theory",
+      "basis": "Graduate course on entropy, coding and compression."
+    },
+    {
+      "url": "https://developer.chrome.com/docs/chromium/renderingng-architecture",
+      "title": "Chromium RenderingNG Architecture",
+      "domain": "web-development",
+      "topic": "Browser internals",
+      "basis": "Browser rendering architecture."
+    },
+    {
+      "url": "https://www.nist.gov/publications/guide-integrating-forensic-techniques-incident-response",
+      "title": "NIST Guide to Integrating Forensic Techniques into Incident Response",
+      "domain": "cybersecurity",
+      "topic": "Digital forensics",
+      "basis": "Public guide for defensive incident investigation."
+    },
+    {
+      "url": "https://www.hackerone.com/hackers/hacker101",
+      "title": "Hacker101",
+      "domain": "cybersecurity",
+      "topic": "Bug bounty fundamentals",
+      "basis": "Educational ethical hacking material; use authorized labs only."
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/crash-course/production-ml-systems",
+      "title": "Google ML Crash Course — Production ML Systems",
+      "domain": "machine-learning",
+      "topic": "MLOps",
+      "basis": "Production system considerations."
+    },
+    {
+      "url": "https://huggingface.co/learn/diffusion-course/unit0/1",
+      "title": "Hugging Face Diffusion Models Course",
+      "domain": "machine-learning",
+      "topic": "Generative models",
+      "basis": "Free course material; optional compute costs."
+    },
+    {
+      "url": "https://spark.apache.org/docs/latest/quick-start.html",
+      "title": "Apache Spark Quick Start",
+      "domain": "data-science",
+      "topic": "Big data",
+      "basis": "Distributed data processing examples."
+    },
+    {
+      "url": "https://archive.ics.uci.edu/",
+      "title": "UCI Machine Learning Repository",
+      "domain": "data-science",
+      "topic": "Open datasets",
+      "basis": "Public dataset directory; check dataset-specific terms."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding",
+      "title": "Azure Architecture — Sharding Pattern",
+      "domain": "system-design",
+      "topic": "Sharding",
+      "basis": "Database partitioning patterns."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+      "title": "Azure Architecture — Web API Design",
+      "domain": "system-design",
+      "topic": "API architecture",
+      "basis": "API design principles."
+    },
+    {
+      "url": "https://www.w3.org/TR/did/",
+      "title": "W3C Decentralized Identifiers",
+      "domain": "blockchain",
+      "topic": "Distributed identity",
+      "basis": "Technical standard for decentralized identity."
+    },
+    {
+      "url": "https://ethereum.org/developers/docs/networks/",
+      "title": "Ethereum Networks",
+      "domain": "blockchain",
+      "topic": "Authorized local and test-network development",
+      "basis": "Network types and test environments; avoid real-fund transactions."
+    },
+    {
+      "url": "https://threejs.org/manual/pages/fundamentals.html",
+      "title": "Three.js Fundamentals",
+      "domain": "animation-vfx",
+      "topic": "Three.js",
+      "basis": "Interactive 3D graphics tutorial."
+    },
+    {
+      "url": "https://threejs.org/manual/pages/lights.html",
+      "title": "Three.js Lights",
+      "domain": "animation-vfx",
+      "topic": "Lighting",
+      "basis": "Lighting techniques for 3D scenes."
+    },
+    {
+      "url": "https://threejs.org/manual/pages/textures.html",
+      "title": "Three.js Textures",
+      "domain": "animation-vfx",
+      "topic": "Texturing",
+      "basis": "Texture mapping and image sampling."
+    },
+    {
+      "url": "https://threejs.org/manual/pages/animation-system.html",
+      "title": "Three.js Animation System",
+      "domain": "animation-vfx",
+      "topic": "3D animation",
+      "basis": "Animation clips, skeletal models and morph targets."
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations",
+      "title": "MDN Canvas Basic Animations",
+      "domain": "animation-vfx",
+      "topic": "2D animation",
+      "basis": "Canvas animation exercises."
+    },
+    {
+      "url": "https://wiki.inkscape.org/wiki/Tutorials_and_help",
+      "title": "Inkscape Tutorials and Help",
+      "domain": "animation-vfx",
+      "topic": "Graphic design",
+      "basis": "Vector design tutorial directory; external links have varying terms."
+    },
+    {
+      "url": "https://openstax.org/books/principles-marketing/pages/preface",
+      "title": "OpenStax Principles of Marketing",
+      "domain": "tech-startup",
+      "topic": "Market research",
+      "basis": "Free full textbook with chapters on market research, branding, sales and digital marketing."
+    },
+    {
+      "url": "https://ocw.mit.edu/course-lists/entrepreneurship-core-courses-5/",
+      "title": "MIT Entrepreneurship Core Courses",
+      "domain": "tech-startup",
+      "topic": "Innovation",
+      "basis": "University course directory on innovation and business creation."
+    },
+    {
+      "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=2796",
+      "title": "OpenLearn Project Management — The Start of the Project Journey",
+      "domain": "tech-startup",
+      "topic": "Project management",
+      "basis": "Open course; free account for enrollment and progress."
+    },
+    {
+      "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/",
+      "title": "Purdue OWL Professional and Technical Writing",
+      "domain": "interview-prep",
+      "topic": "Professional writing",
+      "basis": "Public guides to professional communication."
+    },
+    {
+      "url": "https://www.career.berkeley.edu/prepare-for-success/resumes/",
+      "title": "UC Berkeley Resume Guide",
+      "domain": "interview-prep",
+      "topic": "Resume development",
+      "basis": "Resume writing guidance."
+    },
+    {
+      "url": "https://www.career.berkeley.edu/prepare-for-success/interviewing/",
+      "title": "UC Berkeley Interview Process Overview",
+      "domain": "interview-prep",
+      "topic": "Behavioral interviews",
+      "basis": "Interview preparation and behavioral question guidance."
+    },
+    {
+      "url": "https://www.career.berkeley.edu/start-exploring/informational-interviews/",
+      "title": "UC Berkeley Informational Interviews",
+      "domain": "interview-prep",
+      "topic": "Career planning",
+      "basis": "Career exploration through professional conversations."
+    },
+    {
+      "url": "https://www.career.berkeley.edu/prepare-for-success/cover-letters/",
+      "title": "UC Berkeley Cover Letter Guide",
+      "domain": "interview-prep",
+      "topic": "Professional writing",
+      "basis": "Cover letter guidance and examples."
+    },
+    {
+      "url": "https://www.3blue1brown.com/lessons/neural-networks/",
+      "title": "3Blue1Brown — What Is a Neural Network?",
+      "domain": "ai",
+      "topic": "Neural networks",
+      "basis": "Creator-hosted English lesson with written explanation."
+    },
+    {
+      "url": "https://christophm.github.io/interpretable-ml-book/",
+      "title": "Interpretable Machine Learning",
+      "domain": "ai",
+      "topic": "Interpretability",
+      "basis": "Free online book on explaining model predictions."
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/6-801-machine-vision-fall-2004/",
+      "title": "MIT Machine Vision",
+      "domain": "ai",
+      "topic": "Computer vision",
+      "basis": "Lecture notes, readings and exams."
+    },
+    {
+      "url": "https://huggingface.co/learn/agents-course/unit1/agent-steps-and-structure",
+      "title": "Hugging Face — Thought-Action-Observation Cycle",
+      "domain": "ai-agents",
+      "topic": "Planning and reasoning",
+      "basis": "Agent reasoning and action cycle."
+    },
+    {
+      "url": "https://huggingface.co/learn/agents-course/unit4/introduction",
+      "title": "Hugging Face Agents Course — Final Unit",
+      "domain": "ai-agents",
+      "topic": "Agent evaluation",
+      "basis": "Agent evaluation assignment and benchmark; optional compute may cost."
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/technology/",
+      "title": "Stanford Encyclopedia of Philosophy — Philosophy of Technology",
+      "domain": "system-thinking",
+      "topic": "Philosophy of technology",
+      "basis": "Scholarly introduction to philosophy of technology."
+    }
+  ],
+  "distinct": 295,
+  "placements": 457,
+  "filled": 375,
+  "total": 408
+}

@@ -1,6 +1,6 @@
 # Free learning library — source notes
 
-262 distinct educational URLs across 15 domains. The latest addition includes direct instructional chapters and provider documentation as well as books and courses. Previous selection preserved without blanket re-verification; cloud services may incur charges.
+295 distinct educational URLs across 15 domains. New additions include directly inspected public learning pages. Earlier selection retained without re-verification. Optional compute, certificates and hosting may cost.
 
 [New review evidence](verification/review-2026-11-28-expansion.json)
 
@@ -391,3 +391,40 @@
 - [Stanford Encyclopedia of Philosophy — Scientific Method](https://plato.stanford.edu/entries/scientific-method/) — Scholarly overview of scientific methodology.
 - [Stanford Encyclopedia of Philosophy — Classical Logic](https://plato.stanford.edu/entries/logic-classical/) — Scholarly overview of classical logic.
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — Public AI risk management guidance.
+
+
+## Second targeted subdomain expansion
+
+- [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/) — Public online socket programming book; optional print edition.
+- [MIT Information Theory](https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/) — Graduate course on entropy, coding and compression.
+- [Chromium RenderingNG Architecture](https://developer.chrome.com/docs/chromium/renderingng-architecture) — Browser rendering architecture.
+- [NIST Guide to Integrating Forensic Techniques into Incident Response](https://www.nist.gov/publications/guide-integrating-forensic-techniques-incident-response) — Public guide for defensive incident investigation.
+- [Hacker101](https://www.hackerone.com/hackers/hacker101) — Educational ethical hacking material; use authorized labs only.
+- [Google ML Crash Course — Production ML Systems](https://developers.google.com/machine-learning/crash-course/production-ml-systems) — Production system considerations.
+- [Hugging Face Diffusion Models Course](https://huggingface.co/learn/diffusion-course/unit0/1) — Free course material; optional compute costs.
+- [Apache Spark Quick Start](https://spark.apache.org/docs/latest/quick-start.html) — Distributed data processing examples.
+- [UCI Machine Learning Repository](https://archive.ics.uci.edu/) — Public dataset directory; check dataset-specific terms.
+- [Azure Architecture — Sharding Pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding) — Database partitioning patterns.
+- [Azure Architecture — Web API Design](https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design) — API design principles.
+- [W3C Decentralized Identifiers](https://www.w3.org/TR/did/) — Technical standard for decentralized identity.
+- [Ethereum Networks](https://ethereum.org/developers/docs/networks/) — Network types and test environments; avoid real-fund transactions.
+- [Three.js Fundamentals](https://threejs.org/manual/pages/fundamentals.html) — Interactive 3D graphics tutorial.
+- [Three.js Lights](https://threejs.org/manual/pages/lights.html) — Lighting techniques for 3D scenes.
+- [Three.js Textures](https://threejs.org/manual/pages/textures.html) — Texture mapping and image sampling.
+- [Three.js Animation System](https://threejs.org/manual/pages/animation-system.html) — Animation clips, skeletal models and morph targets.
+- [MDN Canvas Basic Animations](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Basic_animations) — Canvas animation exercises.
+- [Inkscape Tutorials and Help](https://wiki.inkscape.org/wiki/Tutorials_and_help) — Vector design tutorial directory; external links have varying terms.
+- [OpenStax Principles of Marketing](https://openstax.org/books/principles-marketing/pages/preface) — Free full textbook with chapters on market research, branding, sales and digital marketing.
+- [MIT Entrepreneurship Core Courses](https://ocw.mit.edu/course-lists/entrepreneurship-core-courses-5/) — University course directory on innovation and business creation.
+- [OpenLearn Project Management — The Start of the Project Journey](https://www.open.edu/openlearn/mod/oucontent/view.php?id=2796) — Open course; free account for enrollment and progress.
+- [Purdue OWL Professional and Technical Writing](https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/) — Public guides to professional communication.
+- [UC Berkeley Resume Guide](https://www.career.berkeley.edu/prepare-for-success/resumes/) — Resume writing guidance.
+- [UC Berkeley Interview Process Overview](https://www.career.berkeley.edu/prepare-for-success/interviewing/) — Interview preparation and behavioral question guidance.
+- [UC Berkeley Informational Interviews](https://www.career.berkeley.edu/start-exploring/informational-interviews/) — Career exploration through professional conversations.
+- [UC Berkeley Cover Letter Guide](https://www.career.berkeley.edu/prepare-for-success/cover-letters/) — Cover letter guidance and examples.
+- [3Blue1Brown — What Is a Neural Network?](https://www.3blue1brown.com/lessons/neural-networks/) — Creator-hosted English lesson with written explanation.
+- [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/) — Free online book on explaining model predictions.
+- [MIT Machine Vision](https://ocw.mit.edu/courses/6-801-machine-vision-fall-2004/) — Lecture notes, readings and exams.
+- [Hugging Face — Thought-Action-Observation Cycle](https://huggingface.co/learn/agents-course/unit1/agent-steps-and-structure) — Agent reasoning and action cycle.
+- [Hugging Face Agents Course — Final Unit](https://huggingface.co/learn/agents-course/unit4/introduction) — Agent evaluation assignment and benchmark; optional compute may cost.
+- [Stanford Encyclopedia of Philosophy — Philosophy of Technology](https://plato.stanford.edu/entries/technology/) — Scholarly introduction to philosophy of technology.

@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=machine-learning#library) · [Curriculum](../../CURRICULUM.md)
 
-**28 distinct links · 24 populated subdomains**
+**32 distinct links · 26 populated subdomains**
 
 ## Mathematical foundations
 
@@ -86,6 +86,10 @@
 
 - [Deep Learning — Goodfellow, Bengio and Courville](https://www.deeplearningbook.org/)
 
+### Video lessons
+
+- [3Blue1Brown — What Is a Neural Network?](https://www.3blue1brown.com/lessons/neural-networks/)
+
 ## Deep learning
 
 ### Course
@@ -120,6 +124,12 @@
 
 - [Dive into Deep Learning — Attention](https://d2l.ai/chapter_attention/index.html)
 
+## Generative models
+
+### Course
+
+- [Hugging Face Diffusion Models Course](https://huggingface.co/learn/diffusion-course/unit0/1)
+
 ## Model training
 
 ### Course
@@ -139,6 +149,16 @@
 ### Documentation
 
 - [scikit-learn metrics and scoring](https://scikit-learn.org/stable/modules/model_evaluation.html)
+
+### Book
+
+- [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/)
+
+## MLOps
+
+### Course
+
+- [Google ML Crash Course — Production ML Systems](https://developers.google.com/machine-learning/crash-course/production-ml-systems)
 
 ## Research implementation
 
@@ -170,10 +190,8 @@
 
 - [JAX documentation](https://docs.jax.dev/en/latest/)
 
-<details><summary>Additional curriculum topics (3)</summary>
+<details><summary>Additional curriculum topics (1)</summary>
 
-- Generative models
-- MLOps
 - Scientific machine learning
 
 These topics still require dedicated learning materials.

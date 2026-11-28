@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=system-design#library) · [Curriculum](../../CURRICULUM.md)
 
-**16 distinct links · 19 populated subdomains**
+**18 distinct links · 23 populated subdomains**
 
 ## Software architecture
 
@@ -54,6 +54,12 @@
 
 - [PostgreSQL High Availability and Replication](https://www.postgresql.org/docs/current/high-availability.html)
 
+## Sharding
+
+### Documentation
+
+- [Azure Architecture — Sharding Pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding)
+
 ## Message queues
 
 ### Documentation
@@ -71,6 +77,18 @@
 ### Documentation
 
 - [Microservice architecture patterns](https://microservices.io/patterns/index.html)
+
+## API architecture
+
+### Documentation
+
+- [Azure Architecture — Web API Design](https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design)
+
+## Consistency models
+
+### Course
+
+- [MIT 6.5840 Distributed Systems](https://pdos.csail.mit.edu/6.824/)
 
 ## Fault tolerance
 
@@ -108,6 +126,12 @@
 
 - [The Architecture of Open Source Applications](https://aosabook.org/en/)
 
+## System design interview preparation
+
+### Book
+
+- [The Architecture of Open Source Applications](https://aosabook.org/en/)
+
 ## Architecture
 
 ### Documentation
@@ -125,17 +149,6 @@
 ### Documentation
 
 - [Azure Cloud Design Patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns/)
-
-<details><summary>Additional curriculum topics (4)</summary>
-
-- Sharding
-- API architecture
-- Consistency models
-- System design interview preparation
-
-These topics still require dedicated learning materials.
-
-</details>
 
 ---
 

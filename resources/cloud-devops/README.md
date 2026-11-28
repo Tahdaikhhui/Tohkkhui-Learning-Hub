@@ -2,13 +2,25 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=cloud-devops#library) · [Curriculum](../../CURRICULUM.md)
 
-**20 distinct links · 25 populated subdomains**
+**21 distinct links · 27 populated subdomains**
 
 ## Linux
 
 ### Documentation
 
 - [Linux Kernel documentation](https://www.kernel.org/doc/html/latest/)
+
+## Networking
+
+### Book
+
+- [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/)
+
+## Cloud fundamentals
+
+### Documentation
+
+- [AWS Documentation](https://docs.aws.amazon.com/)
 
 ## AWS
 
@@ -167,11 +179,9 @@
 
 - [Ansible getting started](https://docs.ansible.com/projects/ansible/latest/getting_started/index.html)
 
-<details><summary>Additional curriculum topics (5)</summary>
+<details><summary>Additional curriculum topics (3)</summary>
 
 - System administration
-- Networking
-- Cloud fundamentals
 - Platform engineering
 - Cost management
 

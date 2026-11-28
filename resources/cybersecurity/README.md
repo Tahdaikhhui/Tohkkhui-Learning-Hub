@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=cybersecurity#library) · [Curriculum](../../CURRICULUM.md)
 
-**15 distinct links · 20 populated subdomains**
+**19 distinct links · 25 populated subdomains**
 
 ## Security fundamentals
 
@@ -17,6 +17,18 @@
 ### Course
 
 - [Harvard CS50 Cybersecurity](https://cs50.harvard.edu/cybersecurity/)
+
+## Networking
+
+### Book
+
+- [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/)
+
+## Linux administration
+
+### Documentation
+
+- [Linux Kernel documentation](https://www.kernel.org/doc/html/latest/)
 
 ## Cryptography
 
@@ -66,6 +78,18 @@
 
 - [MITRE ATT&CK](https://attack.mitre.org/)
 
+## Digital forensics
+
+### Research & essays
+
+- [NIST Guide to Integrating Forensic Techniques into Incident Response](https://www.nist.gov/publications/guide-integrating-forensic-techniques-incident-response)
+
+## Incident response
+
+### Research & essays
+
+- [NIST Guide to Integrating Forensic Techniques into Incident Response](https://www.nist.gov/publications/guide-integrating-forensic-techniques-incident-response)
+
 ## Mobile security
 
 ### Documentation
@@ -84,6 +108,12 @@
 
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
 - [NIST Privacy Framework](https://www.nist.gov/privacy-framework)
+
+## Bug bounty fundamentals
+
+### Course
+
+- [Hacker101](https://www.hackerone.com/hackers/hacker101)
 
 ## Security certification preparation
 
@@ -134,16 +164,11 @@
 
 - [MIT Computer Systems Security](https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/)
 
-<details><summary>Additional curriculum topics (8)</summary>
+<details><summary>Additional curriculum topics (3)</summary>
 
-- Networking
-- Linux administration
-- Digital forensics
-- Incident response
 - Malware analysis fundamentals
 - Reverse engineering in controlled environments
 - Cloud security
-- Bug bounty fundamentals
 
 These topics still require dedicated learning materials.
 

@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=data-science#library) · [Curriculum](../../CURRICULUM.md)
 
-**24 distinct links · 22 populated subdomains**
+**26 distinct links · 26 populated subdomains**
 
 ## Python for data science
 
@@ -108,11 +108,35 @@
 
 - [StatQuest video index](https://statquest.org/video_index.html)
 
+## Experiment design
+
+### Book
+
+- [The Turing Way](https://book.the-turing-way.org/)
+
 ## Time-series analysis
 
 ### Documentation
 
 - [pandas Time Series](https://pandas.pydata.org/docs/user_guide/timeseries.html)
+
+## Big data
+
+### Documentation
+
+- [Apache Spark Quick Start](https://spark.apache.org/docs/latest/quick-start.html)
+
+## Data engineering
+
+### Documentation
+
+- [Apache Spark Quick Start](https://spark.apache.org/docs/latest/quick-start.html)
+
+## Open datasets
+
+### Practice
+
+- [UCI Machine Learning Repository](https://archive.ics.uci.edu/)
 
 ## Research reproducibility
 
@@ -156,15 +180,11 @@
 
 - [From Data to Viz](https://www.data-to-viz.com/)
 
-<details><summary>Additional curriculum topics (7)</summary>
+<details><summary>Additional curriculum topics (3)</summary>
 
 - Excel
 - Tableau learning resources
-- Experiment design
 - Causal inference
-- Big data
-- Data engineering
-- Open datasets
 
 These topics still require dedicated learning materials.
 

@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=ai-agents#library) · [Curriculum](../../CURRICULUM.md)
 
-**16 distinct links · 23 populated subdomains**
+**18 distinct links · 25 populated subdomains**
 
 ## Agent architectures
 
@@ -28,6 +28,12 @@
 
 - [Model Context Protocol](https://modelcontextprotocol.io/docs/getting-started/intro)
 
+## Planning and reasoning
+
+### Course
+
+- [Hugging Face — Thought-Action-Observation Cycle](https://huggingface.co/learn/agents-course/unit1/agent-steps-and-structure)
+
 ## Agent memory
 
 ### Documentation
@@ -51,6 +57,12 @@
 ### Documentation
 
 - [LangChain Deep Agents Retrieval](https://docs.langchain.com/oss/python/deepagents/retrieval)
+
+## Agent evaluation
+
+### Course
+
+- [Hugging Face Agents Course — Final Unit](https://huggingface.co/learn/agents-course/unit4/introduction)
 
 ## LangChain
 
@@ -146,10 +158,8 @@
 
 - [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview)
 
-<details><summary>Additional curriculum topics (4)</summary>
+<details><summary>Additional curriculum topics (2)</summary>
 
-- Planning and reasoning
-- Agent evaluation
 - Enterprise automation
 - Research agents
 

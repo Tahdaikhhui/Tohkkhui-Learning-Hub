@@ -1,6 +1,6 @@
 # Curriculum directory
 
-15 domains · 408 topic headings · 322 populated. Cross-domain references are not counted as additional distinct URLs. A populated topic is not necessarily a complete curriculum.
+15 domains · 408 topic headings · 375 populated. Cross-domain references are not counted as additional distinct URLs. A populated topic is not necessarily a complete curriculum.
 
 ## Computer Science Fundamentals
 
@@ -15,7 +15,7 @@
 - Computer organization — 2 resource links
 - Computer architecture — 2 resource links
 - Operating systems — 2 resource links
-- Computer networking
+- Computer networking — 1 resource links
 - Database systems — 1 resource links
 - Theory of computation — 1 resource links
 - Automata theory — 1 resource links
@@ -26,7 +26,7 @@
 - Numerical computing — 1 resource links
 - Human-computer interaction — 1 resource links
 - Software engineering foundations — 1 resource links
-- Information theory
+- Information theory — 1 resource links
 - Computer science research methods — 1 resource links
 - Computer science basics — 1 resource links
 - Programming abstractions — 1 resource links
@@ -108,7 +108,7 @@
 - Web security — 1 resource links
 - Progressive web applications — 1 resource links
 - Web performance — 1 resource links
-- Browser internals
+- Browser internals — 1 resource links
 - Full-stack engineering — 3 resource links
 - Web deployment — 1 resource links
 - Web fundamentals — 1 resource links
@@ -122,8 +122,8 @@
 [Open library](resources/cybersecurity/README.md)
 
 - Security fundamentals — 3 resource links
-- Networking
-- Linux administration
+- Networking — 1 resource links
+- Linux administration — 1 resource links
 - Cryptography — 1 resource links
 - Ethical hacking — 1 resource links
 - Authorized penetration-testing labs — 1 resource links
@@ -132,15 +132,15 @@
 - Threat modeling — 1 resource links
 - Security operations — 1 resource links
 - Defensive security — 1 resource links
-- Digital forensics
-- Incident response
+- Digital forensics — 1 resource links
+- Incident response — 1 resource links
 - Malware analysis fundamentals
 - Reverse engineering in controlled environments
 - Cloud security
 - Mobile security — 1 resource links
 - Identity and access management — 1 resource links
 - Governance, risk and compliance — 2 resource links
-- Bug bounty fundamentals
+- Bug bounty fundamentals — 1 resource links
 - Security certification preparation — 1 resource links
 - Web security — 1 resource links
 - Legal practice — 1 resource links
@@ -161,8 +161,8 @@
 - Reasoning systems — 1 resource links
 - Expert systems
 - Natural language processing — 2 resource links
-- Computer vision — 2 resource links
-- Neural networks — 1 resource links
+- Computer vision — 3 resource links
+- Neural networks — 2 resource links
 - Generative AI — 1 resource links
 - Large language models — 1 resource links
 - Transformers — 1 resource links
@@ -173,7 +173,7 @@
 - Model evaluation — 1 resource links
 - AI ethics — 1 resource links
 - AI safety and alignment — 1 resource links
-- Interpretability
+- Interpretability — 1 resource links
 - Robotics
 - Reinforcement learning foundations — 1 resource links
 - Artificial general intelligence research
@@ -190,12 +190,12 @@
 - Tool calling — 1 resource links
 - Function calling — 1 resource links
 - Model Context Protocol — 1 resource links
-- Planning and reasoning
+- Planning and reasoning — 1 resource links
 - Agent memory — 1 resource links
 - Multi-agent systems — 1 resource links
 - Workflow automation — 1 resource links
 - Retrieval systems — 1 resource links
-- Agent evaluation
+- Agent evaluation — 1 resource links
 - LangChain — 1 resource links
 - LangGraph — 1 resource links
 - AutoGen — 1 resource links
@@ -230,15 +230,15 @@
 - Reinforcement learning — 1 resource links
 - Feature engineering — 1 resource links
 - Classical machine learning — 1 resource links
-- Neural networks — 1 resource links
+- Neural networks — 2 resource links
 - Deep learning — 5 resource links
 - CNNs — 1 resource links
 - Recurrent models — 1 resource links
 - Transformers — 1 resource links
-- Generative models
+- Generative models — 1 resource links
 - Model training — 1 resource links
-- Model evaluation — 3 resource links
-- MLOps
+- Model evaluation — 4 resource links
+- MLOps — 1 resource links
 - Scientific machine learning
 - Research implementation — 1 resource links
 - Foundations — 1 resource links
@@ -266,12 +266,12 @@
 - Power BI — 1 resource links
 - Tableau learning resources
 - Statistical inference — 1 resource links
-- Experiment design
+- Experiment design — 1 resource links
 - Causal inference
 - Time-series analysis — 1 resource links
-- Big data
-- Data engineering
-- Open datasets
+- Big data — 1 resource links
+- Data engineering — 1 resource links
+- Open datasets — 1 resource links
 - Research reproducibility — 1 resource links
 - R — 1 resource links
 - Python — 1 resource links
@@ -286,8 +286,8 @@
 
 - Linux — 1 resource links
 - System administration
-- Networking
-- Cloud fundamentals
+- Networking — 1 resource links
+- Cloud fundamentals — 1 resource links
 - AWS — 1 resource links
 - Azure — 1 resource links
 - Google Cloud — 1 resource links
@@ -326,19 +326,19 @@
 - Caching — 1 resource links
 - Database architecture — 1 resource links
 - Data replication — 1 resource links
-- Sharding
+- Sharding — 1 resource links
 - Message queues — 1 resource links
 - Event-driven architecture — 1 resource links
 - Microservices — 1 resource links
-- API architecture
-- Consistency models
+- API architecture — 1 resource links
+- Consistency models — 1 resource links
 - Fault tolerance — 1 resource links
 - High availability — 1 resource links
 - Reliability engineering — 1 resource links
 - Design patterns — 1 resource links
 - Performance engineering — 1 resource links
 - Architecture case studies — 1 resource links
-- System design interview preparation
+- System design interview preparation — 1 resource links
 - Architecture — 1 resource links
 - Reliability — 1 resource links
 - Cloud patterns — 1 resource links
@@ -358,9 +358,9 @@
 - Blockchain architecture — 1 resource links
 - Smart contract security — 2 resource links
 - Zero-knowledge proofs — 1 resource links
-- Distributed identity
+- Distributed identity — 1 resource links
 - Blockchain research
-- Authorized local and test-network development
+- Authorized local and test-network development — 1 resource links
 - Ethereum foundations — 1 resource links
 - Application development — 1 resource links
 
@@ -368,26 +368,26 @@
 
 [Open library](resources/animation-vfx/README.md)
 
-- Graphic design
+- Graphic design — 1 resource links
 - Digital illustration — 1 resource links
-- Visual communication
+- Visual communication — 1 resource links
 - Typography
-- Motion graphics
-- 2D animation
-- 3D animation
+- Motion graphics — 1 resource links
+- 2D animation — 1 resource links
+- 3D animation — 1 resource links
 - Blender
 - Modeling
-- Texturing
-- Rigging
-- Lighting
-- Rendering
+- Texturing — 1 resource links
+- Rigging — 1 resource links
+- Lighting — 1 resource links
+- Rendering — 1 resource links
 - Compositing — 1 resource links
 - Visual effects — 1 resource links
 - Video editing — 1 resource links
 - Cinematography
 - Creative coding — 2 resource links
 - WebGL — 1 resource links
-- Three.js
+- Three.js — 1 resource links
 - Game development — 3 resource links
 - Godot — 1 resource links
 - Unity learning materials — 1 resource links
@@ -409,23 +409,23 @@
 - Business models — 1 resource links
 - Product development — 1 resource links
 - Product management
-- Market research
+- Market research — 1 resource links
 - Customer discovery — 1 resource links
-- Startup strategy
+- Startup strategy — 1 resource links
 - Lean startup methodology
 - Business analytics — 1 resource links
 - Finance fundamentals — 1 resource links
 - Accounting — 1 resource links
-- Digital marketing
-- Branding
-- Sales
+- Digital marketing — 1 resource links
+- Branding — 1 resource links
+- Sales — 1 resource links
 - Negotiation — 1 resource links
-- Business communication
+- Business communication — 1 resource links
 - Operations — 1 resource links
 - Leadership — 2 resource links
-- Project management
-- Innovation
-- Technology commercialization
+- Project management — 1 resource links
+- Innovation — 1 resource links
+- Technology commercialization — 1 resource links
 - Business case studies — 1 resource links
 - Startup funding education
 - Startup foundations — 1 resource links
@@ -440,17 +440,17 @@
 - Data structures and algorithms — 3 resource links
 - Coding interview practice — 4 resource links
 - System design interviews — 1 resource links
-- Behavioral interviews
-- Communication skills
-- Resume development
+- Behavioral interviews — 1 resource links
+- Communication skills — 1 resource links
+- Resume development — 1 resource links
 - GitHub portfolio development — 1 resource links
-- Professional writing
-- Career planning
+- Professional writing — 2 resource links
+- Career planning — 1 resource links
 - Problem-solving — 1 resource links
 - Technical presentations
-- Workplace skills
-- Professional networking — 1 resource links
-- Certification preparation
+- Workplace skills — 1 resource links
+- Professional networking — 2 resource links
+- Certification preparation — 1 resource links
 - Coding interviews — 3 resource links
 - Algorithms — 2 resource links
 - System design — 1 resource links
@@ -476,10 +476,10 @@
 - Probabilistic thinking — 1 resource links
 - Research literacy — 1 resource links
 - Philosophy of science — 1 resource links
-- Philosophy of technology
+- Philosophy of technology — 1 resource links
 - Knowledge management
 - Learning science — 1 resource links
-- Interdisciplinary problem-solving
+- Interdisciplinary problem-solving — 1 resource links
 - Feedback and leverage — 1 resource links
 - Complexity — 1 resource links
 - Systems methods — 1 resource links

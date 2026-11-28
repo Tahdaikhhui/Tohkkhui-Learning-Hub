@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=blockchain#library) · [Curriculum](../../CURRICULUM.md)
 
-**10 distinct links · 13 populated subdomains**
+**12 distinct links · 15 populated subdomains**
 
 ## Cryptographic foundations
 
@@ -71,6 +71,18 @@
 
 - [Ethereum zero-knowledge rollups](https://ethereum.org/developers/docs/scaling/zk-rollups/)
 
+## Distributed identity
+
+### Documentation
+
+- [W3C Decentralized Identifiers](https://www.w3.org/TR/did/)
+
+## Authorized local and test-network development
+
+### Documentation
+
+- [Ethereum Networks](https://ethereum.org/developers/docs/networks/)
+
 ## Ethereum foundations
 
 ### Documentation
@@ -83,11 +95,9 @@
 
 - [Ethereum development tutorials](https://ethereum.org/developers/tutorials/)
 
-<details><summary>Additional curriculum topics (3)</summary>
+<details><summary>Additional curriculum topics (1)</summary>
 
-- Distributed identity
 - Blockchain research
-- Authorized local and test-network development
 
 These topics still require dedicated learning materials.
 
