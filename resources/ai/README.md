@@ -1,12 +1,12 @@
 # Artificial intelligence — Resource Library
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Original list](../../archive/v2-original-resources/ai.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Video selection policy](../../VIDEO-LANGUAGE-POLICY.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
 
 Understand AI systems, language models and ethics.
 
-**382 distinct URLs · 27 subtopics · 6 publisher-reviewed.**
+**361 distinct active links · 27 subtopics · 11 selected English-oriented video resources · 7 publisher-reviewed links.**
 
-Start with publisher-reviewed items. Imported learning-index entries are candidates, not individually verified free resources. Commercial or conditional listings are separated. Third-party content remains on its original site.
+Video listings prioritize established English-language educational channels and course providers. Individual recordings have not all been listened to; choose original English audio where available. Unconfirmed or mixed-language video links are excluded from this active library. Other resource candidates are not guaranteed free; check provider terms.
 
 ## Topic index
 
@@ -33,9 +33,9 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Industry Applications](#topic-21)
 - [Emerging Technologies](#topic-22)
 - [Foundations & general resources](#topic-23)
-- [Computer vision](#topic-24)
-- [Search & information retrieval](#topic-25)
-- [Generative AI & language models](#topic-26)
+- [Generative AI & language models](#topic-24)
+- [Computer vision](#topic-25)
+- [Search & information retrieval](#topic-26)
 - [Robotics](#topic-27)
 
 <a id="topic-1"></a>
@@ -57,7 +57,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [fast.ai Practical Deep Learning](https://course.fast.ai/) — Free learning; compute may cost · Publisher reviewed — Practical neural network course.
+- [fast.ai Practical Deep Learning](https://course.fast.ai/) — Free learning; compute may cost · Publisher reviewed
 - [Elements of AI](https://www.elementsofai.com/) — Unconfirmed · Candidate
 - [DeepLearning.AI Short Courses](https://www.deeplearning.ai/short-courses/) — Unconfirmed · Original listing
 - [Stanford CS324](https://web.stanford.edu/class/cs324/) — Unconfirmed · Original listing
@@ -78,7 +78,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Websites & documentation
 
-- [scikit-learn user guide](https://scikit-learn.org/stable/user_guide.html) — Free learning · Publisher reviewed — Machine learning library user guide.
+- [scikit-learn user guide](https://scikit-learn.org/stable/user_guide.html) — Free learning · Publisher reviewed
 - [Aider — AI pair programming in terminal](https://aider.chat/) — Listed free by source; access unconfirmed · Candidate
 - [Anthropic — Engineering blog](https://www.anthropic.com/engineering) — Listed free by source; access unconfirmed · Candidate
 - [Anthropic Claude documentation](https://docs.anthropic.com/) — Unconfirmed · Candidate
@@ -136,7 +136,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [fast.ai Practical Deep Learning](https://course.fast.ai/) — Free learning; compute may cost · Publisher reviewed — Practical neural network course.
+- [fast.ai Practical Deep Learning](https://course.fast.ai/) — Free learning; compute may cost · Publisher reviewed
 - [Berkeley CS285 (deep RL)](https://rail.eecs.berkeley.edu/deeprlcourse/) — Listed free by source; access unconfirmed · Candidate
 - [Berkeley LLM Agents course (Gorilla)](https://github.com/ShishirPatil/gorilla) — Listed free by source; access unconfirmed · Candidate
 - [Hugging Face — Learn (free courses)](https://huggingface.co/learn) — Listed free by source; access unconfirmed · Candidate
@@ -167,7 +167,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [fast.ai Practical Deep Learning](https://course.fast.ai/) — Free learning; compute may cost · Publisher reviewed — Practical neural network course.
+- [fast.ai Practical Deep Learning](https://course.fast.ai/) — Free learning; compute may cost · Publisher reviewed
 - [Advanced NLP using spaCy](https://course.spacy.io) — Listed free by source; access unconfirmed · Candidate
 - [Build a Deep Research Agent](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-40+V1) — Listed free by source; access unconfirmed · Candidate
 - [Building A Brain in 10 Minutes](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+T-FX-01+V1) — Listed free by source; access unconfirmed · Candidate
@@ -196,20 +196,6 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Deep Learning Specialization - Andrew Ng (Free to audit)](https://www.coursera.org/specializations/deep-learning) — Limited / conditional · Original listing
 
 </details>
-
-### YouTube & video
-
-- [Complete Deep Learning](https://www.youtube.com/playlist?list=PLZoTAELRMXVPGU70ZGsckrMdr0FteeRUi) — Listed free by source; access unconfirmed · Candidate
-- [Deep Learning with PyTorch](https://www.youtube.com/playlist?list=PLWKjhJtqVAbm3T2Eq1_KgloC7ogdXxdRa) — Listed free by source; access unconfirmed · Candidate
-- [Deep Learning With Tensorflow 2.0 and Keras](https://youtube.com/playlist?list=PLeo1K3hjS3uu7CxAacxVndI4bE_o3BDtO) — Listed free by source; access unconfirmed · Candidate
-- [Full Stack Computer Vision Tutorial with Tensorflow, Python, Tensorflow.JS with React.JS](https://www.youtube.com/playlist?list=PLgNJO2hghbmhUeJuv7PyVYgzhlgt2TcSr) — Listed free by source; access unconfirmed · Candidate
-- [Introduction to Reinforcement learning with David Silver](https://www.youtube.com/playlist?list=PLqYmG7hTraZBiG_XpjnPrSNw-1XQaM_gB) — Listed free by source; access unconfirmed · Candidate
-- [Neural Networks / Deep Learning](https://www.youtube.com/playlist?list=PLblh5JKOoLUIxGDQs4LFFD--41Vzf-ME1) — Listed free by source; access unconfirmed · Candidate
-- [NYU Deep Learning SP21](https://www.youtube.com/playlist?list=PLLHTzKZzVU9e6xUfG10TkTWApKSZCzuBI) — Listed free by source; access unconfirmed · Candidate
-- [NYU Deep Learning SP22](https://www.youtube.com/playlist?list=PLLHTzKZzVU9f3kmEta5dlkMXgtD1LxHzT) — Listed free by source; access unconfirmed · Candidate
-- [Recurrent Neural Network](https://www.youtube.com/playlist?list=PLuhqtP7jdD8ARBnzj8SZwNFhwWT89fAFr) — Listed free by source; access unconfirmed · Candidate
-- [Stanford CS224N: Natural Language Processing with Deep Learning](https://www.youtube.com/playlist?list=PLoROMvodv4rOSH4v6133s9LFPRHjEmbmJ) — Listed free by source; access unconfirmed · Candidate
-- [Stanford CS230: Deep Learning](https://www.youtube.com/playlist?list=PLoROMvodv4rOABXSygHTsbvUz4G_YQhOb) — Listed free by source; access unconfirmed · Candidate
 
 <a id="topic-5"></a>
 
@@ -255,7 +241,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [Hugging Face Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) — Free learning; compute may cost · Publisher reviewed — Agent fundamentals, tools and practical exercises.
+- [Hugging Face Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) — Free learning; compute may cost · Publisher reviewed
 - [AI Courses](https://software.intel.com/content/www/us/en/develop/topics/ai/training/courses.html) — Listed free by source; access unconfirmed · Candidate
 - [AI Engineering](https://amey-thakur.github.io/AI-ENGINEERING/) — Listed free by source; access unconfirmed · Candidate
 - [AI Fundamentals](https://www.udacity.com/course/ai-fundamentals--ud099) — Listed free by source; access unconfirmed · Candidate
@@ -280,14 +266,9 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Aml-2018 Ambient Intelligence](https://www.youtube.com/playlist?list=PLqRTLlwsxDL8fUcY2Y54sITILyJcTySpC) — Listed free by source; access unconfirmed · Candidate
-- [Artificial Intelligence on Google Cloud Platform](https://www.youtube.com/playlist?list=PL3N9eeOlCrP6Nhv4UFp67IsQ_TVDpXqXK) — Listed free by source; access unconfirmed · Candidate
-- [Artificial Intelligence Search Methods For Problem Solving](https://www.youtube.com/playlist?list=PLbMVogVj5nJSFZoiF6RDqyz_m6Srjx_MY) — Listed free by source; access unconfirmed · Candidate
-- [AWS Certified AI Practitioner (AIF-C01)](https://www.youtube.com/watch?v=WZeZZ8_W-M4) — Listed free by source; access unconfirmed · Candidate
-- [Large Language Models from Scratch](https://www.youtube.com/watch?v=lnA9DMvHtfI) — Listed free by source; access unconfirmed · Candidate
-- [NYU Artificial Intelligence SP24](https://www.youtube.com/playlist?list=PLLHTzKZzVU9cH26X9VQ14lIA0aPwZiZTx) — Listed free by source; access unconfirmed · Candidate
-- [Stanford CS221: Artificial Intelligence: Principles and Techniques \\| Autumn 2019](https://www.youtube.com/playlist?list=PLoROMvodv4rO1NB9TD4iUZ3qghGEGtqNX) — Listed free by source; access unconfirmed · Candidate
-- [Stanford CS224N: Natural Language Processing with Deep Learning](https://www.youtube.com/playlist?list=PLoROMvodv4rOSH4v6133s9LFPRHjEmbmJ) — Listed free by source; access unconfirmed · Candidate
+- [MIT OpenCourseWare channel](https://www.youtube.com/@mitocw) — Public videos; platform ads may appear · Publisher reviewed · English-oriented provider (audio not independently confirmed)
+- [Harvard CS50](https://www.youtube.com/@cs50) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Stanford Online](https://www.youtube.com/@stanfordonline) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
 
 <a id="topic-6"></a>
 
@@ -388,7 +369,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Websites & documentation
 
-- [Microsoft generative AI and agents module](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/) — Public module; related services may cost · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [Microsoft generative AI and agents module](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/) — Public module; related services may cost · Publisher reviewed
 - [Awesome ChatGPT Prompts](https://github.com/f/awesome-chatgpt-prompts) — Unconfirmed · Original listing
 - [LangChain Templates](https://github.com/langchain-ai/langchain-templates) — Unconfirmed · Original listing
 - [Learn Prompting](https://learnprompting.org/) — Unconfirmed · Original listing
@@ -401,11 +382,11 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [DeepLearningAI](https://www.youtube.com/@DeepLearningAI) — Unconfirmed · Original listing
-- [Google Research](https://www.youtube.com/@GoogleResearch) — Unconfirmed · Original listing
-- [Microsoft Research](https://www.youtube.com/@MicrosoftResearch) — Unconfirmed · Original listing
-- [OpenAI](https://www.youtube.com/@OpenAI) — Unconfirmed · Original listing
-- [Two Minute Papers](https://www.youtube.com/@TwoMinutePapers) — Unconfirmed · Original listing
+- [DeepLearningAI](https://www.youtube.com/@DeepLearningAI) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Google Research](https://www.youtube.com/@GoogleResearch) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Microsoft Research](https://www.youtube.com/@MicrosoftResearch) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [OpenAI](https://www.youtube.com/@OpenAI) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Two Minute Papers](https://www.youtube.com/@TwoMinutePapers) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 <a id="topic-11"></a>
 
@@ -575,37 +556,14 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [Hugging Face LLM Course](https://huggingface.co/docs/course/chapter1/1) — Free learning; compute may cost · Publisher reviewed — Free NLP and LLM course.
+- [Hugging Face LLM Course](https://huggingface.co/docs/course/chapter1/1) — Free learning; compute may cost · Publisher reviewed
 - [Stanford CS224N](https://web.stanford.edu/class/cs224n/) — Unconfirmed · Candidate
 
 ### YouTube & video
 
-- [3Blue1Brown neural networks](https://www.3blue1brown.com/topics/neural-networks) — Public video lessons · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [3Blue1Brown neural networks](https://www.3blue1brown.com/topics/neural-networks) — Public video lessons · Publisher reviewed · English-oriented provider (audio not independently confirmed)
 
 <a id="topic-24"></a>
-
-## Computer vision
-
-### Books
-
-- [Computer Vision](https://homepages.inf.ed.ac.uk/rbf/BOOKS/BANDB/bandb.htm) — Listed free by source; access unconfirmed · Candidate
-- [Computer Vision: Algorithms and Applications](https://szeliski.org/Book/) — Listed free by source; access unconfirmed · Candidate
-- [Computer Vision: Foundations and Applications](http://vision.stanford.edu/teaching/cs131_fall1718/files/cs131-class-notes.pdf) — Listed free by source; access unconfirmed · Candidate
-- [Computer Vision: Models, Learning, and Inference](http://www.computervisionmodels.com) — Listed free by source; access unconfirmed · Candidate
-- [Foundations of Computer Vision](https://visionbook.mit.edu) — Listed free by source; access unconfirmed · Candidate
-- [Programming Computer Vision with Python](http://programmingcomputervision.com) — Listed free by source; access unconfirmed · Candidate
-
-<a id="topic-25"></a>
-
-## Search & information retrieval
-
-### Books
-
-- [Information Retrieval: A Survey](http://www.csee.umbc.edu/csee/research/cadip/readings/IR.report.120600.book.pdf) — Listed free by source; access unconfirmed · Candidate
-- [Information Retrieval: Implementing and Evaluating Search Engines](https://mitmecsept.files.wordpress.com/2018/05/stefan-bc3bcttcher-charles-l-a-clarke-gordon-v-cormack-information-retrieval-implementing-and-evaluating-search-engines-2010-mit.pdf) — Listed free by source; access unconfirmed · Candidate
-- [Introduction to Information Retrieval](https://nlp.stanford.edu/IR-book/information-retrieval-book.html) — Listed free by source; access unconfirmed · Candidate
-
-<a id="topic-26"></a>
 
 ## Generative AI & language models
 
@@ -661,11 +619,31 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [AI Agents for Beginners](https://www.youtube.com/playlist?list=PLlrxD0HtieHgKcRjd5-8DT9TbwdlDO-OC) — Listed free by source; access unconfirmed · Candidate
-- [CS236: Deep Generative Models](https://www.youtube.com/playlist?list=PLoROMvodv4rPOWA-omMM6STXaWW4FvJT8) — Listed free by source; access unconfirmed · Candidate
-- [Deep Generative Models](https://www.youtube.com/playlist?list=PL2UML_KCiC0UPzjW9BjO-IW6dqliu9O4B) — Listed free by source; access unconfirmed · Candidate
-- [Understanding Large Language Models — Foundations and Safety (CS 194/294-267)](https://www.youtube.com/playlist?list=PLJ66BAXN6D8H_gRQJGjmbnS5qCWoxJNfe) — Listed free by source; access unconfirmed · Candidate
-- [Vibe Coding for Beginners](https://www.youtube.com/playlist?list=PLLRVNOCjAuec) — Listed free by source; access unconfirmed · Candidate
+- [Hugging Face YouTube](https://www.youtube.com/@HuggingFace) — Unconfirmed · Candidate · English-oriented provider (audio not independently confirmed)
+- [UC Berkeley — LLM Agents MOOC lecture syllabus](https://llmagents-learning.org/f24) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+
+<a id="topic-25"></a>
+
+## Computer vision
+
+### Books
+
+- [Computer Vision](https://homepages.inf.ed.ac.uk/rbf/BOOKS/BANDB/bandb.htm) — Listed free by source; access unconfirmed · Candidate
+- [Computer Vision: Algorithms and Applications](https://szeliski.org/Book/) — Listed free by source; access unconfirmed · Candidate
+- [Computer Vision: Foundations and Applications](http://vision.stanford.edu/teaching/cs131_fall1718/files/cs131-class-notes.pdf) — Listed free by source; access unconfirmed · Candidate
+- [Computer Vision: Models, Learning, and Inference](http://www.computervisionmodels.com) — Listed free by source; access unconfirmed · Candidate
+- [Foundations of Computer Vision](https://visionbook.mit.edu) — Listed free by source; access unconfirmed · Candidate
+- [Programming Computer Vision with Python](http://programmingcomputervision.com) — Listed free by source; access unconfirmed · Candidate
+
+<a id="topic-26"></a>
+
+## Search & information retrieval
+
+### Books
+
+- [Information Retrieval: A Survey](http://www.csee.umbc.edu/csee/research/cadip/readings/IR.report.120600.book.pdf) — Listed free by source; access unconfirmed · Candidate
+- [Information Retrieval: Implementing and Evaluating Search Engines](https://mitmecsept.files.wordpress.com/2018/05/stefan-bc3bcttcher-charles-l-a-clarke-gordon-v-cormack-information-retrieval-implementing-and-evaluating-search-engines-2010-mit.pdf) — Listed free by source; access unconfirmed · Candidate
+- [Introduction to Information Retrieval](https://nlp.stanford.edu/IR-book/information-retrieval-book.html) — Listed free by source; access unconfirmed · Candidate
 
 <a id="topic-27"></a>
 
@@ -688,21 +666,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Training Healthcare Robotics From Scratch Using Isaac for Healthcare](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-OV-52+V1) — Listed free by source; access unconfirmed · Candidate
 - [Transferring Robot Learning Policies From Simulation to Reality](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-OV-28+V1) — Listed free by source; access unconfirmed · Candidate
 
-### YouTube & video
-
-- [Free Robotics Course For School Students Certified Course By Coding Blocks Junior](https://youtube.com/playlist?list=PLhLbJ9UoJCvtlCNamtuDay41AG0JhQBKU) — Listed free by source; access unconfirmed · Candidate
-- [Introduction to RTOS](https://www.youtube.com/playlist?list=PLEBQazB0HUyQ4hAPU1cJED6t3DU0h34bz) — Listed free by source; access unconfirmed · Candidate
-- [Robotics 1](https://www.youtube.com/playlist?list=PLAQopGWlIcyaqDBW1zSKx7lHfVcOmWSWt) — Listed free by source; access unconfirmed · Candidate
-
 ## Practical project
 
 Compare two model outputs against a written evaluation rubric.
 
 ## Suggested study sequence
 
-1. Pick an introductory textbook or structured course.
-2. Read the official documentation while completing exercises.
-3. Build and test a practical project; write a short report on results and limitations.
-4. Use the research, videos and community resources for continued study.
-
-[Source credits and licenses](../../RESOURCE-SOURCES.md) · [Access review](../../RESOURCE-AUDIT.md)
+Choose a textbook or introductory course, consult official documentation, practice and document a small project, then deepen understanding through research and video lessons.

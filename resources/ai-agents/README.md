@@ -1,12 +1,12 @@
 # AI agents & automation — Resource Library
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Original list](../../archive/v2-original-resources/ai-agents.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Video selection policy](../../VIDEO-LANGUAGE-POLICY.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
 
 Explore coding agents, tool use and evaluation.
 
-**158 distinct URLs · 15 subtopics · 5 publisher-reviewed.**
+**142 distinct active links · 13 subtopics · 6 selected English-oriented video resources · 5 publisher-reviewed links.**
 
-Start with publisher-reviewed items. Imported learning-index entries are candidates, not individually verified free resources. Commercial or conditional listings are separated. Third-party content remains on its original site.
+Video listings prioritize established English-language educational channels and course providers. Individual recordings have not all been listened to; choose original English audio where available. Unconfirmed or mixed-language video links are excluded from this active library. Other resource candidates are not guaranteed free; check provider terms.
 
 ## Topic index
 
@@ -23,8 +23,6 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Research & evaluation](#topic-11)
 - [Retrieval & memory](#topic-12)
 - [Academic courses](#topic-13)
-- [Framework-specific courses](#topic-14)
-- [Single-lecture supplements](#topic-15)
 
 <a id="topic-1"></a>
 
@@ -69,6 +67,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Hugging Face — LLM Course](https://huggingface.co/learn/llm-course) — Listed free by source; access unconfirmed · Candidate
 - [Hugging Face — smol-course](https://huggingface.co/learn/smol-course) — Listed free by source; access unconfirmed · Candidate
 - [DeepLearning.AI Short Courses](https://www.deeplearning.ai/short-courses/) — Unconfirmed · Original listing
+
+### YouTube & video
+
+- [Hugging Face YouTube](https://www.youtube.com/@HuggingFace) — Unconfirmed · Candidate · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -130,9 +132,9 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Websites & documentation
 
-- [Hugging Face Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) — Free learning; compute may cost · Publisher reviewed — Agent fundamentals, tools and practical exercises.
-- [Model Context Protocol docs](https://modelcontextprotocol.io/docs/getting-started/intro) — Free learning; integrations may cost · Publisher reviewed — Model Context Protocol documentation.
-- [OpenCode documentation](https://opencode.ai/docs/) — Free learning; model usage may cost · Publisher reviewed — Open-source terminal coding agent documentation.
+- [Hugging Face Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) — Free learning; compute may cost · Publisher reviewed
+- [Model Context Protocol docs](https://modelcontextprotocol.io/docs/getting-started/intro) — Free learning; integrations may cost · Publisher reviewed
+- [OpenCode documentation](https://opencode.ai/docs/) — Free learning; model usage may cost · Publisher reviewed
 
 <a id="topic-5"></a>
 
@@ -157,14 +159,15 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [Hugging Face Agents Course (English)](https://huggingface.co/learn/agents-course/en/unit0/introduction) — Free course; account and compute conditions may apply · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
-- [Microsoft introduction to developing AI agents](https://learn.microsoft.com/en-us/training/modules/introduction-develop-ai-agents/) — Public module; services may cost · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [Hugging Face Agents Course (English)](https://huggingface.co/learn/agents-course/en/unit0/introduction) — Free course; account and compute conditions may apply · Publisher reviewed
+- [Microsoft introduction to developing AI agents](https://learn.microsoft.com/en-us/training/modules/introduction-develop-ai-agents/) — Public module; services may cost · Publisher reviewed
 - [Berkeley CS285 (deep RL)](https://rail.eecs.berkeley.edu/deeprlcourse/) — Listed free by source; access unconfirmed · Candidate
 - [Microsoft - AI Agents for Beginners — Course site](https://microsoft.github.io/ai-agents-for-beginners/) — Listed free by source; access unconfirmed · Candidate
 
 ### YouTube & video
 
-- [Hugging Face YouTube](https://www.youtube.com/@HuggingFace) — Unconfirmed · Candidate
+- [Hugging Face YouTube](https://www.youtube.com/@HuggingFace) — Unconfirmed · Candidate · English-oriented provider (audio not independently confirmed)
+- [UC Berkeley — LLM Agents MOOC lecture syllabus](https://llmagents-learning.org/f24) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -176,17 +179,13 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [Hugging Face Agents Course (English)](https://huggingface.co/learn/agents-course/en/unit0/introduction) — Free course; account and compute conditions may apply · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [Hugging Face Agents Course (English)](https://huggingface.co/learn/agents-course/en/unit0/introduction) — Free course; account and compute conditions may apply · Publisher reviewed
 - [Google / Kaggle - 5-Day AI Agents Intensive — Course site](https://www.kaggle.com/learn-guide/5-day-agents) — Listed free by source; access unconfirmed · Candidate
 - [Microsoft - AI Agents for Beginners — Course site](https://microsoft.github.io/ai-agents-for-beginners/) — Listed free by source; access unconfirmed · Candidate
 
 ### YouTube & video
 
-- [AI Agents for Beginners](https://www.youtube.com/playlist?list=PLlrxD0HtieHgKcRjd5-8DT9TbwdlDO-OC) — Listed free by source; access unconfirmed · Candidate
-- [freeCodeCamp - Guide to Agentic AI: Build a Python Coding Agent with Gemini — YouTube](https://www.youtube.com/watch?v=YtHdaXuOAks) — Listed free by source; access unconfirmed · Candidate
-- [Google / Kaggle - 5-Day AI Agents Intensive — YouTube](https://www.youtube.com/playlist?list=PLqFaTIg4myu9r7uRoNfbJhHUbLp-1t1YE) — Listed free by source; access unconfirmed · Candidate
-- [Hugging Face - AI Agents Course — YouTube](https://www.youtube.com/playlist?list=PLo2EIpI_JMQsw73Q7febEuUFBFcqIg2Mq) — Listed free by source; access unconfirmed · Candidate
-- [Microsoft - AI Agents for Beginners — Full course video](https://www.youtube.com/watch?v=OhI005_aJkA) — Listed free by source; access unconfirmed · Candidate
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
 
 <a id="topic-8"></a>
 
@@ -198,6 +197,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) — Access unconfirmed; check provider terms · Candidate
 - [MCP specification](https://modelcontextprotocol.io/specification/) — Unconfirmed · Candidate
 - [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) — Access unconfirmed; check provider terms · Candidate
+
+### YouTube & video
+
+- [TechWorld with Nana — DevOps and cloud](https://www.youtube.com/@TechWorldwithNana) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -269,14 +272,6 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Retrieval Augmented Generation for Production with LangChain & LlamaIndex](https://learn.activeloop.ai/courses/rag) — Listed free by source; access unconfirmed · Candidate
 - [Training & Fine-Tuning LLMs for Production](https://learn.activeloop.ai/courses/llms) — Listed free by source; access unconfirmed · Candidate
 
-### YouTube & video
-
-- [AI Agents for Beginners](https://www.youtube.com/playlist?list=PLlrxD0HtieHgKcRjd5-8DT9TbwdlDO-OC) — Listed free by source; access unconfirmed · Candidate
-- [CS236: Deep Generative Models](https://www.youtube.com/playlist?list=PLoROMvodv4rPOWA-omMM6STXaWW4FvJT8) — Listed free by source; access unconfirmed · Candidate
-- [Deep Generative Models](https://www.youtube.com/playlist?list=PL2UML_KCiC0UPzjW9BjO-IW6dqliu9O4B) — Listed free by source; access unconfirmed · Candidate
-- [Understanding Large Language Models — Foundations and Safety (CS 194/294-267)](https://www.youtube.com/playlist?list=PLJ66BAXN6D8H_gRQJGjmbnS5qCWoxJNfe) — Listed free by source; access unconfirmed · Candidate
-- [Vibe Coding for Beginners](https://www.youtube.com/playlist?list=PLLRVNOCjAuec) — Listed free by source; access unconfirmed · Candidate
-
 <a id="topic-11"></a>
 
 ## Research & evaluation
@@ -309,32 +304,9 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [CMU - Advanced NLP agent lectures — Course playlist](https://www.youtube.com/playlist?list=PL8PYTP1V4I8D4BeyjwWczukWq9d8PNyZp) — Listed free by source; access unconfirmed · Candidate
-- [Michigan State University - CSE 491/895 AI Agents — Channel](https://www.youtube.com/@ghassemi/videos) — Listed free by source; access unconfirmed · Candidate
-- [Michigan State University - CSE 491/895 AI Agents — Starting lecture](https://www.youtube.com/watch?v=Xn-OyfNQVv4) — Listed free by source; access unconfirmed · Candidate
-- [Stanford - CS329A Self-Improving AI Agents, Winter 2025 — YouTube](https://www.youtube.com/playlist?list=PL3058ht9NqT1NG6Y663elpHSDh-AW1TIr) — Listed free by source; access unconfirmed · Candidate
-- [UC Berkeley - Advanced LLM Agents MOOC, Spring 2025 — YouTube](https://www.youtube.com/playlist?list=PLS01nW3RtgorL3AW8REU9nGkzhvtn6Egn) — Listed free by source; access unconfirmed · Candidate
-- [UC Berkeley - Agentic AI, Fall 2025 — YouTube](https://www.youtube.com/playlist?list=PLS01nW3RtgoqGkm4UeqNeZLccW-OGc1fJ) — Listed free by source; access unconfirmed · Candidate
-- [UC Berkeley - LLM Agents MOOC, Fall 2024 — YouTube](https://www.youtube.com/playlist?list=PLS01nW3RtgopsNLeM936V4TNSsvvVglLc) — Listed free by source; access unconfirmed · Candidate
-
-<a id="topic-14"></a>
-
-## Framework-specific courses
-
-### YouTube & video
-
-- [Building Multi-Agent Systems with AutoGen, LangGraph & CrewAI — YouTube](https://www.youtube.com/playlist?list=PLdKd-j64gDcDjZgJw6bECfdcTx0YrrSVF) — Listed free by source; access unconfirmed · Candidate
-- [CrewAI Step-by-Step - Complete Course for Beginners — YouTube](https://www.youtube.com/watch?v=kBXYFaZ0EN0) — Listed free by source; access unconfirmed · Candidate
-- [freeCodeCamp - LangGraph Complete Course for Beginners — YouTube](https://www.youtube.com/watch?v=jGg_1h0qzaM) — Listed free by source; access unconfirmed · Candidate
-
-<a id="topic-15"></a>
-
-## Single-lecture supplements
-
-### YouTube & video
-
-- [KodeKloud - Don't Learn AI Agents Without Learning These Fundamentals — YouTube](https://www.youtube.com/watch?v=ZaPbP9DwBOE) — Listed free by source; access unconfirmed · Candidate
-- [Stanford - How to Build AI Agents, Prompt Engineering, and RAG — YouTube](https://www.youtube.com/watch?v=E1ytrEBe34I) — Listed free by source; access unconfirmed · Candidate
+- [Stanford Online](https://www.youtube.com/@stanfordonline) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [UC Berkeley — LLM Agents MOOC lecture syllabus](https://llmagents-learning.org/f24) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [UC Berkeley — public AI and decentralized intelligence courses](https://rdi.berkeley.edu/publicCourses) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
 
 ## Practical project
 
@@ -342,9 +314,4 @@ Build a local agent workflow with a small test suite and approval boundaries.
 
 ## Suggested study sequence
 
-1. Pick an introductory textbook or structured course.
-2. Read the official documentation while completing exercises.
-3. Build and test a practical project; write a short report on results and limitations.
-4. Use the research, videos and community resources for continued study.
-
-[Source credits and licenses](../../RESOURCE-SOURCES.md) · [Access review](../../RESOURCE-AUDIT.md)
+Choose a textbook or introductory course, consult official documentation, practice and document a small project, then deepen understanding through research and video lessons.

@@ -1,12 +1,12 @@
 # Cybersecurity — Resource Library
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Original list](../../archive/v2-original-resources/cybersecurity.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Video selection policy](../../VIDEO-LANGUAGE-POLICY.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
 
 Study defensive security and authorized practice labs.
 
-**273 distinct URLs · 9 subtopics · 4 publisher-reviewed.**
+**261 distinct active links · 9 subtopics · 17 selected English-oriented video resources · 4 publisher-reviewed links.**
 
-Start with publisher-reviewed items. Imported learning-index entries are candidates, not individually verified free resources. Commercial or conditional listings are separated. Third-party content remains on its original site.
+Video listings prioritize established English-language educational channels and course providers. Individual recordings have not all been listened to; choose original English audio where available. Unconfirmed or mixed-language video links are excluded from this active library. Other resource candidates are not guaranteed free; check provider terms.
 
 ## Topic index
 
@@ -96,16 +96,12 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [@TJ_Null’s OSCP Prep](https://youtube.com/playlist?list=PLidcsTyj9JXK-fnabFLVEvHinQ14Jy5tf) — Listed free by source; access unconfirmed · Candidate
-- [Full Length Hacking Courses](https://youtube.com/playlist?list=PLLKT__MCUeixqHJ1TRqrHsEd6_EdEvo47) — Listed free by source; access unconfirmed · Candidate
-- [Hacker Skills // OSINT (Information Gathering)](https://www.youtube.com/playlist?list=PLIhvC56v63IJ9SYBtdDsNnORfTNFCXR8_) — Listed free by source; access unconfirmed · Candidate
-- [Learn Ethical Hacking (CEH Journey)](https://www.youtube.com/playlist?list=PLIhvC56v63IIJZRa3lzK6IeBQOH_VFjUQ) — Listed free by source; access unconfirmed · Candidate
-- [Zero to Hero: A Practical Network Penetration Testing Course](https://www.youtube.com/playlist?list=PLLKT__MCUeiwBa7d7F_vN1GUwz_2TmVQj) — Listed free by source; access unconfirmed · Candidate
-- [David Bombal](https://www.youtube.com/c/DavidBombal) — Unconfirmed · Original listing
-- [HackerSploit](https://www.youtube.com/c/HackerSploit) — Unconfirmed · Original listing
-- [John Hammond](https://www.youtube.com/c/JohnHammond010) — Unconfirmed · Original listing
-- [NetworkChuck](https://www.youtube.com/c/NetworkChuck) — Unconfirmed · Original listing
-- [The Cyber Mentor](https://www.youtube.com/c/TheCyberMentor) — Unconfirmed · Original listing
+- [Professor Messer — Security+ videos](https://www.professormesser.com/sy0-701-secplus-resources/) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [David Bombal](https://www.youtube.com/c/DavidBombal) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [HackerSploit](https://www.youtube.com/c/HackerSploit) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [John Hammond](https://www.youtube.com/c/JohnHammond010) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [NetworkChuck](https://www.youtube.com/c/NetworkChuck) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [The Cyber Mentor](https://www.youtube.com/c/TheCyberMentor) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
@@ -228,17 +224,13 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [CompTIA N10-008 Network+ Training Course](https://www.youtube.com/playlist?list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G) — Listed free by source; access unconfirmed · Candidate
-- [Computer Networking Full Course - OSI Model Deep Dive with Real Life Examples](https://www.youtube.com/watch?v=IPvYjXCsTg8) — Listed free by source; access unconfirmed · Candidate
-- [Free CCNA 200-301 // Complete Course // NetworkChuck 2023](https://www.youtube.com/playlist?list=PLIhvC56v63IJVXv0GJcl9vO5Z6znCVb1P) — Listed free by source; access unconfirmed · Candidate
-- [CBT Nuggets Free Channel](https://www.youtube.com/user/cbtnuggets) — Unconfirmed · Original listing
-- [Computer Networking Crash Course - FreeCodeCamp](https://www.youtube.com/watch?v=qiQR5rTSshw) — Unconfirmed · Original listing
-- [Computer Networking: A Top-Down Approach](https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm) — Unconfirmed · Original listing
-- [David Bombal](https://www.youtube.com/c/DavidBombal) — Unconfirmed · Original listing
-- [Jeremy’s IT Lab](https://www.youtube.com/c/JeremysITLab) — Unconfirmed · Original listing
-- [Keith Barker Networking Free Videos](https://www.youtube.com/c/KeithBarker) — Unconfirmed · Original listing
-- [NetworkChuck](https://www.youtube.com/c/NetworkChuck) — Unconfirmed · Original listing
-- [Professor Messer](https://www.youtube.com/user/professormesser) — Unconfirmed · Original listing
+- [Professor Messer — Network+ videos](https://www.professormesser.com/get-n10-009-network-plus-certified/) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Computer Networking: A Top-Down Approach](https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [David Bombal](https://www.youtube.com/c/DavidBombal) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Jeremy’s IT Lab](https://www.youtube.com/c/JeremysITLab) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Keith Barker Networking Free Videos](https://www.youtube.com/c/KeithBarker) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [NetworkChuck](https://www.youtube.com/c/NetworkChuck) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Professor Messer](https://www.youtube.com/user/professormesser) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -270,11 +262,11 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Websites & documentation
 
-- [OWASP Web Security Testing Guide](https://owasp.org/projects/web-security-testing-guide) — Public guide; practice only with authorization · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [OWASP Web Security Testing Guide](https://owasp.org/projects/web-security-testing-guide) — Public guide; practice only with authorization · Publisher reviewed
 
 ### Courses
 
-- [PortSwigger Web Security Academy](https://portswigger.net/web-security) — Free learning; account may be needed · Publisher reviewed — Authorized web security training labs.
+- [PortSwigger Web Security Academy](https://portswigger.net/web-security) — Free learning; account may be needed · Publisher reviewed
 - [TryHackMe Free Path](https://tryhackme.com/) — Unconfirmed · Original listing
 
 <details><summary>Commercial, preview or conditional access (1)</summary>
@@ -285,11 +277,11 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [HackerSploit](https://www.youtube.com/c/HackerSploit) — Unconfirmed · Original listing
-- [John Hammond](https://www.youtube.com/c/JohnHammond010) — Unconfirmed · Original listing
-- [NahamSec (Bug Bounties & Live Hacking)](https://www.youtube.com/c/Nahamsec) — Unconfirmed · Original listing
-- [STÖK (Bug Bounty & Web Exploits)](https://www.youtube.com/c/STOKfredrik) — Unconfirmed · Original listing
-- [The Cyber Mentor](https://www.youtube.com/c/TheCyberMentor) — Unconfirmed · Original listing
+- [HackerSploit](https://www.youtube.com/c/HackerSploit) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [John Hammond](https://www.youtube.com/c/JohnHammond010) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [NahamSec (Bug Bounties & Live Hacking)](https://www.youtube.com/c/Nahamsec) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [STÖK (Bug Bounty & Web Exploits)](https://www.youtube.com/c/STOKfredrik) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [The Cyber Mentor](https://www.youtube.com/c/TheCyberMentor) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -346,11 +338,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [DFIR Diva](https://www.youtube.com/c/DFIRDiva) — Unconfirmed · Original listing
-- [John Strand (Security Onion & Blue Team)](https://www.youtube.com/user/strandjs) — Unconfirmed · Original listing
-- [Security Blue Team](https://www.youtube.com/c/SecurityBlueTeam) — Unconfirmed · Original listing
-- [Security Weekly](https://www.youtube.com/user/securityweeklytv) — Unconfirmed · Original listing
-- [Simply Cyber](https://www.youtube.com/c/SimplyCyber) — Unconfirmed · Original listing
+- [John Strand (Security Onion & Blue Team)](https://www.youtube.com/user/strandjs) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Security Blue Team](https://www.youtube.com/c/SecurityBlueTeam) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Security Weekly](https://www.youtube.com/user/securityweeklytv) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Simply Cyber](https://www.youtube.com/c/SimplyCyber) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -369,7 +360,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Websites & documentation
 
-- [PortSwigger Web Security Academy](https://portswigger.net/web-security) — Free learning; account may be needed · Publisher reviewed — Authorized web security training labs.
+- [PortSwigger Web Security Academy](https://portswigger.net/web-security) — Free learning; account may be needed · Publisher reviewed
 - [CISA Known Exploited Vulnerabilities](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) — Listed free by source; access unconfirmed · Candidate
 - [First.org (FIRST)](https://www.first.org/) — Listed free by source; access unconfirmed · Candidate
 - [Fuzzing (overview)](https://en.wikipedia.org/wiki/Fuzzing) — Listed free by source; access unconfirmed · Candidate
@@ -405,6 +396,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [CompTIA Security+ Free Study Resources](https://www.professormesser.com/security-plus/sy0-601/sy0-601-course-index/) — Unconfirmed · Original listing
 - [Practical Ethical Hacking (TCM Security - Free Materials)](https://academy.tcm-sec.com/) — Unconfirmed · Original listing
 
+### YouTube & video
+
+- [Professor Messer — Security+ videos](https://www.professormesser.com/sy0-701-secplus-resources/) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+
 ### Communities & extra resources
 
 - [LinkedIn Cybersecurity Career Guide (Free eBook)](https://opportunity.linkedin.com/en-us/cybersecurity) — Unconfirmed · Original listing
@@ -422,8 +417,8 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Practice & projects
 
-- [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) — Free learning · Publisher reviewed — Beginner command-line wargame on the provided lab.
-- [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/) — Free learning; local setup · Publisher reviewed — Open-source deliberately vulnerable training app.
+- [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) — Free learning · Publisher reviewed
+- [OWASP Juice Shop](https://owasp.org/www-project-juice-shop/) — Free learning; local setup · Publisher reviewed
 - [picoCTF](https://picoctf.org/) — Unconfirmed · Candidate
 
 <a id="topic-8"></a>
@@ -470,21 +465,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 - [Stanford Cryptography I](https://www.coursera.org/course/crypto) — Listed free by source; access unconfirmed · Candidate
 
-### YouTube & video
-
-- [Cryptography & Network Security](https://www.youtube.com/playlist?list=PLBlnK6fEyqRgJU3EsOYDTW7m6SUmW6kII) — Listed free by source; access unconfirmed · Candidate
-- [Cryptography Lecture Series](https://www.youtube.com/playlist?list=PL2jrku-ebl3H50FiEPr4erSJiJHURM9BX) — Listed free by source; access unconfirmed · Candidate
-- [Foundations of Cryptography](https://www.youtube.com/playlist?list=PLgMDNELGJ1CbdGLyn7OrVAP-IKg-0q2U2) — Listed free by source; access unconfirmed · Candidate
-
 ## Practical project
 
 Write a lab report covering evidence, impact and remediation.
 
 ## Suggested study sequence
 
-1. Pick an introductory textbook or structured course.
-2. Read the official documentation while completing exercises.
-3. Build and test a practical project; write a short report on results and limitations.
-4. Use the research, videos and community resources for continued study.
-
-[Source credits and licenses](../../RESOURCE-SOURCES.md) · [Access review](../../RESOURCE-AUDIT.md)
+Choose a textbook or introductory course, consult official documentation, practice and document a small project, then deepen understanding through research and video lessons.

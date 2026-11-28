@@ -1,12 +1,12 @@
 # Blockchain & Web3 — Resource Library
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Original list](../../archive/v2-original-resources/blockchain.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Video selection policy](../../VIDEO-LANGUAGE-POLICY.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
 
 Understand distributed ledgers and smart contracts.
 
-**149 distinct URLs · 13 subtopics · 4 publisher-reviewed.**
+**131 distinct active links · 13 subtopics · 17 selected English-oriented video resources · 4 publisher-reviewed links.**
 
-Start with publisher-reviewed items. Imported learning-index entries are candidates, not individually verified free resources. Commercial or conditional listings are separated. Third-party content remains on its original site.
+Video listings prioritize established English-language educational channels and course providers. Individual recordings have not all been listened to; choose original English audio where available. Unconfirmed or mixed-language video links are excluded from this active library. Other resource candidates are not guaranteed free; check provider terms.
 
 ## Topic index
 
@@ -20,8 +20,8 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Tools](#topic-8)
 - [Web3 protocols](#topic-9)
 - [Foundations & general resources](#topic-10)
-- [Videos and articles](#topic-11)
-- [Books](#topic-12)
+- [Books](#topic-11)
+- [Videos and articles](#topic-12)
 - [Demo Projects](#topic-13)
 
 <a id="topic-1"></a>
@@ -84,19 +84,13 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Blockchain Developer Tutorials](https://www.youtube.com/playlist?list=PLS5SEs8ZftgUTXs0OJD2LFpYBPr4L54id) — Listed free by source; access unconfirmed · Candidate
-- [Blockchain Tutorial for beginners](https://www.youtube.com/playlist?list=PLxbAS7NVaSZKKxoVuQxKK2k0c8S4t_m8O) — Listed free by source; access unconfirmed · Candidate
-- [Build 5 Dapps on the Ethereum Blockchain - Beginner Tutorial](https://www.youtube.com/watch?v=8wMKq7HvbKw) — Listed free by source; access unconfirmed · Candidate
-- [Ethereum Foundation channel](https://www.youtube.com/@EthereumFoundation) — Access unconfirmed; check provider terms · Candidate
-- [Free Blockchain Development Courses](https://www.youtube.com/playlist?list=PLS5SEs8ZftgUNcUVXtn2KXiE1Ui9B5UrY) — Listed free by source; access unconfirmed · Candidate
-- [Learn Blockchain](https://www.youtube.com/playlist?list=PLlp912GlUiC1xPnwVmKgIiuMERetMwre9) — Listed free by source; access unconfirmed · Candidate
-- [MIT OpenCourseWare blockchain and money](https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/) — Access unconfirmed; check provider terms · Candidate
-- [Solidity, Blockchain, and Smart Contract Course – Beginner to Expert Python Tutorial](https://www.youtube.com/watch?v=M576WGiDBdQ) — Listed free by source; access unconfirmed · Candidate
-- [Andreas M. Antonopoulos Talks](https://www.youtube.com/c/aantonop) — Unconfirmed · Original listing
-- [EatTheBlocks (Smart Contracts Dev)](https://www.youtube.com/c/EatTheBlocks) — Unconfirmed · Original listing
-- [Finematics (DeFi & Protocol Explanations)](https://www.youtube.com/c/Finematics) — Unconfirmed · Original listing
-- [Simply Explained - Blockchain](https://www.youtube.com/watch?v=SSo_EIwHSd4) — Unconfirmed · Original listing
-- [Whiteboard Crypto](https://www.youtube.com/c/WhiteboardCrypto) — Unconfirmed · Original listing
+- [Ethereum Foundation channel](https://www.youtube.com/@EthereumFoundation) — Access unconfirmed; check provider terms · Candidate · English-oriented provider (audio not independently confirmed)
+- [MIT OpenCourseWare blockchain and money](https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018/) — Access unconfirmed; check provider terms · Candidate · English-oriented provider (audio not independently confirmed)
+- [Patrick Collins — Solidity and smart contract development](https://www.youtube.com/@PatrickAlphaC) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Andreas M. Antonopoulos Talks](https://www.youtube.com/c/aantonop) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [EatTheBlocks (Smart Contracts Dev)](https://www.youtube.com/c/EatTheBlocks) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Finematics (DeFi & Protocol Explanations)](https://www.youtube.com/c/Finematics) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Whiteboard Crypto](https://www.youtube.com/c/WhiteboardCrypto) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Research & papers
 
@@ -149,8 +143,9 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Dapp University DeFi Tutorials](https://www.youtube.com/playlist?list=PLS5SEs8ZftgWFuKg2wbm_0_9K-_NvIyHq) — Unconfirmed · Original listing
-- [Finematics (DeFi & Protocol Explanations)](https://www.youtube.com/c/Finematics) — Unconfirmed · Original listing
+- [Patrick Collins — Solidity and smart contract development](https://www.youtube.com/@PatrickAlphaC) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [UC Berkeley — public AI and decentralized intelligence courses](https://rdi.berkeley.edu/publicCourses) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Finematics (DeFi & Protocol Explanations)](https://www.youtube.com/c/Finematics) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
@@ -176,21 +171,15 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Learn Solidity](https://www.youtube.com/playlist?list=PL16WqdAj66SCOdL6XIFbke-XQg2GW_Avg) — Listed free by source; access unconfirmed · Candidate
-- [MASTER Solidity for Blockchain](https://youtube.com/playlist?list=PLS5SEs8ZftgVnWHv2_mkvJjn5HBOkde3g) — Listed free by source; access unconfirmed · Candidate
-- [Solidity 101](https://www.youtube.com/playlist?list=PLYORQHvGMg-WS5r8UjaWnnAeCHTH3wRaF) — Listed free by source; access unconfirmed · Candidate
-- [Solidity 201](https://www.youtube.com/playlist?list=PLYORQHvGMg-V9w6UZ_YOQYjG5NPqnRwdc) — Listed free by source; access unconfirmed · Candidate
-- [Solidity Tutorial](https://www.youtube.com/playlist?list=PLbbtODcOYIoE0D6fschNU4rqtGFRpk3ea) — Listed free by source; access unconfirmed · Candidate
-- [Solidity Tutorial - A Full Course on Ethereum, Blockchain Development, Smart Contracts, and the EVM](https://www.youtube.com/watch?v=ipwxYa-F1uY) — Listed free by source; access unconfirmed · Candidate
-- [ChainShot (Bootcamp YouTube)](https://www.youtube.com/c/ChainShot) — Unconfirmed · Original listing
-- [Dapp University](https://www.youtube.com/c/DappUniversity) — Unconfirmed · Original listing
-- [EatTheBlocks (Smart Contracts Dev)](https://www.youtube.com/c/EatTheBlocks) — Unconfirmed · Original listing
-- [Patrick Collins Solidity Full Course](https://www.youtube.com/watch?v=gyMwXuJrbJQ) — Unconfirmed · Original listing
-- [Smart Contract Programmer](https://www.youtube.com/c/SmartContractProgrammer) — Unconfirmed · Original listing
+- [Patrick Collins — Solidity and smart contract development](https://www.youtube.com/@PatrickAlphaC) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [ChainShot (Bootcamp YouTube)](https://www.youtube.com/c/ChainShot) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Dapp University](https://www.youtube.com/c/DappUniversity) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [EatTheBlocks (Smart Contracts Dev)](https://www.youtube.com/c/EatTheBlocks) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Smart Contract Programmer](https://www.youtube.com/c/SmartContractProgrammer) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
-- [Ethereum development tutorials](https://ethereum.org/developers/tutorials/) — Public tutorials; use local test environments; network fees may apply · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [Ethereum development tutorials](https://ethereum.org/developers/tutorials/) — Public tutorials; use local test environments; network fees may apply · Publisher reviewed
 - [Remix IDE documentation](https://remix-ide.readthedocs.io/en/latest/) — Unconfirmed · Candidate
 
 ### Communities & extra resources
@@ -221,13 +210,12 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Web3 Developer in 2023 Roadmap: Solidity, Smart Contract, and Blockchain Development Full Course](https://www.youtube.com/watch?v=jYEqoIeAoBg) — Listed free by source; access unconfirmed · Candidate
-- [Alchemy Web3 YouTube](https://www.youtube.com/c/AlchemyPlatform) — Unconfirmed · Original listing
-- [Dapp University](https://www.youtube.com/c/DappUniversity) — Unconfirmed · Original listing
-- [EatTheBlocks (Smart Contracts Dev)](https://www.youtube.com/c/EatTheBlocks) — Unconfirmed · Original listing
-- [Nader Dabit (Web3 Fullstack)](https://www.youtube.com/c/NaderDabit) — Unconfirmed · Original listing
-- [Patrick Collins Solidity Full Course](https://www.youtube.com/watch?v=gyMwXuJrbJQ) — Unconfirmed · Original listing
-- [ThirdWeb YouTube](https://www.youtube.com/c/thirdweb) — Unconfirmed · Original listing
+- [Patrick Collins — Solidity and smart contract development](https://www.youtube.com/@PatrickAlphaC) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Alchemy Web3 YouTube](https://www.youtube.com/c/AlchemyPlatform) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Dapp University](https://www.youtube.com/c/DappUniversity) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [EatTheBlocks (Smart Contracts Dev)](https://www.youtube.com/c/EatTheBlocks) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Nader Dabit (Web3 Fullstack)](https://www.youtube.com/c/NaderDabit) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [ThirdWeb YouTube](https://www.youtube.com/c/thirdweb) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
@@ -248,6 +236,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 ### Courses
 
 - [Cyfrin Updraft](https://updraft.cyfrin.io/) — Access unconfirmed; check provider terms · Candidate
+
+### YouTube & video
+
+- [Patrick Collins — Solidity and smart contract development](https://www.youtube.com/@PatrickAlphaC) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -281,11 +273,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Dapp University](https://www.youtube.com/c/DappUniversity) — Unconfirmed · Original listing
-- [LearnWeb3 DAO](https://www.youtube.com/c/LearnWeb3DAO) — Unconfirmed · Original listing
-- [Moralis Web3 Development](https://www.youtube.com/c/MoralisWeb3) — Unconfirmed · Original listing
-- [Nader Dabit (Web3 Fullstack)](https://www.youtube.com/c/NaderDabit) — Unconfirmed · Original listing
-- [ThirdWeb YouTube](https://www.youtube.com/c/thirdweb) — Unconfirmed · Original listing
+- [Dapp University](https://www.youtube.com/c/DappUniversity) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Moralis Web3 Development](https://www.youtube.com/c/MoralisWeb3) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Nader Dabit (Web3 Fullstack)](https://www.youtube.com/c/NaderDabit) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [ThirdWeb YouTube](https://www.youtube.com/c/thirdweb) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
@@ -327,12 +318,20 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Websites & documentation
 
-- [Bitcoin developer guide](https://developer.bitcoin.org/devguide/) — Free learning; network fees may apply · Publisher reviewed — Bitcoin developer guides and protocol concepts.
-- [Ethereum developer documentation](https://ethereum.org/developers/docs/) — Free learning; network fees may apply · Publisher reviewed — Official developer learning material.
-- [Solidity documentation](https://docs.soliditylang.org/en/latest/) — Free learning; network fees may apply · Publisher reviewed — Official smart contract language reference.
+- [Bitcoin developer guide](https://developer.bitcoin.org/devguide/) — Free learning; network fees may apply · Publisher reviewed
+- [Ethereum developer documentation](https://ethereum.org/developers/docs/) — Free learning; network fees may apply · Publisher reviewed
+- [Solidity documentation](https://docs.soliditylang.org/en/latest/) — Free learning; network fees may apply · Publisher reviewed
 - [Ethereum smart contract security](https://ethereum.org/developers/docs/smart-contracts/security/) — Unconfirmed · Candidate
 
 <a id="topic-11"></a>
+
+## Books
+
+### Books
+
+- [example.com](https://example.com) — Access unconfirmed · Candidate
+
+<a id="topic-12"></a>
 
 ## Videos and articles
 
@@ -349,27 +348,12 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Dapp University](https://www.youtube.com/c/DappUniversity/videos) — Access unconfirmed · Candidate
-- [Full Stack Ethereum Development](https://www.youtube.com/watch?v=a0osIaAOFSE) — Access unconfirmed · Candidate
-- [Nader Dabit](https://www.youtube.com/c/naderdabit/videos) — Access unconfirmed · Candidate
-- [Solidity, Blockchain, and Smart Contract Course – Beginner to Expert Python Tutorial](https://www.youtube.com/watch?v=M576WGiDBdQ) — Listed free by source; access unconfirmed · Candidate
-- [Web3.js Intro](https://www.youtube.com/watch?v=t3wM5903ty0) — Access unconfirmed · Candidate
-
-<a id="topic-12"></a>
-
-## Books
-
-### Books
-
-- [example.com](https://example.com) — Access unconfirmed · Candidate
+- [Dapp University](https://www.youtube.com/c/DappUniversity/videos) — Access unconfirmed · Candidate · English-oriented provider (audio not independently confirmed)
+- [Nader Dabit](https://www.youtube.com/c/naderdabit/videos) — Access unconfirmed · Candidate · English-oriented provider (audio not independently confirmed)
 
 <a id="topic-13"></a>
 
 ## Demo Projects
-
-### YouTube & video
-
-- [How to Build a Full Stack NFT Marketplace on Ethereum with Polygon and Next.js - 2021 Tutorial](https://www.youtube.com/watch?v=GKJBEEXUha0) — Access unconfirmed · Candidate
 
 ### Practice & projects
 
@@ -383,9 +367,4 @@ Model a simple contract in a local test environment.
 
 ## Suggested study sequence
 
-1. Pick an introductory textbook or structured course.
-2. Read the official documentation while completing exercises.
-3. Build and test a practical project; write a short report on results and limitations.
-4. Use the research, videos and community resources for continued study.
-
-[Source credits and licenses](../../RESOURCE-SOURCES.md) · [Access review](../../RESOURCE-AUDIT.md)
+Choose a textbook or introductory course, consult official documentation, practice and document a small project, then deepen understanding through research and video lessons.

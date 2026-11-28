@@ -1,12 +1,12 @@
 # Machine learning — Resource Library
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Original list](../../archive/v2-original-resources/machine-learning.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Video selection policy](../../VIDEO-LANGUAGE-POLICY.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
 
 Understand models, validation and experimentation.
 
-**223 distinct URLs · 6 subtopics · 8 publisher-reviewed.**
+**190 distinct active links · 6 subtopics · 21 selected English-oriented video resources · 9 publisher-reviewed links.**
 
-Start with publisher-reviewed items. Imported learning-index entries are candidates, not individually verified free resources. Commercial or conditional listings are separated. Third-party content remains on its original site.
+Video listings prioritize established English-language educational channels and course providers. Individual recordings have not all been listened to; choose original English audio where available. Unconfirmed or mixed-language video links are excluded from this active library. Other resource candidates are not guaranteed free; check provider terms.
 
 ## Topic index
 
@@ -23,11 +23,11 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Books
 
-- [Deep Learning textbook](https://www.deeplearningbook.org/) — Free learning; optional paid edition · Publisher reviewed — Online deep learning textbook.
-- [fast.ai Practical Deep Learning](https://course.fast.ai/) — Free learning; compute may cost · Publisher reviewed — Practical neural network course.
-- [Google ML Crash Course](https://developers.google.com/machine-learning/crash-course) — Free learning · Publisher reviewed — Interactive ML fundamentals.
-- [Introduction to Statistical Learning](https://www.statlearning.com/) — Free learning; optional paid edition · Publisher reviewed — Downloadable statistical learning books.
-- [scikit-learn user guide](https://scikit-learn.org/stable/user_guide.html) — Free learning · Publisher reviewed — Machine learning library user guide.
+- [Deep Learning textbook](https://www.deeplearningbook.org/) — Free learning; optional paid edition · Publisher reviewed
+- [fast.ai Practical Deep Learning](https://course.fast.ai/) — Free learning; compute may cost · Publisher reviewed
+- [Google ML Crash Course](https://developers.google.com/machine-learning/crash-course) — Free learning · Publisher reviewed
+- [Introduction to Statistical Learning](https://www.statlearning.com/) — Free learning; optional paid edition · Publisher reviewed
+- [scikit-learn user guide](https://scikit-learn.org/stable/user_guide.html) — Free learning · Publisher reviewed
 - [A Brief Introduction to Machine Learning for Engineers](https://arxiv.org/pdf/1709.02840.pdf) — Listed free by source; access unconfirmed · Candidate
 - [A Brief Introduction to Neural Networks](https://www.dkriesel.com/en/science/neural_networks) — Listed free by source; access unconfirmed · Candidate
 - [A Comprehensive Guide to Machine Learning](https://www.eecs189.org/static/resources/comprehensive-guide.pdf) — Listed free by source; access unconfirmed · Candidate
@@ -86,9 +86,9 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [fast.ai Practical Deep Learning](https://course.fast.ai/) — Free learning; compute may cost · Publisher reviewed — Practical neural network course.
-- [Google ML Crash Course](https://developers.google.com/machine-learning/crash-course) — Free learning · Publisher reviewed — Interactive ML fundamentals.
-- [PyTorch tutorials](https://pytorch.org/tutorials/) — Free learning; compute may cost · Publisher reviewed — PyTorch hands-on tutorials.
+- [fast.ai Practical Deep Learning](https://course.fast.ai/) — Free learning; compute may cost · Publisher reviewed
+- [Google ML Crash Course](https://developers.google.com/machine-learning/crash-course) — Free learning · Publisher reviewed
+- [PyTorch tutorials](https://pytorch.org/tutorials/) — Free learning; compute may cost · Publisher reviewed
 - [AWS Machine Learning Foundations Course](https://www.udacity.com/course/aws-machine-learning-foundations--ud065) — Listed free by source; access unconfirmed · Candidate
 - [Build a Machine Learning Pipeline](https://www.codecademy.com/learn/build-ml-pipelines-course) — Listed free by source; access unconfirmed · Candidate
 - [Caltech's Learning From data](https://work.caltech.edu/telecourse.html) — Listed free by source; access unconfirmed · Candidate
@@ -118,31 +118,11 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Complete Machine Learning Bootcamp](https://www.youtube.com/playlist?list=PLyzHIYrZBplo3K0dNUqppd2ynnoZPD6N1) — Listed free by source; access unconfirmed · Candidate
-- [Complete Machine Learning in Python playlist](https://www.youtube.com/playlist?list=PLZoTAELRMXVPBTrWtJkn3wWQxZkmTXGwe) — Listed free by source; access unconfirmed · Candidate
-- [Convolutional Neural Network](https://www.youtube.com/playlist?list=PLuhqtP7jdD8CD6rOWy20INGM44kULvrHu) — Listed free by source; access unconfirmed · Candidate
-- [Hacker's guide to learning model](https://www.youtube.com/watch?v=jkrNMKz9pWU) — Listed free by source; access unconfirmed · Candidate
-- [Linear Algebra for Machine Learning](https://www.youtube.com/playlist?list=PLRDl2inPrWQW1QSWhBU0ki-jq_uElkh2a) — Listed free by source; access unconfirmed · Candidate
-- [Machine Learning](https://www.youtube.com/playlist?list=PL7T06JEc5PF5Vuz1U7lEEaFPOExDbKVEh) — Listed free by source; access unconfirmed · Candidate
-- [Machine Learning](https://www.youtube.com/playlist?list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF) — Listed free by source; access unconfirmed · Candidate
-- [Machine Learning Course for Beginners](https://www.youtube.com/watch?v=NWONeJKn6kc) — Listed free by source; access unconfirmed · Candidate
-- [Machine Learning Course With Python](https://www.youtube.com/playlist?list=PLfFghEzKVmjsNtIRwErklMAN8nJmebB0I) — Listed free by source; access unconfirmed · Candidate
-- [Machine Learning Foundations](https://www.youtube.com/playlist?list=PLOU2XLYxmsII9mzQ-Xxug4l2o04JBrkLV) — Listed free by source; access unconfirmed · Candidate
-- [Machine Learning Recipes with Josh Gordon](https://www.youtube.com/playlist?list=PLOU2XLYxmsIIuiBfYad6rFYQU_jL2ryal) — Listed free by source; access unconfirmed · Candidate
-- [Machine Learning Tutorial in Python](https://www.youtube.com/playlist?list=PL9ooVrP1hQOHUfd-g8GUpKI3hHOwM_9Dn) — Listed free by source; access unconfirmed · Candidate
-- [Machine Learning Tutorial Python \\| Machine Learning For Beginners](https://www.youtube.com/playlist?list=PLeo1K3hjS3uvCeTYTeyfe0-rN5r8zn9rw) — Listed free by source; access unconfirmed · Candidate
-- [Mathematics for Machine Learning - Linear Algebra](https://www.youtube.com/playlist?list=PLiiljHvN6z1_o1ztXTKWPrShrMrBLo5P3) — Listed free by source; access unconfirmed · Candidate
-- [Mathematics for Machine Learning - Multivariate Calclus](https://www.youtube.com/playlist?list=PLiiljHvN6z193BBzS0Ln8NnqQmzimTW23) — Listed free by source; access unconfirmed · Candidate
-- [Python Machine Learning and AI Mega Course - Learn 4 Different Areas of ML & AI](https://www.youtube.com/watch?v=WFr2WgN9_xE) — Listed free by source; access unconfirmed · Candidate
-- [Python Machine Learning Tutorials](https://www.youtube.com/playlist?list=PLzMcBGfZo4-mP7qA9cagf68V06sko5otr) — Listed free by source; access unconfirmed · Candidate
-- [Random Forests](https://www.youtube.com/playlist?list=PLblh5JKOoLUIE96dI3U7oxHaCAbZgfhHk) — Listed free by source; access unconfirmed · Candidate
-- [Statistics and Machine Learning in R](https://youtube.com/playlist?list=PLblh5JKOoLUJJpBNfk8_YadPwDTO2SCbx) — Listed free by source; access unconfirmed · Candidate
-- [Understanding AI from Scratch – Neural Networks Course](https://www.youtube.com/watch?v=VgzHT9quo5c) — Listed free by source; access unconfirmed · Candidate
-- [CodeEmporium (ML & AI)](https://www.youtube.com/c/CodeEmporium) — Unconfirmed · Original listing
-- [FreeCodeCamp ML Full Course](https://www.youtube.com/watch?v=Gv9_4yMHFhI) — Unconfirmed · Original listing
-- [Krish Naik (ML Engineering)](https://www.youtube.com/c/KrishNaik) — Unconfirmed · Original listing
-- [Simplilearn Machine Learning](https://www.youtube.com/watch?v=ukzFI9rgwfU) — Unconfirmed · Original listing
-- [StatQuest with Josh Starmer](https://www.youtube.com/user/joshstarmer) — Unconfirmed · Original listing
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Stanford Online](https://www.youtube.com/@stanfordonline) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [CodeEmporium (ML & AI)](https://www.youtube.com/c/CodeEmporium) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [StatQuest Official Website](https://statquest.org/video-index/) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [StatQuest with Josh Starmer](https://www.youtube.com/user/joshstarmer) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
@@ -208,15 +188,13 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [3Blue1Brown linear algebra](https://www.3blue1brown.com/topics/linear-algebra) — Public video lessons · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
-- [3Blue1Brown Essence of Linear Algebra](https://www.youtube.com/watch?v=kjBOesZCoqc&list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr) — Unconfirmed · Original listing
-- [3Blue1Brown Math](https://www.youtube.com/c/3blue1brown) — Unconfirmed · Original listing
-- [Deep Learning Math Playlist](https://www.youtube.com/playlist?list=PLQVvvaa0QuDdttJXlLtAJxJetJcqmqlQq) — Unconfirmed · Original listing
-- [Essence of Calculus (3Blue1Brown)](https://www.youtube.com/watch?v=WUvTyaaNkzM) — Unconfirmed · Original listing
-- [StatQuest with Josh Starmer](https://www.youtube.com/user/joshstarmer) — Unconfirmed · Original listing
-- [Steve Brunton Applied Math](https://www.youtube.com/c/eigensteve) — Unconfirmed · Original listing
-- [Welch Labs Math for ML](https://www.youtube.com/user/WelchLabs) — Unconfirmed · Original listing
-- [Zach Star (ML Math Simplified)](https://www.youtube.com/c/ZachStar) — Unconfirmed · Original listing
+- [3Blue1Brown linear algebra](https://www.3blue1brown.com/topics/linear-algebra) — Public video lessons · Publisher reviewed · English-oriented provider (audio not independently confirmed)
+- [MIT OpenCourseWare channel](https://www.youtube.com/@mitocw) — Public videos; platform ads may appear · Publisher reviewed · English-oriented provider (audio not independently confirmed)
+- [3Blue1Brown Math](https://www.youtube.com/c/3blue1brown) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [StatQuest with Josh Starmer](https://www.youtube.com/user/joshstarmer) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Steve Brunton Applied Math](https://www.youtube.com/c/eigensteve) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Welch Labs Math for ML](https://www.youtube.com/user/WelchLabs) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Zach Star (ML Math Simplified)](https://www.youtube.com/c/ZachStar) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 <a id="topic-3"></a>
 
@@ -224,7 +202,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Books
 
-- [Dive into Deep Learning](https://d2l.ai/index.html) — Public interactive textbook; compute may cost · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [Dive into Deep Learning](https://d2l.ai/index.html) — Public interactive textbook; compute may cost · Publisher reviewed
 - [Dive into Deep Learning](https://d2l.ai/) — Unconfirmed · Candidate
 - [Neural Networks and Deep Learning by Michael Nielsen (Free Book)](http://neuralnetworksanddeeplearning.com/) — Unconfirmed · Original listing
 
@@ -236,7 +214,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [fast.ai Practical Deep Learning](https://course.fast.ai/) — Free learning; compute may cost · Publisher reviewed — Practical neural network course.
+- [fast.ai Practical Deep Learning](https://course.fast.ai/) — Free learning; compute may cost · Publisher reviewed
 - [Advanced NLP using spaCy](https://course.spacy.io) — Listed free by source; access unconfirmed · Candidate
 - [Build a Deep Research Agent](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-40+V1) — Listed free by source; access unconfirmed · Candidate
 - [Building A Brain in 10 Minutes](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+T-FX-01+V1) — Listed free by source; access unconfirmed · Candidate
@@ -268,26 +246,17 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Complete Deep Learning](https://www.youtube.com/playlist?list=PLZoTAELRMXVPGU70ZGsckrMdr0FteeRUi) — Listed free by source; access unconfirmed · Candidate
-- [Deep Learning with PyTorch](https://www.youtube.com/playlist?list=PLWKjhJtqVAbm3T2Eq1_KgloC7ogdXxdRa) — Listed free by source; access unconfirmed · Candidate
-- [Deep Learning With Tensorflow 2.0 and Keras](https://youtube.com/playlist?list=PLeo1K3hjS3uu7CxAacxVndI4bE_o3BDtO) — Listed free by source; access unconfirmed · Candidate
-- [Full Stack Computer Vision Tutorial with Tensorflow, Python, Tensorflow.JS with React.JS](https://www.youtube.com/playlist?list=PLgNJO2hghbmhUeJuv7PyVYgzhlgt2TcSr) — Listed free by source; access unconfirmed · Candidate
-- [Introduction to Reinforcement learning with David Silver](https://www.youtube.com/playlist?list=PLqYmG7hTraZBiG_XpjnPrSNw-1XQaM_gB) — Listed free by source; access unconfirmed · Candidate
-- [Neural Networks / Deep Learning](https://www.youtube.com/playlist?list=PLblh5JKOoLUIxGDQs4LFFD--41Vzf-ME1) — Listed free by source; access unconfirmed · Candidate
-- [NYU Deep Learning SP21](https://www.youtube.com/playlist?list=PLLHTzKZzVU9e6xUfG10TkTWApKSZCzuBI) — Listed free by source; access unconfirmed · Candidate
-- [NYU Deep Learning SP22](https://www.youtube.com/playlist?list=PLLHTzKZzVU9f3kmEta5dlkMXgtD1LxHzT) — Listed free by source; access unconfirmed · Candidate
-- [Recurrent Neural Network](https://www.youtube.com/playlist?list=PLuhqtP7jdD8ARBnzj8SZwNFhwWT89fAFr) — Listed free by source; access unconfirmed · Candidate
-- [Stanford CS224N: Natural Language Processing with Deep Learning](https://www.youtube.com/playlist?list=PLoROMvodv4rOSH4v6133s9LFPRHjEmbmJ) — Listed free by source; access unconfirmed · Candidate
-- [Stanford CS230: Deep Learning](https://www.youtube.com/playlist?list=PLoROMvodv4rOABXSygHTsbvUz4G_YQhOb) — Listed free by source; access unconfirmed · Candidate
-- [Aladdin Persson (PyTorch & TensorFlow)](https://www.youtube.com/c/AladdinPersson) — Unconfirmed · Original listing
-- [Deep Learning AI YouTube](https://www.youtube.com/c/DeepLearningAI) — Unconfirmed · Original listing
-- [Deep Lizard](https://www.youtube.com/c/deeplizard) — Unconfirmed · Original listing
-- [Henry AI Labs (AI Research)](https://www.youtube.com/c/HenryAILabs) — Unconfirmed · Original listing
-- [Yannic Kilcher (Advanced Deep Learning)](https://www.youtube.com/c/YannicKilcher) — Unconfirmed · Original listing
+- [Hugging Face YouTube](https://www.youtube.com/@HuggingFace) — Unconfirmed · Candidate · English-oriented provider (audio not independently confirmed)
+- [Aladdin Persson (PyTorch & TensorFlow)](https://www.youtube.com/c/AladdinPersson) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Deep Learning AI YouTube](https://www.youtube.com/c/DeepLearningAI) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Deep Lizard](https://www.youtube.com/c/deeplizard) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Henry AI Labs (AI Research)](https://www.youtube.com/c/HenryAILabs) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [StatQuest Official Website](https://statquest.org/video-index/) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Yannic Kilcher (Advanced Deep Learning)](https://www.youtube.com/c/YannicKilcher) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
-- [PyTorch tutorials](https://pytorch.org/tutorials/) — Free learning; compute may cost · Publisher reviewed — PyTorch hands-on tutorials.
+- [PyTorch tutorials](https://pytorch.org/tutorials/) — Free learning; compute may cost · Publisher reviewed
 - [Kaggle Learn DL](https://www.kaggle.com/learn/intro-to-deep-learning) — Unconfirmed · Original listing
 - [TensorFlow Tutorials](https://www.tensorflow.org/tutorials) — Unconfirmed · Original listing
 
@@ -312,11 +281,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Brandon Rohrer (Intuitive ML)](https://www.youtube.com/c/BrandonRohrer) — Unconfirmed · Original listing
-- [CodeBasics ML Projects](https://www.youtube.com/c/codebasics) — Unconfirmed · Original listing
-- [Data School](https://www.youtube.com/c/DataSchool) — Unconfirmed · Original listing
-- [Kaggle Learn YouTube](https://www.youtube.com/c/kaggle) — Unconfirmed · Original listing
-- [Machine Learning Street Talk (Advanced Topics)](https://www.youtube.com/c/MachineLearningStreetTalk) — Unconfirmed · Original listing
+- [Brandon Rohrer (Intuitive ML)](https://www.youtube.com/c/BrandonRohrer) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Data School](https://www.youtube.com/c/DataSchool) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Kaggle Learn YouTube](https://www.youtube.com/c/kaggle) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Machine Learning Street Talk (Advanced Topics)](https://www.youtube.com/c/MachineLearningStreetTalk) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -334,7 +302,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Websites & documentation
 
-- [scikit-learn user guide](https://scikit-learn.org/stable/user_guide.html) — Free learning · Publisher reviewed — Machine learning library user guide.
+- [scikit-learn user guide](https://scikit-learn.org/stable/user_guide.html) — Free learning · Publisher reviewed
 
 <a id="topic-6"></a>
 
@@ -355,9 +323,4 @@ Train a baseline model and report held-out performance.
 
 ## Suggested study sequence
 
-1. Pick an introductory textbook or structured course.
-2. Read the official documentation while completing exercises.
-3. Build and test a practical project; write a short report on results and limitations.
-4. Use the research, videos and community resources for continued study.
-
-[Source credits and licenses](../../RESOURCE-SOURCES.md) · [Access review](../../RESOURCE-AUDIT.md)
+Choose a textbook or introductory course, consult official documentation, practice and document a small project, then deepen understanding through research and video lessons.

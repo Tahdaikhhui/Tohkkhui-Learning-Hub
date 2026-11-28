@@ -1,30 +1,29 @@
 # Cloud & DevOps — Resource Library
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Original list](../../archive/v2-original-resources/cloud-devops.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Video selection policy](../../VIDEO-LANGUAGE-POLICY.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
 
 Study deployment, containers and reliability.
 
-**281 distinct URLs · 15 subtopics · 6 publisher-reviewed.**
+**211 distinct active links · 14 subtopics · 15 selected English-oriented video resources · 6 publisher-reviewed links.**
 
-Start with publisher-reviewed items. Imported learning-index entries are candidates, not individually verified free resources. Commercial or conditional listings are separated. Third-party content remains on its original site.
+Video listings prioritize established English-language educational channels and course providers. Individual recordings have not all been listened to; choose original English audio where available. Unconfirmed or mixed-language video links are excluded from this active library. Other resource candidates are not guaranteed free; check provider terms.
 
 ## Topic index
 
 - [Cloud Fundamentals](#topic-1)
 - [Kubernetes & Orchestration](#topic-2)
 - [Version control](#topic-3)
-- [Docker & Containers](#topic-4)
-- [DevOps Fundamentals](#topic-5)
+- [DevOps Fundamentals](#topic-4)
+- [Docker & Containers](#topic-5)
 - [CI/CD & Automation](#topic-6)
 - [Foundations & general resources](#topic-7)
 - [Linux & systems](#topic-8)
 - [AWS](#topic-9)
 - [Azure](#topic-10)
-- [Google Cloud](#topic-11)
-- [Cloud platforms](#topic-12)
-- [Configuration management](#topic-13)
-- [Infrastructure as code](#topic-14)
-- [Site reliability engineering](#topic-15)
+- [Cloud platforms](#topic-11)
+- [Configuration management](#topic-12)
+- [Infrastructure as code](#topic-13)
+- [Site reliability engineering](#topic-14)
 
 <a id="topic-1"></a>
 
@@ -60,7 +59,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [Microsoft Learn training](https://learn.microsoft.com/en-us/training/) — Free learning modules; cloud use and credentials may cost · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [Microsoft Learn training](https://learn.microsoft.com/en-us/training/) — Free learning modules; cloud use and credentials may cost · Publisher reviewed
 - [A Practical Introduction to Cloud Computing](https://www.udemy.com/course/introduction-cloud-computing/) — Listed free by source; access unconfirmed · Candidate
 - [Building AI-Powered Material Generation for Omniverse With DGX Cloud](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-OV-53+V1) — Listed free by source; access unconfirmed · Candidate
 - [Cloud Computing and Development](https://uaceit.com/courses/cloud-computing-and-development) — Listed free by source; access unconfirmed · Candidate
@@ -76,15 +75,9 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Cloud Computing (CC)](https://www.youtube.com/playlist?list=PLROvODCYkEM8xUk8R2T79KbZ7YfCXMbZS) — Listed free by source; access unconfirmed · Candidate
-- [Cloud Computing Full Course In 11 Hours \\| Cloud Computing Tutorial For Beginners](https://www.youtube.com/watch?v=2LaAJq1lB1Q) — Listed free by source; access unconfirmed · Candidate
-- [Cloud Computing Tutorial For Beginners - 2023 Updated](https://www.youtube.com/playlist?list=PLEiEAq2VkUUIJ3o1tehvtux0_Ynf42CBN) — Listed free by source; access unconfirmed · Candidate
-- [NPTEL-CloudComputing](https://www.youtube.com/playlist?list=PLShJJCRzJWxhz7SfG4hpaBD5bKOloWx9J) — Listed free by source; access unconfirmed · Candidate
-- [Academind](https://www.youtube.com/c/Academind) — Unconfirmed · Original listing
-- [AWS Training & Certification YouTube](https://www.youtube.com/c/AWSTrainingandCertification) — Unconfirmed · Original listing
-- [FreeCodeCamp Cloud Fundamentals](https://www.youtube.com/watch?v=AZXXjT8BOiI) — Unconfirmed · Original listing
-- [Nana’s Kubernetes](https://www.youtube.com/c/TechWorldwithNana) — Unconfirmed · Original listing
-- [Simplilearn Cloud Series](https://www.youtube.com/c/SimplilearnOfficial) — Unconfirmed · Original listing
+- [Academind](https://www.youtube.com/c/Academind) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [AWS Training & Certification YouTube](https://www.youtube.com/c/AWSTrainingandCertification) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Nana’s Kubernetes](https://www.youtube.com/c/TechWorldwithNana) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
@@ -123,16 +116,13 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Kubernetes 101 workshop - complete hands-on](https://www.youtube.com/live/PN3VqbZqmD8?feature=shared) — Listed free by source; access unconfirmed · Candidate
-- [Kubernetes Course](https://www.youtube.com/watch?v=d6WC5n9G_sM) — Listed free by source; access unconfirmed · Candidate
-- [Kubernetes Full Course in 7 Hours](https://www.youtube.com/watch?v=0j-iIW3_sbg) — Listed free by source; access unconfirmed · Candidate
-- [Kubernetes Tutorial for Beginners](https://www.youtube.com/playlist?list=PLy7NrYWoggjziYQIDorlXjTvvwweTYoNC) — Listed free by source; access unconfirmed · Candidate
-- [Kubernetes Tutorial for Beginners](https://www.youtube.com/playlist?list=PL9ooVrP1hQOF907pPru97cKY9nKwOrDTP) — Listed free by source; access unconfirmed · Candidate
-- [Academind](https://www.youtube.com/c/Academind) — Unconfirmed · Original listing
-- [Amigoscode DevOps](https://www.youtube.com/c/amigoscode) — Unconfirmed · Original listing
-- [FreeCodeCamp Kubernetes Crash Course](https://www.youtube.com/watch?v=X48VuDVv0do) — Unconfirmed · Original listing
-- [KodeKloud YouTube](https://www.youtube.com/c/KodeKloud) — Unconfirmed · Original listing
-- [Nana’s Kubernetes](https://www.youtube.com/c/TechWorldwithNana) — Unconfirmed · Original listing
+- [TechWorld with Nana — DevOps and cloud](https://www.youtube.com/@TechWorldwithNana) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [TechWorld with Nana — Kubernetes course](https://youtu.be/X48VuDVv0do) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Academind](https://www.youtube.com/c/Academind) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Amigoscode DevOps](https://www.youtube.com/c/amigoscode) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [FreeCodeCamp Kubernetes Crash Course](https://www.youtube.com/watch?v=X48VuDVv0do) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [KodeKloud YouTube](https://www.youtube.com/c/KodeKloud) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Nana’s Kubernetes](https://www.youtube.com/c/TechWorldwithNana) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -205,20 +195,41 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Introduction to version control with Git](https://learn.microsoft.com/en-us/training/paths/intro-to-vc-git/) — Listed free by source; access unconfirmed · Candidate
 - [Learn Git with Bitbucket Cloud](https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud) — Listed free by source; access unconfirmed · Candidate
 
+<a id="topic-4"></a>
+
+## DevOps Fundamentals
+
+### Books
+
+- [Google SRE books](https://sre.google/books/) — Free learning · Publisher reviewed
+- [Google SRE workbook](https://sre.google/workbook/table-of-contents/) — Unconfirmed · Candidate
+- [The DevOps Handbook](https://itrevolution.com/product/devops-handbook/) — Unconfirmed · Original listing
+- [The Phoenix Project](https://itrevolution.com/product/the-phoenix-project/) — Unconfirmed · Original listing
+
+### Courses
+
+- [AWS DevOps Engineer Learning Plan](https://explore.skillbuilder.aws/learn/public/learning_plan/view/85/devops-engineering-learning-plan?la=sec&sec=lp) — Listed free by source; access unconfirmed · Candidate
+- [TheCodeForge DevOps Tutorials](https://thecodeforge.io/devops/) — Listed free by source; access unconfirmed · Candidate
+- [DevOps Fundamentals by Linux Foundation (Free)](https://training.linuxfoundation.org/training/introduction-to-devops-transforming-and-improving-operations/) — Unconfirmed · Original listing
+- [FreeCodeCamp DevOps Certification](https://www.freecodecamp.org/) — Unconfirmed · Original listing
+- [KodeKloud DevOps Free Labs](https://kodekloud.com/courses/devops-basics/) — Unconfirmed · Original listing
+
 ### YouTube & video
 
-- [Complete Git and GitHub Tutorial](https://www.youtube.com/watch?v=apGV9Kg7ics) — Listed free by source; access unconfirmed · Candidate
-- [DevOps Courses](https://www.youtube.com/playlist?list=PLWKjhJtqVAbkFiqHnNaxpOPhh9tSWMXIF) — Listed free by source; access unconfirmed · Candidate
-- [Gentle Introduction to Git and GitHub](https://www.youtube.com/playlist?list=PLErOmyzRKOCoLfGDg91NbuGlRahF5mElq) — Listed free by source; access unconfirmed · Candidate
-- [Git](https://www.youtube.com/playlist?list=PLFBirL3MAv29Vy_L7MmV2QaZLvAadFPHR) — Listed free by source; access unconfirmed · Candidate
-- [Git & GitHub](https://www.youtube.com/playlist?list=PLhW3qG5bs-L8OlICbNX9u4MZ3rAt5c5GG) — Listed free by source; access unconfirmed · Candidate
-- [Git & GitHub Tutorial for Beginners](https://www.youtube.com/playlist?list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR) — Listed free by source; access unconfirmed · Candidate
-- [Git and GitHub for Poets](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV) — Listed free by source; access unconfirmed · Candidate
-- [Git for Professionals Tutorial - Tools & Concepts for Mastering Version Control with Git](https://www.youtube.com/watch?v=Uszj_k0DGsg) — Listed free by source; access unconfirmed · Candidate
-- [Git Tutorial - Learn Command-line Git & GitHub](https://www.youtube.com/playlist?list=PLpcSpRrAaOarEpNz71TSfNVd0eQmsZSgN) — Listed free by source; access unconfirmed · Candidate
-- [Git Explained - The Net Ninja](https://www.youtube.com/watch?v=8JJ101D3knE) — Unconfirmed · Original listing
+- [CNCF channel](https://www.youtube.com/@cncf) — Unconfirmed · Candidate · English-oriented provider (audio not independently confirmed)
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [TechWorld with Nana — DevOps and cloud](https://www.youtube.com/@TechWorldwithNana) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Amigoscode DevOps](https://www.youtube.com/c/amigoscode) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [KodeKloud YouTube](https://www.youtube.com/c/KodeKloud) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Nana’s Kubernetes](https://www.youtube.com/c/TechWorldwithNana) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [NetworkChuck](https://www.youtube.com/c/NetworkChuck) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
-<a id="topic-4"></a>
+### Communities & extra resources
+
+- [Awesome DevOps Repo](https://github.com/ligurio/awesome-devops) — Unconfirmed · Original listing
+- [Roadmap.sh DevOps](https://roadmap.sh/devops) — Unconfirmed · Original listing
+
+<a id="topic-5"></a>
 
 ## Docker & Containers
 
@@ -247,21 +258,13 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Complete Docker Course - From BEGINNER to PRO!](https://www.youtube.com/watch?v=RqTEHSBrYFw) — Listed free by source; access unconfirmed · Candidate
-- [Docker](https://www.youtube.com/playlist?list=PLhW3qG5bs-L99pQsZ74f-LC-tOEsBp2rK) — Listed free by source; access unconfirmed · Candidate
-- [Docker and Kubernetes Complete Tutorial](https://www.youtube.com/playlist?list=PL0hSJrxggIQoKLETBSmgbbvE4FO_eEgoB) — Listed free by source; access unconfirmed · Candidate
-- [Docker Crash Course Tutorial](https://www.youtube.com/playlist?list=PL4cUxeGkcC9hxjeEtdHFNYMtCpjNBm3h7) — Listed free by source; access unconfirmed · Candidate
-- [Docker Tutorial for Beginners](https://www.youtube.com/watch?v=pTFZFxd4hOI) — Listed free by source; access unconfirmed · Candidate
-- [Docker Tutorial for Beginners](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGBkvpSIgwchk0glHLz7CQ-7) — Listed free by source; access unconfirmed · Candidate
-- [Docker Tutorial for Beginners - What is Docker? Introduction to Containers](https://www.youtube.com/watch?v=17Bl31rlnRM) — Listed free by source; access unconfirmed · Candidate
-- [Docker Tutorial Videos \\| DevOps Tool](https://www.youtube.com/playlist?list=PL9ooVrP1hQOHUKuqGuiWLQoJ-LD25KxI5) — Listed free by source; access unconfirmed · Candidate
-- [IIEC RISE 1.0 Docker](https://www.youtube.com/playlist?list=PLAi9X1uG6jZ30QGz7FZ55A27jPeY8EwkE) — Listed free by source; access unconfirmed · Candidate
-- [Amigoscode DevOps](https://www.youtube.com/c/amigoscode) — Unconfirmed · Original listing
-- [Docker for Beginners - TechWorld with Nana](https://www.youtube.com/watch?v=fqMOX6JJhGo) — Unconfirmed · Original listing
-- [Docker Official Channel](https://www.youtube.com/c/Docker) — Unconfirmed · Original listing
-- [FreeCodeCamp Docker Full Course](https://www.youtube.com/watch?v=3c-iBn73dDE) — Unconfirmed · Original listing
-- [KodeKloud YouTube](https://www.youtube.com/c/KodeKloud) — Unconfirmed · Original listing
-- [Nana’s Kubernetes](https://www.youtube.com/c/TechWorldwithNana) — Unconfirmed · Original listing
+- [TechWorld with Nana — DevOps and cloud](https://www.youtube.com/@TechWorldwithNana) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [TechWorld with Nana — Docker course](https://youtu.be/3c-iBn73dDE) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Amigoscode DevOps](https://www.youtube.com/c/amigoscode) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Docker Official Channel](https://www.youtube.com/c/Docker) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [FreeCodeCamp Docker Full Course](https://www.youtube.com/watch?v=3c-iBn73dDE) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [KodeKloud YouTube](https://www.youtube.com/c/KodeKloud) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Nana’s Kubernetes](https://www.youtube.com/c/TechWorldwithNana) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -272,46 +275,6 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Awesome Docker Repo](https://github.com/veggiemonk/awesome-docker) — Unconfirmed · Original listing
 - [Docker Docs](https://docs.docker.com/) — Unconfirmed · Original listing
 - [Play With Docker (Free Lab)](https://labs.play-with-docker.com/) — Unconfirmed · Original listing
-
-<a id="topic-5"></a>
-
-## DevOps Fundamentals
-
-### Books
-
-- [Google SRE books](https://sre.google/books/) — Free learning · Publisher reviewed — Online reliability engineering books.
-- [Google SRE workbook](https://sre.google/workbook/table-of-contents/) — Unconfirmed · Candidate
-- [The DevOps Handbook](https://itrevolution.com/product/devops-handbook/) — Unconfirmed · Original listing
-- [The Phoenix Project](https://itrevolution.com/product/the-phoenix-project/) — Unconfirmed · Original listing
-
-### Courses
-
-- [AWS DevOps Engineer Learning Plan](https://explore.skillbuilder.aws/learn/public/learning_plan/view/85/devops-engineering-learning-plan?la=sec&sec=lp) — Listed free by source; access unconfirmed · Candidate
-- [TheCodeForge DevOps Tutorials](https://thecodeforge.io/devops/) — Listed free by source; access unconfirmed · Candidate
-- [DevOps Fundamentals by Linux Foundation (Free)](https://training.linuxfoundation.org/training/introduction-to-devops-transforming-and-improving-operations/) — Unconfirmed · Original listing
-- [FreeCodeCamp DevOps Certification](https://www.freecodecamp.org/) — Unconfirmed · Original listing
-- [KodeKloud DevOps Free Labs](https://kodekloud.com/courses/devops-basics/) — Unconfirmed · Original listing
-
-### YouTube & video
-
-- [CNCF channel](https://www.youtube.com/@cncf) — Unconfirmed · Candidate
-- [Complete DevOps Zero to Hero Course](https://www.youtube.com/playlist?list=PLdpzxOOAlwvIKMhk8WhzN1pYoJ1YU8Csa) — Listed free by source; access unconfirmed · Candidate
-- [DevOps Bootcamp](https://www.youtube.com/playlist?list=PL9gnSGHSqcnoqBXdMwUTRod4Gi3eac2Ak) — Listed free by source; access unconfirmed · Candidate
-- [DevOps Courses](https://www.youtube.com/playlist?list=PLWKjhJtqVAbkFiqHnNaxpOPhh9tSWMXIF) — Listed free by source; access unconfirmed · Candidate
-- [DevOps from Zero to Hero: Build and Deploy a Production API](https://www.youtube.com/watch?v=H5FAxTBuNM8) — Listed free by source; access unconfirmed · Candidate
-- [DevOps Full Course](https://www.youtube.com/watch?v=lpk7VpGqkKw) — Listed free by source; access unconfirmed · Candidate
-- [DevOps Tutorial for Beginners](https://www.youtube.com/playlist?list=PLVHgQku8Z934suC9LSE6vaAKjOH_MfRbE) — Listed free by source; access unconfirmed · Candidate
-- [DevOps Tutorial for Beginners \\| Learn DevOps in 7 Hours - Full Course \\| DevOps Training \\| Edureka](https://www.youtube.com/watch?v=hQcFE0RD0cQ) — Listed free by source; access unconfirmed · Candidate
-- [Amigoscode DevOps](https://www.youtube.com/c/amigoscode) — Unconfirmed · Original listing
-- [KodeKloud YouTube](https://www.youtube.com/c/KodeKloud) — Unconfirmed · Original listing
-- [Nana’s Kubernetes](https://www.youtube.com/c/TechWorldwithNana) — Unconfirmed · Original listing
-- [NetworkChuck](https://www.youtube.com/c/NetworkChuck) — Unconfirmed · Original listing
-- [Simplilearn Cloud Series](https://www.youtube.com/c/SimplilearnOfficial) — Unconfirmed · Original listing
-
-### Communities & extra resources
-
-- [Awesome DevOps Repo](https://github.com/ligurio/awesome-devops) — Unconfirmed · Original listing
-- [Roadmap.sh DevOps](https://roadmap.sh/devops) — Unconfirmed · Original listing
 
 <a id="topic-6"></a>
 
@@ -342,13 +305,8 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Jenkins](https://www.youtube.com/playlist?list=PLhW3qG5bs-L_ZCOA4zNPSoGbnVQ-rp_dG) — Listed free by source; access unconfirmed · Candidate
-- [Jenkins Tutorial Step by Step](https://www.youtube.com/playlist?list=PL8VbCbavWfeGt_Hyq0h9Pymi9DTGowd5X) — Listed free by source; access unconfirmed · Candidate
-- [Jenkins Zero to Hero](https://www.youtube.com/playlist?list=PLdpzxOOAlwvJDIAQZtMjUUbiVUDfGaCIX) — Listed free by source; access unconfirmed · Candidate
-- [CI/CD FreeCodeCamp Course](https://www.youtube.com/watch?v=1hHMwLxN6EM) — Unconfirmed · Original listing
-- [DevOps Directive](https://www.youtube.com/c/DevOpsDirective) — Unconfirmed · Original listing
-- [FreeCodeCamp GitHub Actions](https://www.youtube.com/watch?v=R8_veQiYBjI) — Unconfirmed · Original listing
-- [KodeKloud Jenkins](https://www.youtube.com/watch?v=Fx7Dq_0yJw0) — Unconfirmed · Original listing
+- [TechWorld with Nana — DevOps and cloud](https://www.youtube.com/@TechWorldwithNana) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [DevOps Directive](https://www.youtube.com/c/DevOpsDirective) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -356,7 +314,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Communities & extra resources
 
-- [GitHub Actions docs](https://docs.github.com/en/actions) — Free learning; usage quotas may apply · Publisher reviewed — CI/CD and workflow documentation.
+- [GitHub Actions docs](https://docs.github.com/en/actions) — Free learning; usage quotas may apply · Publisher reviewed
 
 <a id="topic-7"></a>
 
@@ -364,8 +322,8 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Websites & documentation
 
-- [Docker get started](https://docs.docker.com/get-started/) — Free learning; tool terms vary · Publisher reviewed — Official container guides.
-- [Kubernetes tutorials](https://kubernetes.io/docs/tutorials/) — Free learning; infrastructure may cost · Publisher reviewed — Official Kubernetes tutorials.
+- [Docker get started](https://docs.docker.com/get-started/) — Free learning; tool terms vary · Publisher reviewed
+- [Kubernetes tutorials](https://kubernetes.io/docs/tutorials/) — Free learning; infrastructure may cost · Publisher reviewed
 - [Cloudflare developer docs](https://developers.cloudflare.com/) — Unconfirmed · Candidate
 - [Terraform tutorials](https://developer.hashicorp.com/terraform/tutorials) — Unconfirmed · Candidate
 
@@ -380,7 +338,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Books
 
-- [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) — Free individual chapters; compiled PDF and print optional · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) — Free individual chapters; compiled PDF and print optional · Publisher reviewed
 - [A short introduction to operating systems (2001)](https://markburgess.org/os/os.pdf) — Listed free by source; access unconfirmed · Candidate
 - [Computer Science from the Bottom Up](https://www.bottomupcs.com) — Listed free by source; access unconfirmed · Candidate
 - [Flexible Operating System Internals: The Design and Implementation of the Anykernel and Rump Kernels](https://aaltodoc.aalto.fi/handle/123456789/6318) — Listed free by source; access unconfirmed · Candidate
@@ -414,18 +372,6 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [MIT 6.S081: Operating System Engineering(Fall 2020)](https://pdos.csail.mit.edu/6.S081/2020/schedule.html) — Listed free by source; access unconfirmed · Candidate
 - [Red Hat Enterprise Linux Technical Overview](https://www.udemy.com/course/red-hat-enterprise-linux-technical-overview/) — Listed free by source; access unconfirmed · Candidate
 
-### YouTube & video
-
-- [Berkeley's CS 162: Operating Systems and Systems Programming](https://www.youtube.com/watch?v=feAOZuID1HM) — Listed free by source; access unconfirmed · Candidate
-- [IIEC RISE 1.0 RHCSA8 and Python3](https://www.youtube.com/playlist?list=PLAi9X1uG6jZ2b1mUmrUcc_aEoc8tfss8e) — Listed free by source; access unconfirmed · Candidate
-- [Introduction to Linux – Full Course for Beginners](https://www.youtube.com/watch?v=sWbUDq4S6Y8) — Listed free by source; access unconfirmed · Candidate
-- [Linux Administration Tutorial Videos](https://www.youtube.com/playlist?list=PL9ooVrP1hQOH3SvcgkC4Qv2cyCebvs0Ik) — Listed free by source; access unconfirmed · Candidate
-- [Linux Command Line Tutorial For Beginners](https://www.youtube.com/playlist?list=PLS1QulWo1RIb9WVQGJ_vh-RQusbZgO_As) — Listed free by source; access unconfirmed · Candidate
-- [Linux for Hackers (and everyone) // FREE Course for Beginners](https://www.youtube.com/playlist?list=PLIhvC56v63IJIujb5cyE13oLuyORZpdkL) — Listed free by source; access unconfirmed · Candidate
-- [Operating System](https://www.youtube.com/playlist?list=PLBlnK6fEyqRiVhbXDGLXDk_OQAeuVcp2O) — Listed free by source; access unconfirmed · Candidate
-- [Operating Systems](https://www.youtube.com/playlist?list=PLdo5W4Nhv31a5ucW_S1K3-x6ztBRD-PNa) — Listed free by source; access unconfirmed · Candidate
-- [The Linux Basics: Beginner to Sysadmin, Step by Step](https://www.youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK) — Listed free by source; access unconfirmed · Candidate
-
 <a id="topic-9"></a>
 
 ## AWS
@@ -437,16 +383,6 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Deploying Spring Boot Applications With AWS ECS Fargate (Free Course)](https://javatodev.com/deploying-spring-boot-applications-with-aws-ecs/) — Listed free by source; access unconfirmed · Candidate
 - [How to Build AWS VPC Using Terraform – Step By Step](https://javatodev.com/how-to-build-aws-vpc-using-terraform-step-by-step/) — Listed free by source; access unconfirmed · Candidate
 
-### YouTube & video
-
-- [AWS Certification Training Videos](https://www.youtube.com/playlist?list=PL9ooVrP1hQOFWxRJcGdCot7AgJu29SVV3) — Listed free by source; access unconfirmed · Candidate
-- [AWS Certified Cloud Practitioner Course (2020-2023)](https://www.youtube.com/playlist?list=PLt1SIbA8guuvfvUDVLpJepmbnYpOfYCIB) — Listed free by source; access unconfirmed · Candidate
-- [AWS Certified Cloud Practitioner Course (CLF-C02)(2024)](https://www.youtube.com/watch?v=NhDYbskXRgc) — Listed free by source; access unconfirmed · Candidate
-- [AWS Cloud Complete Bootcamp Course](https://www.youtube.com/watch?v=zA8guDqfv40) — Listed free by source; access unconfirmed · Candidate
-- [AWS CloudOps Engineer Associate Certification Course](https://www.youtube.com/watch?v=5JTBS09e7ew) — Listed free by source; access unconfirmed · Candidate
-- [AWS Tutorial For Beginners](https://www.youtube.com/playlist?list=PLEiEAq2VkUULlNtIFhEQHo8gacvme35rz) — Listed free by source; access unconfirmed · Candidate
-- [AWS Zero to Hero](https://www.youtube.com/playlist?list=PLdpzxOOAlwvLNOxX0RfndiYSt1Le9azze) — Listed free by source; access unconfirmed · Candidate
-
 <a id="topic-10"></a>
 
 ## Azure
@@ -455,24 +391,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 - [Microsoft Certified: Azure Fundamentals](https://docs.microsoft.com/en-us/learn/certifications/azure-fundamentals/) — Listed free by source; access unconfirmed · Candidate
 
-### YouTube & video
-
-- [Azure Administrator Certification](https://www.youtube.com/watch?v=10PbGbTUSAg) — Listed free by source; access unconfirmed · Candidate
-- [Azure Full Course](https://www.youtube.com/live/Pb25WCwFHGQ) — Listed free by source; access unconfirmed · Candidate
-- [Azure Fundamentals](https://www.youtube.com/watch?v=-pX5PjIYTJs) — Listed free by source; access unconfirmed · Candidate
-- [Microsoft Azure Fundamentals](https://www.youtube.com/playlist?list=PLGjZwEtPN7j-Q59JYso3L4_yoCjj2syrM) — Listed free by source; access unconfirmed · Candidate
-
 <a id="topic-11"></a>
-
-## Google Cloud
-
-### YouTube & video
-
-- [Google Cloud Essentials](https://www.youtube.com/playlist?list=PLIivdWyY5sqKh1gDR0WpP9iIOY00IE0xL) — Listed free by source; access unconfirmed · Candidate
-- [Google Cloud Platform Full Course](https://www.youtube.com/watch?v=fZOz13joN0o) — Listed free by source; access unconfirmed · Candidate
-- [Learn Google Cloud](https://www.youtube.com/playlist?list=PLBRBRV08tHh1e9oqTsONC5AuhFd-SUXWq) — Listed free by source; access unconfirmed · Candidate
-
-<a id="topic-12"></a>
 
 ## Cloud platforms
 
@@ -481,7 +400,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [An Introduction to IBM Cloud Satellite](https://cognitiveclass.ai/courses/cloud-satellite) — Listed free by source; access unconfirmed · Candidate
 - [Getting started with IBM Cloud](https://cognitiveclass.ai/courses/ibm-cloud-essentials) — Listed free by source; access unconfirmed · Candidate
 
-<a id="topic-13"></a>
+<a id="topic-12"></a>
 
 ## Configuration management
 
@@ -495,13 +414,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Red Hat Ansible Automation for SAP (RH045)](https://www.udemy.com/course/red-hat-ansible-automation-for-sap) — Listed free by source; access unconfirmed · Candidate
 - [Use Ansible with Amazon Web Services](https://www.udemy.com/course/ansible-aws) — Listed free by source; access unconfirmed · Candidate
 
-### YouTube & video
-
-- [CHEF Tutorial](https://www.youtube.com/playlist?list=PLsgnv1SN76ILtD3TnVtXpX1hmwjyY9OuT) — Listed free by source; access unconfirmed · Candidate
-- [Getting Started with Ansible](https://www.youtube.com/playlist?list=PLT98CRl2KxKEUHie1m24-wkyHpEsa4Y70) — Listed free by source; access unconfirmed · Candidate
-- [Learning Chef](https://www.youtube.com/playlist?list=PLKK5zTDXqzFM53J6-rikDrqbbY0Pu-9SP) — Listed free by source; access unconfirmed · Candidate
-
-<a id="topic-14"></a>
+<a id="topic-13"></a>
 
 ## Infrastructure as code
 
@@ -514,13 +427,9 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Complete Terraform Course - From BEGINNER to PRO! (Learn Infrastructure as Code)](https://www.youtube.com/watch?v=7xngnjfIlK4) — Listed free by source; access unconfirmed · Candidate
-- [Terraform Tutorial for Beginners](https://www.youtube.com/watch?v=YcJ9IeukJL8) — Listed free by source; access unconfirmed · Candidate
-- [Terraform tutorial for beginners Videos in English by Techworld with Murali](https://www.youtube.com/playlist?list=PLuJTeEt6HH9fUj7oRRLT0g1ttVl--Fv1T) — Listed free by source; access unconfirmed · Candidate
-- [Terraform Tutorials](https://www.youtube.com/playlist?list=PL2qzCKTbjutKff_ns750TFESQc44nlULv) — Listed free by source; access unconfirmed · Candidate
-- [Terraform Zero to Hero](https://www.youtube.com/playlist?list=PLdpzxOOAlwvI0O4PeKVV1-yJoX2AqIWuf) — Listed free by source; access unconfirmed · Candidate
+- [TechWorld with Nana — DevOps and cloud](https://www.youtube.com/@TechWorldwithNana) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
 
-<a id="topic-15"></a>
+<a id="topic-14"></a>
 
 ## Site reliability engineering
 
@@ -549,9 +458,4 @@ Containerize an app and document its deployment.
 
 ## Suggested study sequence
 
-1. Pick an introductory textbook or structured course.
-2. Read the official documentation while completing exercises.
-3. Build and test a practical project; write a short report on results and limitations.
-4. Use the research, videos and community resources for continued study.
-
-[Source credits and licenses](../../RESOURCE-SOURCES.md) · [Access review](../../RESOURCE-AUDIT.md)
+Choose a textbook or introductory course, consult official documentation, practice and document a small project, then deepen understanding through research and video lessons.

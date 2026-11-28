@@ -1,12 +1,12 @@
 # Creative technology — Resource Library
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Original list](../../archive/v2-original-resources/animation-vfx.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Video selection policy](../../VIDEO-LANGUAGE-POLICY.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
 
 Explore animation, game engines and visual production.
 
-**319 distinct URLs · 30 subtopics · 5 publisher-reviewed.**
+**274 distinct active links · 30 subtopics · 18 selected English-oriented video resources · 5 publisher-reviewed links.**
 
-Start with publisher-reviewed items. Imported learning-index entries are candidates, not individually verified free resources. Commercial or conditional listings are separated. Third-party content remains on its original site.
+Video listings prioritize established English-language educational channels and course providers. Individual recordings have not all been listened to; choose original English audio where available. Unconfirmed or mixed-language video links are excluded from this active library. Other resource candidates are not guaranteed free; check provider terms.
 
 ## Topic index
 
@@ -17,29 +17,29 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Foundations & general resources](#topic-5)
 - [Graphics & rendering](#topic-6)
 - [Creative coding](#topic-7)
-- [Interface & motion design](#topic-8)
-- [Gameplay](#topic-9)
-- [Graphics](#topic-10)
-- [Networking](#topic-11)
-- [Fun](#topic-12)
-- [Technical Art](#topic-13)
-- [Shaders](#topic-14)
-- [Rigging](#topic-15)
-- [VFX](#topic-16)
-- [Art](#topic-17)
-- [2D/Illustration](#topic-18)
-- [3D](#topic-19)
-- [Animation](#topic-20)
-- [Resources for Non-Artists](#topic-21)
-- [Design](#topic-22)
-- [Level Design](#topic-23)
-- [UI/UX](#topic-24)
-- [Reference](#topic-25)
-- [Audio](#topic-26)
-- [Writing](#topic-27)
-- [Production](#topic-28)
-- [Marketing and Business](#topic-29)
-- [Job Hunting and Career](#topic-30)
+- [Gameplay](#topic-8)
+- [Graphics](#topic-9)
+- [Networking](#topic-10)
+- [Fun](#topic-11)
+- [Technical Art](#topic-12)
+- [Shaders](#topic-13)
+- [Rigging](#topic-14)
+- [VFX](#topic-15)
+- [Art](#topic-16)
+- [2D/Illustration](#topic-17)
+- [3D](#topic-18)
+- [Animation](#topic-19)
+- [Resources for Non-Artists](#topic-20)
+- [Design](#topic-21)
+- [Level Design](#topic-22)
+- [UI/UX](#topic-23)
+- [Reference](#topic-24)
+- [Audio](#topic-25)
+- [Writing](#topic-26)
+- [Production](#topic-27)
+- [Marketing and Business](#topic-28)
+- [Job Hunting and Career](#topic-29)
+- [Interface & motion design](#topic-30)
 
 <a id="topic-1"></a>
 
@@ -58,7 +58,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Websites & documentation
 
-- [Blender manual](https://docs.blender.org/manual/en/latest/) — Public manual · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [Blender manual](https://docs.blender.org/manual/en/latest/) — Public manual · Publisher reviewed
 
 ### Courses
 
@@ -66,13 +66,13 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Blender official tutorial directory](https://www.blender.org/support/tutorials/) — Public tutorial index; linked professional training may cost · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
-- [Blender Guru - The Donut Tutorial (100% Free)](https://www.youtube.com/watch?v=TPrnSACiTJ4) — Unconfirmed · Original listing
-- [Blender Guru (Andrew Price)](https://www.youtube.com/user/AndrewPPrice) — Unconfirmed · Original listing
-- [CG Geek Blender Tutorials (Free)](https://www.youtube.com/c/Blenderfan) — Unconfirmed · Original listing
-- [Pwnisher (3D Community Challenges)](https://www.youtube.com/c/Pwnisher) — Unconfirmed · Original listing
-- [Unreal Sensei (Unreal Engine)](https://www.youtube.com/c/UnrealSensei) — Unconfirmed · Original listing
-- [YanSculpts (3D Character Art)](https://www.youtube.com/c/YanSculpts) — Unconfirmed · Original listing
+- [Blender official tutorial directory](https://www.blender.org/support/tutorials/) — Public tutorial index; linked professional training may cost · Publisher reviewed · English-oriented provider (audio not independently confirmed)
+- [Blender Guru — Blender tutorials](https://www.youtube.com/@blenderguru) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Blender Guru (Andrew Price)](https://www.youtube.com/user/AndrewPPrice) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [CG Geek Blender Tutorials (Free)](https://www.youtube.com/c/Blenderfan) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Pwnisher (3D Community Challenges)](https://www.youtube.com/c/Pwnisher) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Unreal Sensei (Unreal Engine)](https://www.youtube.com/c/UnrealSensei) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [YanSculpts (3D Character Art)](https://www.youtube.com/c/YanSculpts) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
@@ -121,31 +121,13 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [2D Hack-n-Slash Course (Complete Course) - GameMaker Studio 2](https://www.youtube.com/playlist?list=PL9FzW-m48fn0mblTG_KFDg81AMXDPKBE5) — Listed free by source; access unconfirmed · Candidate
-- [CS50 2019 - Games Track](https://www.youtube.com/playlist?list=PLhQjrBD2T382mHvZB-hSYWvoLzYQzT_Pb) — Listed free by source; access unconfirmed · Candidate
-- [CS50's Introduction to Game Development 2018](https://www.youtube.com/playlist?list=PLhQjrBD2T383Vx9-4vJYFsJbvZ_D17Qzh) — Listed free by source; access unconfirmed · Candidate
-- [GameMaker Studio 2](https://www.youtube.com/playlist?list=PL9FzW-m48fn1CFiBHB1liGKIyVO9j3A-I) — Listed free by source; access unconfirmed · Candidate
-- [GameMaker Studio 2 - Action RPG Tutorial](https://www.youtube.com/playlist?list=PLPRT_JORnIuosvhfax2TQTEmN7OYTcSvK) — Listed free by source; access unconfirmed · Candidate
-- [Getting started with the Godot game engine in 2021](https://www.youtube.com/playlist?list=PLhqJJNjsQ7KEcm-iYJ2a8UCRN62bTneKa) — Listed free by source; access unconfirmed · Candidate
-- [Godot 3 2D Platform Game](https://www.youtube.com/playlist?list=PL9FzW-m48fn2jlBu_0DRh7PvAt-GULEmd) — Listed free by source; access unconfirmed · Candidate
-- [Godot 3 Tutorial Series - Create a Simple 3D Game](https://www.youtube.com/playlist?list=PLda3VoSoc_TSBBOBYwcmlamF1UrjVtccZ) — Listed free by source; access unconfirmed · Candidate
-- [Godot Action RPG Series](https://www.youtube.com/playlist?list=PL9FzW-m48fn2SlrW0KoLT4n5egNdX-W9a) — Listed free by source; access unconfirmed · Candidate
-- [Godot Engine channel](https://www.youtube.com/@GodotEngineOfficial) — Unconfirmed · Candidate
-- [Godot Space Sidescroller Tutorial Series](https://www.youtube.com/playlist?list=PL6bQeQE-ybqAzXZlZCiRKCtu6RbkXLgmh) — Listed free by source; access unconfirmed · Candidate
-- [Godot Wave Shooter Tutorials](https://www.youtube.com/playlist?list=PL6bQeQE-ybqAYoaWz_ZEE2X4wX6PhwCWR) — Listed free by source; access unconfirmed · Candidate
-- [Learn Unity - Beginner's Game Development Tutorial](https://www.youtube.com/watch?v=gB1F9G0JXOo) — Listed free by source; access unconfirmed · Candidate
-- [Make a Platform Shooter - GameMaker Studio 2](https://www.youtube.com/playlist?list=PL9FzW-m48fn3Ya8QUTsqU-SU6-UGEqhx6) — Listed free by source; access unconfirmed · Candidate
-- [Multiplayer Shooter Tutorials - Godot](https://www.youtube.com/playlist?list=PL6bQeQE-ybqDmGuN7Nz4ZbTAqyCMyEHQa) — Listed free by source; access unconfirmed · Candidate
-- [Platform Game Development w/ Construct 2](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGAp287UuTE0-K7Ty-b8rGAX) — Listed free by source; access unconfirmed · Candidate
-- [Pygame (Python Game Development)](https://www.youtube.com/playlist?list=PL6gx4Cwl9DGAjkwJocj7vlc_mFU-4wXJq) — Listed free by source; access unconfirmed · Candidate
-- [Run Bunny, Run! Creating a 2D game in Unity](https://www.youtube.com/playlist?list=PLvUqRm2B9RRBgJipfDmFR7sFhEwBn7aGT) — Listed free by source; access unconfirmed · Candidate
-- [Unity Beginner Tutorials](https://www.youtube.com/playlist?list=PLPV2KyIb3jR5QFsefuO2RlAgWEz6EvVi6) — Listed free by source; access unconfirmed · Candidate
-- [Ben Tristem GameDev.tv](https://www.youtube.com/c/GameDevTV) — Unconfirmed · Original listing
-- [Blender + Unity Workflow Guides](https://www.youtube.com/watch?v=3sQtEZhQeGg) — Unconfirmed · Original listing
-- [Brackeys Unity Tutorials (Classic Free YouTube Series)](https://www.youtube.com/c/Brackeys) — Unconfirmed · Original listing
-- [Code Monkey](https://www.youtube.com/c/CodeMonkeyUnity) — Unconfirmed · Original listing
-- [Game Dev Guide](https://www.youtube.com/c/GameDevGuide) — Unconfirmed · Original listing
-- [Unreal Sensei (Unreal Engine)](https://www.youtube.com/c/UnrealSensei) — Unconfirmed · Original listing
+- [GDQuest — Godot learning series](https://www.gdquest.com/get-started/) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Godot Engine channel](https://www.youtube.com/@GodotEngineOfficial) — Unconfirmed · Candidate · English-oriented provider (audio not independently confirmed)
+- [Ben Tristem GameDev.tv](https://www.youtube.com/c/GameDevTV) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Brackeys Unity Tutorials (Classic Free YouTube Series)](https://www.youtube.com/c/Brackeys) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Code Monkey](https://www.youtube.com/c/CodeMonkeyUnity) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Game Dev Guide](https://www.youtube.com/c/GameDevGuide) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Unreal Sensei (Unreal Engine)](https://www.youtube.com/c/UnrealSensei) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -185,11 +167,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Ben Marriott (Motion Design)](https://www.youtube.com/c/BenMarriott) — Unconfirmed · Original listing
-- [Black Mixture](https://www.youtube.com/c/BlackMixture) — Unconfirmed · Original listing
-- [Dope Motions](https://www.youtube.com/c/DopeMotions) — Unconfirmed · Original listing
-- [ECAbrams](https://www.youtube.com/user/ECAbrams) — Unconfirmed · Original listing
-- [Mt. Mograph](https://www.youtube.com/c/MtMograph) — Unconfirmed · Original listing
+- [Ben Marriott (Motion Design)](https://www.youtube.com/c/BenMarriott) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Black Mixture](https://www.youtube.com/c/BlackMixture) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [ECAbrams](https://www.youtube.com/user/ECAbrams) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Mt. Mograph](https://www.youtube.com/c/MtMograph) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -207,7 +188,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Websites & documentation
 
-- [OSSU Computer Science](https://github.com/ossu/computer-science) — Free learning; individual course terms vary · Publisher reviewed — A structured self-study curriculum.
+- [OSSU Computer Science](https://github.com/ossu/computer-science) — Free learning; individual course terms vary · Publisher reviewed
 - [3D Math Primer for Graphics and Game Development](https://gamemath.com/book/intro.html) — Listed free by source; access unconfirmed · Candidate
 - [A Pragmatic Approach to Optimizing CPU Performance](https://larstofus.com/2024/10/19/a-pragmatic-approach-to-optimizing-cpu-performance/) — Access unconfirmed · Candidate
 - [A Study Path for Game Programmers](https://github.com/miloyip/game-programmer) — Access unconfirmed · Candidate
@@ -238,22 +219,15 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [VGDC at UCI Programming](https://docs.google.com/spreadsheets/d/1VxoJGdBmRrsYLx9MnaVmZ0iFc9Vcx4xGSqOuW2bisVM/edit#gid=2006991768) — Access unconfirmed · Candidate
 - [Game Programming Patterns (Free Online)](https://gameprogrammingpatterns.com/) — Unconfirmed · Original listing
 
-### YouTube & video
-
-- [Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) — Access unconfirmed · Candidate
-- [Making a Game Engine](https://www.youtube.com/playlist?list=PLlrATfBNZ98dC-V-N3m0Go4deliWHPFwT) — Access unconfirmed · Candidate
-- [Math for Game Devs](https://www.youtube.com/watch?v=MOYiVLEnhrw&list=PLImQaTpSAdsD88wprTConznD1OY1EfK_V) — Access unconfirmed · Candidate
-- [Tool Dev](https://www.youtube.com/watch?v=pZ45O2hg_30&list=PLImQaTpSAdsBKEkUvKxw6p0tpwl7ylw0d) — Access unconfirmed · Candidate
-
 <a id="topic-5"></a>
 
 ## Foundations & general resources
 
 ### Websites & documentation
 
-- [Blender manual](https://docs.blender.org/manual/en/latest/) — Public manual · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
-- [Godot documentation](https://docs.godotengine.org/en/stable/) — Free learning · Publisher reviewed — Official game engine documentation.
-- [Krita manual](https://docs.krita.org/en/) — Free learning · Publisher reviewed — Open-source digital art and animation manual.
+- [Blender manual](https://docs.blender.org/manual/en/latest/) — Public manual · Publisher reviewed
+- [Godot documentation](https://docs.godotengine.org/en/stable/) — Free learning · Publisher reviewed
+- [Krita manual](https://docs.krita.org/en/) — Free learning · Publisher reviewed
 
 <a id="topic-6"></a>
 
@@ -261,7 +235,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Books
 
-- [Blender manual](https://docs.blender.org/manual/en/latest/) — Public manual · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [Blender manual](https://docs.blender.org/manual/en/latest/) — Public manual · Publisher reviewed
 - [3D Game Shaders For Beginners](https://github.com/lettier/3d-game-shaders-for-beginners) — Listed free by source; access unconfirmed · Candidate
 - [Blender 3D: Noob to Pro](https://en.wikibooks.org/wiki/Blender_3D%3A_Noob_to_Pro) — Listed free by source; access unconfirmed · Candidate
 - [Computer Graphics from Scratch](https://gabrielgambetta.com/computer-graphics-from-scratch/) — Listed free by source; access unconfirmed · Candidate
@@ -297,10 +271,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [JavaScript Tutorial with Three.js - 5 Projects for Beginners](https://www.youtube.com/watch?v=tPkJLnDqAKk) — Listed free by source; access unconfirmed · Candidate
-- [Three.js Advanced Tutorial](https://www.youtube.com/watch?v=rxTb9ys834w) — Listed free by source; access unconfirmed · Candidate
-- [Three.js Tutorial Crash Course](https://www.youtube.com/watch?v=YK1Sw_hnm58) — Listed free by source; access unconfirmed · Candidate
-- [Three.js Tutorials](https://www.youtube.com/playlist?list=PLjcjAqAnHd1EIxV4FSZIiJZvsdrBc1Xho) — Listed free by source; access unconfirmed · Candidate
+- [Blender Guru — Blender tutorials](https://www.youtube.com/@blenderguru) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -322,28 +293,13 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [The Coding Train](https://www.youtube.com/@TheCodingTrain) — Access unconfirmed; check provider terms · Candidate
+- [The Coding Train](https://www.youtube.com/@TheCodingTrain) — Access unconfirmed; check provider terms · Candidate · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
 - [Processing examples](https://processing.org/examples/) — Access unconfirmed; check provider terms · Candidate
 
 <a id="topic-8"></a>
-
-## Interface & motion design
-
-### Websites & documentation
-
-- [Inkscape tutorials](https://inkscape.org/learn/tutorials/) — Access unconfirmed; check provider terms · Candidate
-- [Penpot help](https://help.penpot.app/) — Access unconfirmed; check provider terms · Candidate
-
-### YouTube & video
-
-- [Design 101 Crash Course: Learn UX/UI Design, Figma](https://www.youtube.com/watch?v=cKZEgtQUxlU&list=PL2HX_yT71umB_oqitnmDgYSKltddPfZ-k) — Listed free by source; access unconfirmed · Candidate
-- [Figma 101 Crash Course: The Beginners Guide](https://www.youtube.com/watch?v=4HSK6-TFUzQ&list=PL2HX_yT71umB_oqitnmDgYSKltddPfZ-k) — Listed free by source; access unconfirmed · Candidate
-- [UI/UX Design Tutorial - Wireframe, Mockup & Design in Figma](https://www.youtube.com/watch?v=c9Wg6Cb_YlU) — Listed free by source; access unconfirmed · Candidate
-
-<a id="topic-9"></a>
 
 ## Gameplay
 
@@ -352,7 +308,11 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Game AI Pro](http://www.gameaipro.com/) — Access unconfirmed · Candidate
 - [Get Into Game Dev](https://www.mrventures.net/get-into-gamedev.html) — Access unconfirmed · Candidate
 
-<a id="topic-10"></a>
+### YouTube & video
+
+- [GDQuest — Godot learning series](https://www.gdquest.com/get-started/) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+
+<a id="topic-9"></a>
 
 ## Graphics
 
@@ -377,11 +337,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 - [Rendering Course](https://users.cg.tuwien.ac.at/zsolnai/gfx/rendering-course/) — Access unconfirmed · Candidate
 
-### YouTube & video
-
-- ["Painting with maths"](https://www.youtube.com/c/InigoQuilez) — Access unconfirmed · Candidate
-
-<a id="topic-11"></a>
+<a id="topic-10"></a>
 
 ## Networking
 
@@ -394,7 +350,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Source Multiplayer Networking](https://developer.valvesoftware.com/wiki/Source_Multiplayer_Networking) — Access unconfirmed · Candidate
 - [The TRIBES Engine Networking Model](https://www.gamedevs.org/uploads/tribes-networking-model.pdf) — Access unconfirmed · Candidate
 
-<a id="topic-12"></a>
+<a id="topic-11"></a>
 
 ## Fun
 
@@ -407,7 +363,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Sigbovik](http://sigbovik.org) — Access unconfirmed · Candidate
 - [The Case of the Missing Rewards](https://www.bungie.net/en/Explore/Detail/News/50140) — Access unconfirmed · Candidate
 
-<a id="topic-13"></a>
+<a id="topic-12"></a>
 
 ## Technical Art
 
@@ -423,7 +379,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 - [Tech Art Course](https://simonschreibt.de/gat/tech-art-course/) — Access unconfirmed · Candidate
 
-<a id="topic-14"></a>
+<a id="topic-13"></a>
 
 ## Shaders
 
@@ -440,11 +396,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Shaderquest](https://halisavakis.com/category/shaderquest/) — Access unconfirmed · Candidate
 - [Shadertoy](https://www.shadertoy.com/) — Access unconfirmed · Candidate
 
-### YouTube & video
-
-- [Shaders for Game Devs](https://www.youtube.com/watch?v=kfM-yu0iQBk&list=PLImQaTpSAdsCnJon-Eir92SZMl7tPBS4Z) — Access unconfirmed · Candidate
-
-<a id="topic-15"></a>
+<a id="topic-14"></a>
 
 ## Rigging
 
@@ -453,7 +405,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Cult of Rig](http://www.cultofrig.com) — Access unconfirmed · Candidate
 - [Procedural Rigging Python](https://www.pluralsight.com/courses/procedural-rigging-python-maya-2283) — Access unconfirmed · Candidate
 
-<a id="topic-16"></a>
+<a id="topic-15"></a>
 
 ## VFX
 
@@ -466,12 +418,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 - [BiteyCastle Academy 2DFX Animation Course](https://chluaid.gumroad.com/l/bcafx) — Access unconfirmed · Candidate
 
-### YouTube & video
-
-- [Houdini Isnt Scary - Part 1: Basics](https://www.youtube.com/watch?v=Tsv8UGqDibc&list=PLhyeWJ40aDkUDHDOhZQ2UkCfNiQj7hS5W&index=5) — Access unconfirmed · Candidate
-- [VFX Talks Playlist](https://www.youtube.com/watch?v=YPy2hytwDLM&list=PLdiateg_U8PFnlScGDJDQeHUX9qmYvsxv) — Access unconfirmed · Candidate
-
-<a id="topic-17"></a>
+<a id="topic-16"></a>
 
 ## Art
 
@@ -485,10 +432,6 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [SageThumbs](https://www.cherubicsoft.com/en/projects/sagethumbs/) — Access unconfirmed · Candidate
 - [Smithsonian Open Access](https://www.si.edu/openaccess) — Access unconfirmed · Candidate
 
-### YouTube & video
-
-- [Pixel Art Class](https://www.youtube.com/watch?v=7BWr2tlK-4c&list=PLLdxW--S_0h4dlWUpl-TzBp-ulqK3NiM_) — Access unconfirmed · Candidate
-
 ### Practice & projects
 
 - [HDRIs, Textures, and Models](https://polyhaven.com/) — Access unconfirmed · Candidate
@@ -496,7 +439,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Open Game Art](https://opengameart.org/) — Access unconfirmed · Candidate
 - [Saint11: Tutorials](https://saint11.art/blog/pixel-art-tutorials/) — Access unconfirmed · Candidate
 
-<a id="topic-18"></a>
+<a id="topic-17"></a>
 
 ## 2D/Illustration
 
@@ -511,15 +454,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [LoSpec](https://lospec.com/) — Access unconfirmed · Candidate
 - [Radiorunner's Curriculum for the Solo Artist](https://www.brendanmeachen.com/soloartist) — Access unconfirmed · Candidate
 
-### YouTube & video
-
-- [Digital Inking Tips](https://www.youtube.com/watch?v=NBE-RTFkXDk) — Access unconfirmed · Candidate
-- [How to Learn Digital Painting (Beginners)](https://www.youtube.com/watch?v=iwRa5qTnr8o) — Access unconfirmed · Candidate
-- [Human Anatomy for the Head](https://www.youtube.com/watch?v=2T7cDY7YDsg) — Access unconfirmed · Candidate
-- [Proko Figure Drawing Fundamentals](https://www.youtube.com/playlist?list=PLR2KBLDDnZz3Ec8LZ66IDS--P9g3TdwOM) — Access unconfirmed · Candidate
-- [What Level Is Your Art?](https://www.youtube.com/watch?v=j38HRF17YMA) — Access unconfirmed · Candidate
-
-<a id="topic-19"></a>
+<a id="topic-18"></a>
 
 ## 3D
 
@@ -530,16 +465,11 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Sculpting in Blender](https://www.artstation.com/learning/courses/3Va/intro-to-sculpting-in-blender/chapters/8OjR/intro) — Access unconfirmed · Candidate
 - [Textures](https://www.textures.com/) — Access unconfirmed · Candidate
 
-### YouTube & video
-
-- [Photorealism Explained](https://www.youtube.com/watch?v=R1-Ef54uTeU) — Access unconfirmed · Candidate
-- [World Building in Blender by Ian Hubert](https://www.youtube.com/watch?v=whPWKecazgM) — Access unconfirmed · Candidate
-
 ### Practice & projects
 
 - [Realtime Hair Tutorial](https://flippednormals.com/product/realtime-hair-tutorial-29017) — Access unconfirmed · Candidate
 
-<a id="topic-20"></a>
+<a id="topic-19"></a>
 
 ## Animation
 
@@ -548,15 +478,11 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Blender animation and rigging](https://docs.blender.org/manual/en/latest/animation/index.html) — Access unconfirmed; check provider terms · Candidate
 - [Blender Grease Pencil](https://docs.blender.org/manual/en/latest/grease_pencil/index.html) — Access unconfirmed; check provider terms · Candidate
 
-### YouTube & video
-
-- [The 12 Principles of Animation](https://www.youtube.com/watch?v=haa7n3UGyDc&list=PL-bOh8btec4CXd2ya1NmSKpi92U_l6ZJd) — Access unconfirmed · Candidate
-
 ### Practice & projects
 
 - [Hybrid 02 Maya Rig](https://oninationsquad.gumroad.com/l/hybrid02) — Access unconfirmed · Candidate
 
-<a id="topic-21"></a>
+<a id="topic-20"></a>
 
 ## Resources for Non-Artists
 
@@ -568,7 +494,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Low-Poly Models](https://Poly.Pizza) — Access unconfirmed · Candidate
 - [Open Game Art](https://opengameart.org/) — Access unconfirmed · Candidate
 
-<a id="topic-22"></a>
+<a id="topic-21"></a>
 
 ## Design
 
@@ -588,11 +514,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [The Platformer Toolkit](https://gmtk.itch.io/platformer-toolkit) — Access unconfirmed · Candidate
 - [The Poor Man's 3D Camera](https://etodd.io/2017/11/28/poor-mans-3d-camera/) — Access unconfirmed · Candidate
 
-### YouTube & video
-
-- [Extra Credits: So You Want To Be a Game Designer](https://www.youtube.com/watch?v=zQvWMdWhFCc) — Access unconfirmed · Candidate
-
-<a id="topic-23"></a>
+<a id="topic-22"></a>
 
 ## Level Design
 
@@ -607,7 +529,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Tiled](https://www.mapeditor.org/) — Access unconfirmed · Candidate
 - [Trenchbroom Manual](https://trenchbroom.github.io/manual/latest/) — Access unconfirmed · Candidate
 
-<a id="topic-24"></a>
+<a id="topic-23"></a>
 
 ## UI/UX
 
@@ -618,7 +540,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Laws of UX](https://lawsofux.com/en/) — Access unconfirmed · Candidate
 - [WE CAN FIX IT IN UI](https://www.notion.so/onewithmachines/WE-CAN-FIX-IT-IN-UI-9f588869324a45e2b2d0595546ce77d1) — Access unconfirmed · Candidate
 
-<a id="topic-25"></a>
+<a id="topic-24"></a>
 
 ## Reference
 
@@ -631,7 +553,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [The Design of Dirty Bomb](https://www.dirtybomb.com/news/the-design-of-dirty-bomb/) — Access unconfirmed · Candidate
 - [Wasteland 2 Vision Document](https://drive.google.com/file/d/0BxMevjNSr2EjbDBpZ2ZMdmNnc28/view?resourcekey=0-2-ybLxFeJk2R5ROLOAB3oQ) — Access unconfirmed · Candidate
 
-<a id="topic-26"></a>
+<a id="topic-25"></a>
 
 ## Audio
 
@@ -648,11 +570,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [SFXR](https://sfxr.me/) — Access unconfirmed · Candidate
 - [The Sound Effects Bible](https://postproduciendoenlaeav.files.wordpress.com/2017/09/the-sound-effects-bible-ric-viers.pdf) — Access unconfirmed · Candidate
 
-### YouTube & video
-
-- [DOVA-SYNDROME](https://www.youtube.com/c/DOVASYNDROMEYouTubeOfficial) — Access unconfirmed · Candidate
-
-<a id="topic-27"></a>
+<a id="topic-26"></a>
 
 ## Writing
 
@@ -665,7 +583,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [The Borksheet](https://docs.google.com/spreadsheets/d/16WoJik9w93FHNOw8GrE4L0UAwTYJMsBQ6QSxZ1MYr9A/edit#gid=0) — Access unconfirmed · Candidate
 - [Writing Better Dialogue](https://gutefabrik.com/craft-writing-better-dialogue-a-2-day-workshop/) — Access unconfirmed · Candidate
 
-<a id="topic-28"></a>
+<a id="topic-27"></a>
 
 ## Production
 
@@ -677,7 +595,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Video Game Production Resources](https://www.breakingthewheel.com/video-game-production-resources/) — Access unconfirmed · Candidate
 - [What is a Games Producer?](https://www.screenskills.com/job-profiles/browse/games/production/games-producer-games/) — Access unconfirmed · Candidate
 
-<a id="topic-29"></a>
+<a id="topic-28"></a>
 
 ## Marketing and Business
 
@@ -691,7 +609,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Push to Talk](https://www.pushtotalk.gg/about) — Access unconfirmed · Candidate
 - [The Game Developer's Guide to Publishing Agreements](https://deviantlegal.com/guide/game-developers-guide-publishing-agreements/) — Access unconfirmed · Candidate
 
-<a id="topic-30"></a>
+<a id="topic-29"></a>
 
 ## Job Hunting and Career
 
@@ -714,15 +632,19 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [The Reverse Interview](https://github.com/viraptor/reverse-interview) — Access unconfirmed · Candidate
 - [Video Game Job Hunt](https://www.gameindustrycareerguide.com/video-game-job-hunt-guide/) — Access unconfirmed · Candidate
 
+<a id="topic-30"></a>
+
+## Interface & motion design
+
+### Websites & documentation
+
+- [Inkscape tutorials](https://inkscape.org/learn/tutorials/) — Access unconfirmed; check provider terms · Candidate
+- [Penpot help](https://help.penpot.app/) — Access unconfirmed; check provider terms · Candidate
+
 ## Practical project
 
 Create a short scene and document the production process.
 
 ## Suggested study sequence
 
-1. Pick an introductory textbook or structured course.
-2. Read the official documentation while completing exercises.
-3. Build and test a practical project; write a short report on results and limitations.
-4. Use the research, videos and community resources for continued study.
-
-[Source credits and licenses](../../RESOURCE-SOURCES.md) · [Access review](../../RESOURCE-AUDIT.md)
+Choose a textbook or introductory course, consult official documentation, practice and document a small project, then deepen understanding through research and video lessons.

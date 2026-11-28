@@ -1,43 +1,40 @@
-# Resource audit — expanded domain libraries (2026-11-28)
+# Resource audit — English video screening (2026-11-28)
 
-- Original link occurrences: 913
-- Previous catalog (domain expansion): 951
-- Current distinct URLs: 3323
-- Net new URLs since domain expansion: 2372
-- Domains: 15
-- Subtopics: 261
-- Domain-topic-format placements: 4209
-- Publisher-reviewed: 71
-- Curated candidates: 2492
-- Legacy, unverified: 760
+- Previous catalog: 3,323 distinct URLs
+- Active catalog: 2764
+- Historical video records archived: 576
+- New distinct video links: 17
+- Active video links: 178
+- Publisher-reviewed active links: 70
+- Curated candidates: 2049
+- Legacy unverified: 645
+- Active subtopics: 250; placements: 3628
 
-## Source methodology
-
-The expansion adapts openly licensed English resource indexes and adds direct editorial selections. Source titles and URLs are deduplicated by normalized URL; shared resources retain multiple relevant domain placements. Imported catalog metadata remains subject to its upstream license. Full source credits, exact source blob revisions and applicable licenses are in [RESOURCE-SOURCES.md](RESOURCE-SOURCES.md).
-
-**Source-listed free** means a source index identified the resource as free, not an independent confirmation of current access. All imported additions remain curated candidates unless separately publisher-reviewed. Third-party books and course contents are not copied. HTTP reachability is not proof of free enrollment or access.
-
-## Coverage by domain and core format
+## Coverage
 
 | Domain | Books | Websites/docs | Courses | Videos | Practice |
 |---|---:|---:|---:|---:|---:|
-| Computer science | 161 | 9 | 46 | 58 | 1 |
-| Programming | 63 | 20 | 62 | 92 | 21 |
-| Web development | 27 | 5 | 121 | 187 | 1 |
-| Cybersecurity | 68 | 123 | 40 | 29 | 8 |
-| Artificial intelligence | 58 | 173 | 85 | 32 | 1 |
-| AI agents & automation | 9 | 90 | 25 | 22 | 10 |
-| Machine learning | 112 | 1 | 52 | 54 | 1 |
-| Data science | 49 | 79 | 62 | 50 | 3 |
-| Cloud & DevOps | 92 | 23 | 69 | 85 | 3 |
-| System design | 119 | 211 | 32 | 50 | 2 |
-| Blockchain & Web3 | 22 | 38 | 37 | 35 | 9 |
-| Creative technology | 45 | 184 | 16 | 63 | 13 |
-| Entrepreneurship | 21 | 91 | 19 | 28 | 4 |
-| Interview preparation | 78 | 115 | 33 | 56 | 1 |
-| Systems thinking | 58 | 125 | 12 | 7 | 8 |
+| Computer science | 161 | 9 | 46 | 7 | 1 |
+| Programming | 63 | 20 | 62 | 43 | 21 |
+| Web development | 27 | 5 | 121 | 11 | 1 |
+| Cybersecurity | 68 | 123 | 40 | 17 | 8 |
+| Artificial intelligence | 58 | 173 | 85 | 11 | 1 |
+| AI agents & automation | 9 | 90 | 25 | 6 | 10 |
+| Machine learning | 112 | 1 | 52 | 21 | 1 |
+| Data science | 49 | 79 | 62 | 15 | 3 |
+| Cloud & DevOps | 92 | 23 | 69 | 15 | 3 |
+| System design | 119 | 211 | 32 | 12 | 2 |
+| Blockchain & Web3 | 22 | 38 | 37 | 17 | 9 |
+| Creative technology | 45 | 184 | 16 | 18 | 13 |
+| Entrepreneurship | 21 | 92 | 19 | 18 | 4 |
+| Interview preparation | 78 | 115 | 33 | 12 | 1 |
+| Systems thinking | 58 | 125 | 12 | 5 | 8 |
 
-## Publisher-reviewed resources (retained from prior release)
+## Video screening
+
+See [VIDEO-LANGUAGE-POLICY.md](VIDEO-LANGUAGE-POLICY.md). The English-oriented provider screen is distinct from free-access verification. Most recordings were not individually audio-reviewed. Archived records may include English videos for which the evidence was insufficient.
+
+## Publisher-reviewed active resources
 
 | Resource | Access qualification | Source |
 |---|---|---|
@@ -98,7 +95,6 @@ The expansion adapts openly licensed English resource indexes and adds direct ed
 | Introduction to Computer Science (OpenStax) | Free web and PDF; print optional | [Publisher/creator](https://openstax.org/books/introduction-computer-science/pages/preface) |
 | Khan Academy Computing | Public computing lessons | [Publisher/creator](https://www.khanacademy.org/computing) |
 | MIT OpenCourseWare channel | Public videos; platform ads may appear | [Publisher/creator](https://www.youtube.com/@mitocw) |
-| CS50P lecture 0 | Public lecture video | [Publisher/creator](https://www.youtube.com/watch?v=JP7ITIXGpHk) |
 | OWASP Web Security Testing Guide | Public guide; practice only with authorization | [Publisher/creator](https://owasp.org/projects/web-security-testing-guide) |
 | 3Blue1Brown neural networks | Public video lessons | [Publisher/creator](https://www.3blue1brown.com/topics/neural-networks) |
 | Microsoft generative AI and agents module | Public module; related services may cost | [Publisher/creator](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/) |
@@ -113,6 +109,6 @@ The expansion adapts openly licensed English resource indexes and adds direct ed
 | freeCodeCamp interview preparation guide | Public article; linked platforms may charge | [Publisher/creator](https://www.freecodecamp.org/news/coding-interview-preparation) |
 | OpenLearn Systems Thinking Hub | Free course selection; optional credentials vary | [Publisher/creator](https://www.open.edu/openlearn/systems-thinking-hub) |
 
-## Verification boundaries
+## Limitations
 
-3252 URLs have not received individual free-access review in this project. A previous 849-entry reachability workflow completed successfully, but individual outcomes were not inspected. This expanded catalog requires a fresh reachability run, followed by manual access checks. Commercial titles, freemium offerings, provider terms, regional restrictions, credentials and compute costs require separate review. All five formats are represented at domain level, not necessarily for every subtopic.
+Imported entries and other candidates require individual free-access and availability checks. HTTP reachability does not establish free access or spoken language. Credits and licenses are in [RESOURCE-SOURCES.md](RESOURCE-SOURCES.md). Original archived files are historical references, not active recommendations.

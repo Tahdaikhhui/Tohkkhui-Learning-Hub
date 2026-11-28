@@ -1,28 +1,27 @@
 # Data science — Resource Library
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Original list](../../archive/v2-original-resources/data-science.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Video selection policy](../../VIDEO-LANGUAGE-POLICY.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
 
 Explore statistics, data preparation and visualization.
 
-**256 distinct URLs · 13 subtopics · 6 publisher-reviewed.**
+**220 distinct active links · 12 subtopics · 15 selected English-oriented video resources · 7 publisher-reviewed links.**
 
-Start with publisher-reviewed items. Imported learning-index entries are candidates, not individually verified free resources. Commercial or conditional listings are separated. Third-party content remains on its original site.
+Video listings prioritize established English-language educational channels and course providers. Individual recordings have not all been listened to; choose original English audio where available. Unconfirmed or mixed-language video links are excluded from this active library. Other resource candidates are not guaranteed free; check provider terms.
 
 ## Topic index
 
 - [SQL for Data Science](#topic-1)
-- [R programming](#topic-2)
-- [Data Science Fundamentals](#topic-3)
-- [Statistics & Probability for Data Science](#topic-4)
-- [Real Projects & Portfolios](#topic-5)
-- [Data Visualization](#topic-6)
-- [Data Manipulation & Analysis (Pandas, NumPy)](#topic-7)
-- [Foundations & general resources](#topic-8)
-- [Databases](#topic-9)
-- [Notebooks](#topic-10)
-- [Big data](#topic-11)
-- [Data engineering](#topic-12)
-- [Data analysis & visualization](#topic-13)
+- [Data Science Fundamentals](#topic-2)
+- [Statistics & Probability for Data Science](#topic-3)
+- [Data Visualization](#topic-4)
+- [Data Manipulation & Analysis (Pandas, NumPy)](#topic-5)
+- [Real Projects & Portfolios](#topic-6)
+- [Foundations & general resources](#topic-7)
+- [Databases](#topic-8)
+- [R programming](#topic-9)
+- [Big data](#topic-10)
+- [Data engineering](#topic-11)
+- [Data analysis & visualization](#topic-12)
 
 <a id="topic-1"></a>
 
@@ -59,14 +58,8 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [MySQL Playlist](https://www.youtube.com/playlist?list=PLZoTAELRMXVNMRWlVf0bDDSxNEn38u9Cl) — Listed free by source; access unconfirmed · Candidate
-- [SQL NPTEL](https://www.youtube.com/playlist?list=PLLQPIumE5cE-gzU5hChH1V3H93x4UOlHR) — Listed free by source; access unconfirmed · Candidate
-- [SQL Tutorial](https://www.youtube.com/playlist?list=PL_RGaFnxSHWr_6xTfF2FrIw-NAOo3iWMy) — Listed free by source; access unconfirmed · Candidate
-- [Data School](https://www.youtube.com/c/DataSchool) — Unconfirmed · Original listing
-- [FreeCodeCamp SQL Full Course](https://www.youtube.com/watch?v=HXV3zeQKqGY) — Unconfirmed · Original listing
-- [Ken Jee SQL Interview Series](https://www.youtube.com/playlist?list=PL2zq7klxX5ASFejJj80ob9ZAnBHdz5O1t) — Unconfirmed · Original listing
-- [Luke Barousse (Real-world projects)](https://www.youtube.com/c/LukeBarousse) — Unconfirmed · Original listing
-- [Mosh SQL](https://www.youtube.com/watch?v=7S_tz1z_5bA) — Unconfirmed · Original listing
+- [Data School](https://www.youtube.com/c/DataSchool) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Luke Barousse (Real-world projects)](https://www.youtube.com/c/LukeBarousse) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -74,32 +67,16 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Communities & extra resources
 
-- [SQLBolt](https://sqlbolt.com/) — Free learning · Publisher reviewed — SQL exercises in the browser.
+- [SQLBolt](https://sqlbolt.com/) — Free learning · Publisher reviewed
 - [SQLZoo](https://sqlzoo.net/) — Unconfirmed · Original listing
 
 <a id="topic-2"></a>
-
-## R programming
-
-### Courses
-
-- [Introduction to R](https://www.datacamp.com/courses/free-introduction-to-r) — Listed free by source; access unconfirmed · Candidate
-- [R Basics - R Programming Language Introduction](https://www.udemy.com/course/r-basics/) — Listed free by source; access unconfirmed · Candidate
-- [R Programming](https://www.coursera.org/course/rprog) — Listed free by source; access unconfirmed · Candidate
-
-### YouTube & video
-
-- [R Programming For Beginners](https://www.youtube.com/playlist?list=PLEiEAq2VkUUKAw0aAJ1W4jpZ1q9LpX4yG) — Listed free by source; access unconfirmed · Candidate
-- [FreeCodeCamp R Full Course](https://www.youtube.com/watch?v=_V8eKsto3Ug) — Unconfirmed · Original listing
-- [Simplilearn R Programming](https://www.youtube.com/watch?v=fDRa82lxzaU) — Unconfirmed · Original listing
-
-<a id="topic-3"></a>
 
 ## Data Science Fundamentals
 
 ### Books
 
-- [Introduction to Statistical Learning](https://www.statlearning.com/) — Free learning; optional paid edition · Publisher reviewed — Downloadable statistical learning books.
+- [Introduction to Statistical Learning](https://www.statlearning.com/) — Free learning; optional paid edition · Publisher reviewed
 - [A Programmer's Guide to Data Mining](http://guidetodatamining.com) — Listed free by source; access unconfirmed · Candidate
 - [Data Jujitsu: The Art of Turning Data into Product](http://www.oreilly.com/data/free/data-jujitsu.csp) — Listed free by source; access unconfirmed · Candidate
 - [Data Mining Algorithms In R](https://en.wikibooks.org/wiki/Data_Mining_Algorithms_In_R) — Listed free by source; access unconfirmed · Candidate
@@ -170,22 +147,11 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Apache Airflow Tutorials](https://www.youtube.com/playlist?list=PLYizQ5FvN6pvIOcOd6dFZu3lQqc6zBGp2) — Listed free by source; access unconfirmed · Candidate
-- [Big Data Engineering Course](https://www.youtube.com/playlist?list=PLLa_h7BriLH2UYJIO9oDoP3W-b6gQeA12) — Listed free by source; access unconfirmed · Candidate
-- [Data Build Tool (dbt)](https://www.youtube.com/playlist?list=PLy4OcwImJzBLJzLYxpxaPUmCWp8j1esvT) — Listed free by source; access unconfirmed · Candidate
-- [Data Engineering](https://www.youtube.com/playlist?list=PLy4OcwImJzBKg3rmROyI_CBBAYlQISkOO) — Listed free by source; access unconfirmed · Candidate
-- [Data Science interview questions](https://www.youtube.com/playlist?list=PLZoTAELRMXVPkl7oRvzyNnyj1HS4wt2K-) — Listed free by source; access unconfirmed · Candidate
-- [Data Science with Python](https://www.youtube.com/watch?v=LHBE6Q9XlzI) — Listed free by source; access unconfirmed · Candidate
-- [Datavis 2020](https://www.youtube.com/playlist?list=PL9yYRbwpkykuK6LSMLH3bAaPpXaDUXcLV) — Listed free by source; access unconfirmed · Candidate
-- [Hadoop Tutorial for Beginners](https://www.youtube.com/playlist?list=PLlgLmuG_KgbasW0lpInSAIxYd2vqAEPit) — Listed free by source; access unconfirmed · Candidate
-- [Hive Tutorial](https://www.youtube.com/watch?v=MLDcapDQba4) — Listed free by source; access unconfirmed · Candidate
-- [Python for Data Science – Hands-on Projects](https://www.youtube.com/watch?v=vaMMLLf0wLM) — Listed free by source; access unconfirmed · Candidate
-- [Time Series Modelling and Analysis](https://www.youtube.com/playlist?list=PL3N9eeOlCrP5cK0QRQxeJd6GrQvhAtpBK) — Listed free by source; access unconfirmed · Candidate
-- [Data School](https://www.youtube.com/c/DataSchool) — Unconfirmed · Original listing
-- [freeCodeCamp Data Science Full Course](https://www.youtube.com/watch?v=ua-CiDNNj30) — Unconfirmed · Original listing
-- [Ken Jee (Career + Real Projects)](https://www.youtube.com/c/KenJee1) — Unconfirmed · Original listing
-- [Krish Naik (ML Engineering)](https://www.youtube.com/c/KrishNaik) — Unconfirmed · Original listing
-- [StatQuest with Josh Starmer](https://www.youtube.com/user/joshstarmer) — Unconfirmed · Original listing
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Data School](https://www.youtube.com/c/DataSchool) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Ken Jee (Career + Real Projects)](https://www.youtube.com/c/KenJee1) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [StatQuest Official Website](https://statquest.org/video-index/) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [StatQuest with Josh Starmer](https://www.youtube.com/user/joshstarmer) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
@@ -193,14 +159,14 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [KDNuggets](https://www.kdnuggets.com/) — Unconfirmed · Original listing
 - [Towards Data Science Blog](https://towardsdatascience.com/) — Unconfirmed · Original listing
 
-<a id="topic-4"></a>
+<a id="topic-3"></a>
 
 ## Statistics & Probability for Data Science
 
 ### Books
 
-- [OpenIntro Statistics](https://www.openintro.org/book/os/) — Free learning; optional paid edition · Publisher reviewed — Introductory statistics and supporting resources.
-- [OpenStax Introductory Statistics 2e](https://openstax.org/books/introductory-statistics-2e/pages/preface) — Free web and PDF; print optional · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [OpenIntro Statistics](https://www.openintro.org/book/os/) — Free learning; optional paid edition · Publisher reviewed
+- [OpenStax Introductory Statistics 2e](https://openstax.org/books/introductory-statistics-2e/pages/preface) — Free web and PDF; print optional · Publisher reviewed
 - [Think Stats (Free Book)](https://greenteapress.com/wp/think-stats-2e/) — Unconfirmed · Original listing
 
 <details><summary>Commercial, preview or conditional access (1)</summary>
@@ -217,54 +183,18 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [3Blue1Brown Math](https://www.youtube.com/c/3blue1brown) — Unconfirmed · Original listing
-- [Brandon Foltz Statistics](https://www.youtube.com/user/BCFoltz) — Unconfirmed · Original listing
-- [CrashCourse Statistics](https://www.youtube.com/playlist?list=PL8dPuuaLjXtOfse2ncvffeelTrqvhrz8H) — Unconfirmed · Original listing
-- [StatQuest with Josh Starmer](https://www.youtube.com/user/joshstarmer) — Unconfirmed · Original listing
-- [Zach Star (ML Math Simplified)](https://www.youtube.com/c/ZachStar) — Unconfirmed · Original listing
+- [3Blue1Brown linear algebra](https://www.3blue1brown.com/topics/linear-algebra) — Public video lessons · Publisher reviewed · English-oriented provider (audio not independently confirmed)
+- [3Blue1Brown Math](https://www.youtube.com/c/3blue1brown) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Brandon Foltz Statistics](https://www.youtube.com/user/BCFoltz) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [StatQuest Official Website](https://statquest.org/video-index/) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [StatQuest with Josh Starmer](https://www.youtube.com/user/joshstarmer) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Zach Star (ML Math Simplified)](https://www.youtube.com/c/ZachStar) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
 - [Probability Cheatsheet](https://github.com/wzchen/probability_cheatsheet) — Unconfirmed · Original listing
 
-<a id="topic-5"></a>
-
-## Real Projects & Portfolios
-
-### Books
-
-
-<details><summary>Commercial, preview or conditional access (1)</summary>
-
-- [Building Data Science Teams (Free eBook - O'Reilly)](https://www.oreilly.com/radar/building-data-science-teams/) — Commercial / preview · Original listing
-
-</details>
-
-### Courses
-
-- [DataCamp Projects (Free Projects Available)](https://www.datacamp.com/projects) — Unconfirmed · Original listing
-- [Kaggle Competitions](https://www.kaggle.com/competitions) — Unconfirmed · Original listing
-
-### YouTube & video
-
-- [Data Professor Pandas](https://www.youtube.com/c/DataProfessor) — Unconfirmed · Original listing
-- [Data Science Dojo](https://www.youtube.com/c/DataScienceDojo) — Unconfirmed · Original listing
-- [Ken Jee Project Portfolio Guide](https://www.youtube.com/watch?v=OqUvjZkTfKg) — Unconfirmed · Original listing
-- [Krish Naik (ML Engineering)](https://www.youtube.com/c/KrishNaik) — Unconfirmed · Original listing
-- [Luke Barousse (Real-world projects)](https://www.youtube.com/c/LukeBarousse) — Unconfirmed · Original listing
-
-### Practice & projects
-
-- [UCI Machine Learning Repository](https://archive.ics.uci.edu/) — Unconfirmed · Candidate
-- [World Bank Open Data](https://data.worldbank.org/) — Unconfirmed · Candidate
-
-### Communities & extra resources
-
-- [Awesome Data Science Portfolio Guide](https://github.com/academic/awesome-datascience#career) — Unconfirmed · Original listing
-- [Kaggle Datasets](https://www.kaggle.com/datasets) — Unconfirmed · Original listing
-- [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/index.php) — Unconfirmed · Original listing
-
-<a id="topic-6"></a>
+<a id="topic-4"></a>
 
 ## Data Visualization
 
@@ -285,12 +215,11 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [D3 101](https://www.youtube.com/playlist?list=PL9yYRbwpkykvjkfuRslECO9c1qTq3GgUb) — Listed free by source; access unconfirmed · Candidate
-- [Alex The Analyst (Full Data Analyst Playlist)](https://www.youtube.com/c/AlexTheAnalyst) — Unconfirmed · Original listing
-- [Data School](https://www.youtube.com/c/DataSchool) — Unconfirmed · Original listing
-- [Ken Jee (Career + Real Projects)](https://www.youtube.com/c/KenJee1) — Unconfirmed · Original listing
-- [Luke Barousse (Real-world projects)](https://www.youtube.com/c/LukeBarousse) — Unconfirmed · Original listing
-- [Storytelling With Data YouTube](https://www.youtube.com/c/storytellingwithdata) — Unconfirmed · Original listing
+- [Alex The Analyst (Full Data Analyst Playlist)](https://www.youtube.com/c/AlexTheAnalyst) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Data School](https://www.youtube.com/c/DataSchool) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Ken Jee (Career + Real Projects)](https://www.youtube.com/c/KenJee1) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Luke Barousse (Real-world projects)](https://www.youtube.com/c/LukeBarousse) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Storytelling With Data YouTube](https://www.youtube.com/c/storytellingwithdata) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
@@ -298,7 +227,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [PowerBI Free Resources](https://docs.microsoft.com/en-us/power-bi/guided-learning/) — Unconfirmed · Original listing
 - [Seaborn (Python Viz)](https://seaborn.pydata.org/) — Unconfirmed · Original listing
 
-<a id="topic-7"></a>
+<a id="topic-5"></a>
 
 ## Data Manipulation & Analysis (Pandas, NumPy)
 
@@ -313,37 +242,71 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [pandas getting started](https://pandas.pydata.org/docs/getting_started/index.html) — Free learning · Publisher reviewed — Tabular data tutorials.
+- [pandas getting started](https://pandas.pydata.org/docs/getting_started/index.html) — Free learning · Publisher reviewed
 - [Data Analysis with Python - FreeCodeCamp](https://www.freecodecamp.org/learn/data-analysis-with-python/) — Unconfirmed · Original listing
 - [NumPy QuickStart](https://numpy.org/doc/stable/user/quickstart.html) — Unconfirmed · Original listing
 
 ### YouTube & video
 
-- [Alex The Analyst (Full Data Analyst Playlist)](https://www.youtube.com/c/AlexTheAnalyst) — Unconfirmed · Original listing
-- [Corey Schafer Pandas](https://www.youtube.com/watch?v=vmEHCJofslg) — Unconfirmed · Original listing
-- [Data Professor Pandas](https://www.youtube.com/c/DataProfessor) — Unconfirmed · Original listing
-- [Keith Galli Pandas Projects](https://www.youtube.com/c/KeithGalli) — Unconfirmed · Original listing
-- [Luke Barousse (Real-world projects)](https://www.youtube.com/c/LukeBarousse) — Unconfirmed · Original listing
+- [Alex The Analyst (Full Data Analyst Playlist)](https://www.youtube.com/c/AlexTheAnalyst) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Data Professor Pandas](https://www.youtube.com/c/DataProfessor) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Keith Galli Pandas Projects](https://www.youtube.com/c/KeithGalli) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Luke Barousse (Real-world projects)](https://www.youtube.com/c/LukeBarousse) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
 - [Kaggle Pandas Course](https://www.kaggle.com/learn/pandas) — Unconfirmed · Original listing
 - [NumPy Cheat Sheet](https://cheatography.com/rainnerlins/cheat-sheets/numpy/) — Unconfirmed · Original listing
 
-<a id="topic-8"></a>
+<a id="topic-6"></a>
+
+## Real Projects & Portfolios
+
+### Books
+
+
+<details><summary>Commercial, preview or conditional access (1)</summary>
+
+- [Building Data Science Teams (Free eBook - O'Reilly)](https://www.oreilly.com/radar/building-data-science-teams/) — Commercial / preview · Original listing
+
+</details>
+
+### Courses
+
+- [DataCamp Projects (Free Projects Available)](https://www.datacamp.com/projects) — Unconfirmed · Original listing
+- [Kaggle Competitions](https://www.kaggle.com/competitions) — Unconfirmed · Original listing
+
+### YouTube & video
+
+- [Data Professor Pandas](https://www.youtube.com/c/DataProfessor) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Data Science Dojo](https://www.youtube.com/c/DataScienceDojo) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Luke Barousse (Real-world projects)](https://www.youtube.com/c/LukeBarousse) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+
+### Practice & projects
+
+- [UCI Machine Learning Repository](https://archive.ics.uci.edu/) — Unconfirmed · Candidate
+- [World Bank Open Data](https://data.worldbank.org/) — Unconfirmed · Candidate
+
+### Communities & extra resources
+
+- [Awesome Data Science Portfolio Guide](https://github.com/academic/awesome-datascience#career) — Unconfirmed · Original listing
+- [Kaggle Datasets](https://www.kaggle.com/datasets) — Unconfirmed · Original listing
+- [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/index.php) — Unconfirmed · Original listing
+
+<a id="topic-7"></a>
 
 ## Foundations & general resources
 
 ### Books
 
-- [R for Data Science](https://r4ds.hadley.nz/) — Free learning; optional paid edition · Publisher reviewed — Online R data science book.
+- [R for Data Science](https://r4ds.hadley.nz/) — Free learning; optional paid edition · Publisher reviewed
 
 ### Websites & documentation
 
 - [NumPy learning](https://numpy.org/learn/) — Unconfirmed · Candidate
 - [Our World in Data](https://ourworldindata.org/) — Unconfirmed · Candidate
 
-<a id="topic-9"></a>
+<a id="topic-8"></a>
 
 ## Databases
 
@@ -370,26 +333,17 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Introduction to the Fundamentals of Databases](https://www.simplilearn.com/learn-basics-of-databases-free-course-skillup) — Listed free by source; access unconfirmed · Candidate
 - [Learn SQL Basic for Data Science Specialisation](https://www.coursera.org/specializations/learn-sql-basics-data-science#about) — Listed free by source; access unconfirmed · Candidate
 
-### YouTube & video
+<a id="topic-9"></a>
 
-- [15-721 Advanced Database Systems (Spring 2023)](https://www.youtube.com/playlist?list=PLSE8ODhjZXjYzlLMbX3cR0sxWnRM7CLFn) — Listed free by source; access unconfirmed · Candidate
-- [CMU Intro to Database Systems](https://www.youtube.com/playlist?list=PLSE8ODhjZXjaKScG3l0nuOiDTTqpfnWFf) — Listed free by source; access unconfirmed · Candidate
-- [Database Management System \\| CS & IT \\| GATE 2024](https://www.youtube.com/playlist?list=PLPvaSRcEQh4kfVIyezAQu9Mvj5FBk_OEN) — Listed free by source; access unconfirmed · Candidate
-- [Database Management Systems](https://www.youtube.com/playlist?list=PLZ2ps__7DhBYc4jkUk_yQAjYEVFzVzhdU) — Listed free by source; access unconfirmed · Candidate
-- [Database Management Systems](https://www.youtube.com/playlist?list=PLBlnK6fEyqRi_CUQ-FXxgzKQ1dwr_ZJWZ) — Listed free by source; access unconfirmed · Candidate
-- [Database Systems - Cornell University Course (SQL, NoSQL, Large-Scale Data Analysis)](https://www.youtube.com/watch?v=4cWkVbC2bNE) — Listed free by source; access unconfirmed · Candidate
-- [Databases in Depth](https://www.youtube.com/playlist?list=PLliXPok7ZonnALnedG5doBOSCXlU14yJF) — Listed free by source; access unconfirmed · Candidate
-- [DBMS for GATE Exams](https://www.youtube.com/playlist?list=PLWPirh4EWFpGrpcMfZ6UcdI786QdtSxV8) — Listed free by source; access unconfirmed · Candidate
+## R programming
+
+### Courses
+
+- [Introduction to R](https://www.datacamp.com/courses/free-introduction-to-r) — Listed free by source; access unconfirmed · Candidate
+- [R Basics - R Programming Language Introduction](https://www.udemy.com/course/r-basics/) — Listed free by source; access unconfirmed · Candidate
+- [R Programming](https://www.coursera.org/course/rprog) — Listed free by source; access unconfirmed · Candidate
 
 <a id="topic-10"></a>
-
-## Notebooks
-
-### YouTube & video
-
-- [Jupyter Tutorials](https://www.youtube.com/playlist?list=PL1m-6MPBNAZfF-El7BzqaOrCrTBRgH1Nk) — Listed free by source; access unconfirmed · Candidate
-
-<a id="topic-11"></a>
 
 ## Big data
 
@@ -397,13 +351,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 - [Learn Spark](https://www.udacity.com/course/learn-spark-at-udacity--ud2002) — Listed free by source; access unconfirmed · Candidate
 
-### YouTube & video
-
-- [PySpark - Zero to Hero \\| PySpark Tutorial 2025 \\| Spark Tutorial 2025 \\| Learn from Basics to Advanced Performance Optimization](https://www.youtube.com/playlist?list=PL2IsFZBGM_IHCl9zhRVC1EXTomkEp_1zm) — Listed free by source; access unconfirmed · Candidate
-- [PySpark Tutorial - Full Course](https://www.youtube.com/watch?v=_C8kWso4ne4) — Listed free by source; access unconfirmed · Candidate
-- [Spark Tutorial \\| Spark Tutorial for Beginners \\| Apache Spark Full Course - Learn Apache Spark 2020](https://www.youtube.com/watch?v=zC9cnh8rJd0) — Listed free by source; access unconfirmed · Candidate
-
-<a id="topic-12"></a>
+<a id="topic-11"></a>
 
 ## Data engineering
 
@@ -439,7 +387,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [The Data Engineering Podcast](https://www.dataengineering.podcast/) — Listed free by source; access unconfirmed · Candidate
 - [Vlad Mihalcea's blog](https://vladmihalcea.com/) — Listed free by source; access unconfirmed · Candidate
 
-<a id="topic-13"></a>
+<a id="topic-12"></a>
 
 ## Data analysis & visualization
 
@@ -511,9 +459,4 @@ Analyze a public dataset and explain limitations.
 
 ## Suggested study sequence
 
-1. Pick an introductory textbook or structured course.
-2. Read the official documentation while completing exercises.
-3. Build and test a practical project; write a short report on results and limitations.
-4. Use the research, videos and community resources for continued study.
-
-[Source credits and licenses](../../RESOURCE-SOURCES.md) · [Access review](../../RESOURCE-AUDIT.md)
+Choose a textbook or introductory course, consult official documentation, practice and document a small project, then deepen understanding through research and video lessons.

@@ -1,12 +1,12 @@
 # Entrepreneurship — Resource Library
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Original list](../../archive/v2-original-resources/tech-startup.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Video selection policy](../../VIDEO-LANGUAGE-POLICY.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
 
 Develop product thinking and validation skills.
 
-**172 distinct URLs · 30 subtopics · 2 publisher-reviewed.**
+**162 distinct active links · 29 subtopics · 18 selected English-oriented video resources · 3 publisher-reviewed links.**
 
-Start with publisher-reviewed items. Imported learning-index entries are candidates, not individually verified free resources. Commercial or conditional listings are separated. Third-party content remains on its original site.
+Video listings prioritize established English-language educational channels and course providers. Individual recordings have not all been listened to; choose original English audio where available. Unconfirmed or mixed-language video links are excluded from this active library. Other resource candidates are not guaranteed free; check provider terms.
 
 ## Topic index
 
@@ -15,31 +15,30 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [MVP Building & No-Code / Low-Code](#topic-3)
 - [Tech Leadership & Founder Mindset](#topic-4)
 - [Learning Resources](#topic-5)
-- [Foundations & general resources](#topic-6)
-- [Raising Money](#topic-7)
-- [Negotiation & communication](#topic-8)
-- [Product design](#topic-9)
-- [General](#topic-10)
-- [Books](#topic-11)
-- [Customer Creation](#topic-12)
-- [Videos](#topic-13)
-- [Podcasts](#topic-14)
-- [Customer Development Resources](#topic-15)
-- [Customer Discovery](#topic-16)
-- [Product-Market Fit](#topic-17)
+- [Customer Discovery](#topic-6)
+- [Product-Market Fit](#topic-7)
+- [Foundations & general resources](#topic-8)
+- [Business fundamentals](#topic-9)
+- [Raising Money](#topic-10)
+- [Negotiation & communication](#topic-11)
+- [Product design](#topic-12)
+- [General](#topic-13)
+- [Books](#topic-14)
+- [Customer Creation](#topic-15)
+- [Podcasts](#topic-16)
+- [Customer Development Resources](#topic-17)
 - [Company Building](#topic-18)
 - [Co-founders](#topic-19)
 - [KPIs and OKRs](#topic-20)
 - [Equity Management](#topic-21)
 - [Legal & Compliance](#topic-22)
-- [Business fundamentals](#topic-23)
-- [Marketing](#topic-24)
-- [Finance & accounting](#topic-25)
-- [Business ethics](#topic-26)
-- [People & organizations](#topic-27)
-- [Customer research](#topic-28)
-- [Business planning](#topic-29)
-- [Founders & strategy](#topic-30)
+- [Marketing](#topic-23)
+- [Finance & accounting](#topic-24)
+- [Business ethics](#topic-25)
+- [People & organizations](#topic-26)
+- [Customer research](#topic-27)
+- [Business planning](#topic-28)
+- [Founders & strategy](#topic-29)
 
 <a id="topic-1"></a>
 
@@ -59,21 +58,21 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Websites & documentation
 
-- [YC Library](https://www.ycombinator.com/library) — Public essays and videos · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [YC Library](https://www.ycombinator.com/library) — Public essays and videos · Publisher reviewed
 
 ### Courses
 
-- [Y Combinator Startup School](https://www.startupschool.org/) — Free learning; account required · Publisher reviewed — Free startup course.
+- [Y Combinator Startup School](https://www.startupschool.org/) — Free learning; account required · Publisher reviewed
 - [IndieHackers Startup Library](https://www.indiehackers.com/library) — Unconfirmed · Original listing
 - [Lean Startup Free Resources (The Lean Startup Labs)](https://leanstartup.co/resources/) — Unconfirmed · Original listing
 
 ### YouTube & video
 
-- [Ali Abdaal Startup & Productivity](https://www.youtube.com/c/aliabdaal) — Unconfirmed · Original listing
-- [My First Million Podcast (Tech Business Discussions)](https://www.youtube.com/c/MyFirstMillionPodcast) — Unconfirmed · Original listing
-- [Nathan Latka SaaS Talks](https://www.youtube.com/c/NathanLatka) — Unconfirmed · Original listing
-- [Slidebean (Pitch Decks & Business Models)](https://www.youtube.com/c/Slidebean) — Unconfirmed · Original listing
-- [Y Combinator](https://www.youtube.com/c/ycombinator) — Unconfirmed · Original listing
+- [YC Library](https://www.ycombinator.com/library) — Public essays and videos · Publisher reviewed · English-oriented provider (audio not independently confirmed)
+- [Ali Abdaal Startup & Productivity](https://www.youtube.com/c/aliabdaal) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [My First Million Podcast (Tech Business Discussions)](https://www.youtube.com/c/MyFirstMillionPodcast) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Slidebean (Pitch Decks & Business Models)](https://www.youtube.com/c/Slidebean) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Y Combinator](https://www.youtube.com/c/ycombinator) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
@@ -106,9 +105,8 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Jason Calacanis Angel Investing Talks](https://www.youtube.com/c/ThisWeekInStartups) — Unconfirmed · Original listing
-- [Slidebean (Pitch Decks & Business Models)](https://www.youtube.com/c/Slidebean) — Unconfirmed · Original listing
-- [YC Fundraising Playlist](https://www.youtube.com/playlist?list=PLHARbMZpJYACUluRovGiHu6uLLbIUq9N1) — Unconfirmed · Original listing
+- [YC Library](https://www.ycombinator.com/library) — Public essays and videos · Publisher reviewed · English-oriented provider (audio not independently confirmed)
+- [Slidebean (Pitch Decks & Business Models)](https://www.youtube.com/c/Slidebean) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
@@ -134,12 +132,6 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Bubble.io Full Academy (Free)](https://bubble.io/academy) — Unconfirmed · Original listing
 - [Makerpad University (Free Tutorials)](https://www.makerpad.co/) — Unconfirmed · Original listing
 - [Nocode.tech (Massive Free Guide)](https://www.nocode.tech/) — Unconfirmed · Original listing
-
-### YouTube & video
-
-- [Glide Apps Tutorials](https://www.youtube.com/c/GlideHQ) — Unconfirmed · Original listing
-- [Nocode.tech YouTube](https://www.youtube.com/c/NocodeTech) — Unconfirmed · Original listing
-- [SaaS Master (NoCode SaaS Tools)](https://www.youtube.com/c/SaaSMaster) — Unconfirmed · Original listing
 
 ### Practice & projects
 
@@ -187,19 +179,18 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Team Topologies — key concepts](https://teamtopologies.com/key-concepts) — Listed free by source; access unconfirmed · Candidate
 - [Technical debt](https://en.wikipedia.org/wiki/Technical_debt) — Listed free by source; access unconfirmed · Candidate
 - [Trade-off](https://en.wikipedia.org/wiki/Trade-off) — Listed free by source; access unconfirmed · Candidate
+- [Paul Graham Startup Essays (YC)](http://paulgraham.com/articles.html) — Unconfirmed · Original listing
 
 ### YouTube & video
 
-- [Y Combinator channel](https://www.youtube.com/@ycombinator) — Unconfirmed · Candidate
-- [Ben Horowitz Startup Talks](https://www.youtube.com/c/a16zvideos) — Unconfirmed · Original listing
-- [How I Built This (NPR)](https://www.youtube.com/c/HowIBuiltThis) — Unconfirmed · Original listing
-- [Naval Ravikant Talks](https://www.youtube.com/c/NavalRavikant) — Unconfirmed · Original listing
-- [Paul Graham Startup Essays (YC)](http://paulgraham.com/articles.html) — Unconfirmed · Original listing
-- [Sam Altman (OpenAI / YC Leadership Talks)](https://www.youtube.com/c/SamAltmanOfficial) — Unconfirmed · Original listing
+- [YC Library](https://www.ycombinator.com/library) — Public essays and videos · Publisher reviewed · English-oriented provider (audio not independently confirmed)
+- [Stanford eCorner — entrepreneurship lectures](https://stvp.stanford.edu/ecorner) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Y Combinator channel](https://www.youtube.com/@ycombinator) — Unconfirmed · Candidate · English-oriented provider (audio not independently confirmed)
+- [Ben Horowitz Startup Talks](https://www.youtube.com/c/a16zvideos) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
-- [YC Library](https://www.ycombinator.com/library) — Public essays and videos · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [YC Library](https://www.ycombinator.com/library) — Public essays and videos · Publisher reviewed
 - [First Round Capital Free Library](https://firstround.com/review/) — Unconfirmed · Original listing
 - [Naval’s Startup Advice (The famous tweetstorm)](https://twitter.com/naval/status/1002103360646823936) — Unconfirmed · Original listing
 
@@ -209,12 +200,37 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [YC Library](https://www.ycombinator.com/library) — Public essays and videos · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [YC Library](https://www.ycombinator.com/library) — Public essays and videos · Publisher reviewed
 - [Founder Resources](https://www.founderresources.io/) — Access unconfirmed · Candidate
 - [Reforge](https://www.reforge.com/) — Access unconfirmed · Candidate
 - [Startup Handbook](https://versionone.vc/startup-handbook/) — Access unconfirmed · Candidate
 
 <a id="topic-6"></a>
+
+## Customer Discovery
+
+### Websites & documentation
+
+- [Empathy Map](https://www.solutionsiq.com/resource/blog-post/what-is-an-empathy-map/) — Access unconfirmed · Candidate
+
+### YouTube & video
+
+- [YC Library](https://www.ycombinator.com/library) — Public essays and videos · Publisher reviewed · English-oriented provider (audio not independently confirmed)
+
+<a id="topic-7"></a>
+
+## Product-Market Fit
+
+### Websites & documentation
+
+- [Fundamentals of Product-Market Fit](https://www.holloway.com/s/rvc-fundamentals-of-product-market-fit) — Access unconfirmed · Candidate
+- [How Superhuman Built an Engine to Find Product-Market Fit](https://firstround.com/review/how-superhuman-built-an-engine-to-find-product-market-fit/) — Access unconfirmed · Candidate
+
+### YouTube & video
+
+- [YC Library](https://www.ycombinator.com/library) — Public essays and videos · Publisher reviewed · English-oriented provider (audio not independently confirmed)
+
+<a id="topic-8"></a>
 
 ## Foundations & general resources
 
@@ -222,7 +238,33 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 - [SBA business guide](https://www.sba.gov/business-guide) — Unconfirmed · Candidate
 
-<a id="topic-7"></a>
+<a id="topic-9"></a>
+
+## Business fundamentals
+
+### Books
+
+- [OpenStax Entrepreneurship](https://openstax.org/books/entrepreneurship/pages/preface) — Access unconfirmed; check provider terms · Candidate
+- [OpenStax Introduction to Business](https://openstax.org/books/introduction-business/pages/preface) — Access unconfirmed; check provider terms · Candidate
+- [OpenStax Principles of Management](https://openstax.org/books/principles-management/pages/preface) — Access unconfirmed; check provider terms · Candidate
+
+### Websites & documentation
+
+- [OpenStax business books](https://openstax.org/new-subjects/business-books) — Access unconfirmed; check provider terms · Candidate
+
+### Courses
+
+- [MIT entrepreneurship collection](https://ocw.mit.edu/collections/entrepreneurship/) — Access unconfirmed; check provider terms · Candidate
+- [MIT Entrepreneurship core courses](https://ocw.mit.edu/course-lists/entrepreneurship-core-courses-5/) — Access unconfirmed; check provider terms · Candidate
+- [MIT Entrepreneurship supplementary courses](https://ocw.mit.edu/course-lists/entrepreneurship-supplementary-courses-5/) — Access unconfirmed; check provider terms · Candidate
+- [Saylor Academy business courses](https://learn.saylor.org/course/index.php?categoryid=2) — Access unconfirmed; check provider terms · Candidate
+
+### YouTube & video
+
+- [MIT OpenCourseWare channel](https://www.youtube.com/@mitocw) — Public videos; platform ads may appear · Publisher reviewed · English-oriented provider (audio not independently confirmed)
+- [Stanford eCorner — entrepreneurship lectures](https://stvp.stanford.edu/ecorner) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+
+<a id="topic-10"></a>
 
 ## Raising Money
 
@@ -236,7 +278,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Startup Financing Calculator](https://calculator.ledgy.com) — Access unconfirmed · Candidate
 - [YC SAFE documents](https://www.ycombinator.com/documents) — Unconfirmed · Candidate
 
-<a id="topic-8"></a>
+<a id="topic-11"></a>
 
 ## Negotiation & communication
 
@@ -268,7 +310,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Technical writing](https://en.wikipedia.org/wiki/Technical_writing) — Listed free by source; access unconfirmed · Candidate
 - [Ten usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) — Listed free by source; access unconfirmed · Candidate
 
-<a id="topic-9"></a>
+<a id="topic-12"></a>
 
 ## Product design
 
@@ -282,7 +324,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 - [Stanford d.school resources](https://dschool.stanford.edu/resources) — Access unconfirmed; check provider terms · Candidate
 
-<a id="topic-10"></a>
+<a id="topic-13"></a>
 
 ## General
 
@@ -292,7 +334,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [SaaSOffers](https://saasoffers.tech) — Access unconfirmed · Candidate
 - [Sam Altman's blog](http://blog.samaltman.com/) — Access unconfirmed · Candidate
 
-<a id="topic-11"></a>
+<a id="topic-14"></a>
 
 ## Books
 
@@ -301,7 +343,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Make - Bootstrapper's Handbook](https://makebook.io/) — Access unconfirmed · Candidate
 - [Product-Led Growth by Wes Bush](https://productled.com/book) — Access unconfirmed · Candidate
 
-<a id="topic-12"></a>
+<a id="topic-15"></a>
 
 ## Customer Creation
 
@@ -311,31 +353,20 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Product-Led Growth by Wes Bush](https://productled.com/book) — Access unconfirmed · Candidate
 - [Product-Led Growth Collective](https://productled.com/) — Access unconfirmed · Candidate
 
-<a id="topic-13"></a>
-
-## Videos
-
-### YouTube & video
-
-- [Mind The Product](https://www.youtube.com/channel/UCiT1BmYvOBsEvU9iw0076Sw/videos?) — Access unconfirmed · Candidate
-- [Startup School 2018 by Y Combinator](https://www.youtube.com/playlist?list=PLQ-uHSnFig5NVnJ_cLWM7dLuMQRDeekoX) — Access unconfirmed · Candidate
-- [Startup School 2019 by Y Combinator](https://www.youtube.com/playlist?list=PLQ-uHSnFig5OMuEYI4rnNz08BIHxhxdHG) — Access unconfirmed · Candidate
-- [Where does growth come from? — Talks at Google](https://www.youtube.com/watch?v=rHdS_4GsKmg&ab_channel=TalksatGoogle) — Access unconfirmed · Candidate
-
-<a id="topic-14"></a>
+<a id="topic-16"></a>
 
 ## Podcasts
 
 ### YouTube & video
 
-- [a16z Podcast](https://a16z.com/podcasts/) — Access unconfirmed · Candidate
-- [Acquired](https://www.acquired.fm/) — Access unconfirmed · Candidate
-- [Inside Intercom](https://www.intercom.com/blog/podcasts/) — Access unconfirmed · Candidate
-- [Masters of Scale](https://mastersofscale.com/) — Access unconfirmed · Candidate
-- [Product Led Podcast](https://productled.com/podcast) — Access unconfirmed · Candidate
-- [This is Product Management](https://www.thisisproductmanagement.com/) — Access unconfirmed · Candidate
+- [a16z Podcast](https://a16z.com/podcasts/) — Access unconfirmed · Candidate · English-oriented provider (audio not independently confirmed)
+- [Acquired](https://www.acquired.fm/) — Access unconfirmed · Candidate · English-oriented provider (audio not independently confirmed)
+- [Inside Intercom](https://www.intercom.com/blog/podcasts/) — Access unconfirmed · Candidate · English-oriented provider (audio not independently confirmed)
+- [Masters of Scale](https://mastersofscale.com/) — Access unconfirmed · Candidate · English-oriented provider (audio not independently confirmed)
+- [Product Led Podcast](https://productled.com/podcast) — Access unconfirmed · Candidate · English-oriented provider (audio not independently confirmed)
+- [This is Product Management](https://www.thisisproductmanagement.com/) — Access unconfirmed · Candidate · English-oriented provider (audio not independently confirmed)
 
-<a id="topic-15"></a>
+<a id="topic-17"></a>
 
 ## Customer Development Resources
 
@@ -343,23 +374,6 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 - [A curated list of customer development resources](https://medium.com/@bwenneker/a-curated-list-of-customer-development-resources-40-a967c238729b) — Access unconfirmed · Candidate
 - [Customer Forces Canvas](https://blog.leanstack.com/the-updated-problem-interview-script-and-a-new-canvas-1e43ff267a5d) — Access unconfirmed · Candidate
-
-<a id="topic-16"></a>
-
-## Customer Discovery
-
-### Websites & documentation
-
-- [Empathy Map](https://www.solutionsiq.com/resource/blog-post/what-is-an-empathy-map/) — Access unconfirmed · Candidate
-
-<a id="topic-17"></a>
-
-## Product-Market Fit
-
-### Websites & documentation
-
-- [Fundamentals of Product-Market Fit](https://www.holloway.com/s/rvc-fundamentals-of-product-market-fit) — Access unconfirmed · Candidate
-- [How Superhuman Built an Engine to Find Product-Market Fit](https://firstround.com/review/how-superhuman-built-an-engine-to-find-product-market-fit/) — Access unconfirmed · Candidate
 
 <a id="topic-18"></a>
 
@@ -416,27 +430,6 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 <a id="topic-23"></a>
 
-## Business fundamentals
-
-### Books
-
-- [OpenStax Entrepreneurship](https://openstax.org/books/entrepreneurship/pages/preface) — Access unconfirmed; check provider terms · Candidate
-- [OpenStax Introduction to Business](https://openstax.org/books/introduction-business/pages/preface) — Access unconfirmed; check provider terms · Candidate
-- [OpenStax Principles of Management](https://openstax.org/books/principles-management/pages/preface) — Access unconfirmed; check provider terms · Candidate
-
-### Websites & documentation
-
-- [OpenStax business books](https://openstax.org/new-subjects/business-books) — Access unconfirmed; check provider terms · Candidate
-
-### Courses
-
-- [MIT entrepreneurship collection](https://ocw.mit.edu/collections/entrepreneurship/) — Access unconfirmed; check provider terms · Candidate
-- [MIT Entrepreneurship core courses](https://ocw.mit.edu/course-lists/entrepreneurship-core-courses-5/) — Access unconfirmed; check provider terms · Candidate
-- [MIT Entrepreneurship supplementary courses](https://ocw.mit.edu/course-lists/entrepreneurship-supplementary-courses-5/) — Access unconfirmed; check provider terms · Candidate
-- [Saylor Academy business courses](https://learn.saylor.org/course/index.php?categoryid=2) — Access unconfirmed; check provider terms · Candidate
-
-<a id="topic-24"></a>
-
 ## Marketing
 
 ### Books
@@ -453,7 +446,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Google Skillshop](https://skillshop.withgoogle.com/) — Access unconfirmed; check provider terms · Candidate
 - [HubSpot Academy](https://academy.hubspot.com/) — Access unconfirmed; check provider terms · Candidate
 
-<a id="topic-25"></a>
+<a id="topic-24"></a>
 
 ## Finance & accounting
 
@@ -471,7 +464,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 - [Khan Academy finance and capital markets](https://www.khanacademy.org/economics-finance-domain/core-finance) — Access unconfirmed; check provider terms · Candidate
 
-<a id="topic-26"></a>
+<a id="topic-25"></a>
 
 ## Business ethics
 
@@ -483,7 +476,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 - [OECD responsible business conduct](https://mneguidelines.oecd.org/) — Access unconfirmed; check provider terms · Candidate
 
-<a id="topic-27"></a>
+<a id="topic-26"></a>
 
 ## People & organizations
 
@@ -491,7 +484,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 - [OpenStax Organizational Behavior](https://openstax.org/books/organizational-behavior/pages/preface) — Access unconfirmed; check provider terms · Candidate
 
-<a id="topic-28"></a>
+<a id="topic-27"></a>
 
 ## Customer research
 
@@ -503,7 +496,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 - [18F methods](https://methods.18f.gov/) — Access unconfirmed; check provider terms · Candidate
 
-<a id="topic-29"></a>
+<a id="topic-28"></a>
 
 ## Business planning
 
@@ -515,7 +508,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 - [SBA write a business plan](https://www.sba.gov/business-guide/plan-your-business/write-your-business-plan) — Access unconfirmed; check provider terms · Candidate
 
-<a id="topic-30"></a>
+<a id="topic-29"></a>
 
 ## Founders & strategy
 
@@ -525,8 +518,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [MIT Sloan School of Management](https://www.youtube.com/@MITSloan) — Access unconfirmed; check provider terms · Candidate
-- [Stanford eCorner](https://www.youtube.com/@stanfordecorner) — Access unconfirmed; check provider terms · Candidate
+- [MIT Sloan School of Management](https://www.youtube.com/@MITSloan) — Access unconfirmed; check provider terms · Candidate · English-oriented provider (audio not independently confirmed)
+- [Stanford eCorner](https://www.youtube.com/@stanfordecorner) — Access unconfirmed; check provider terms · Candidate · English-oriented provider (audio not independently confirmed)
+- [Stanford eCorner — entrepreneurship lectures](https://stvp.stanford.edu/ecorner) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Stanford Online](https://www.youtube.com/@stanfordonline) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
 
 ## Practical project
 
@@ -534,9 +529,4 @@ Write a problem statement and conduct a small user interview study.
 
 ## Suggested study sequence
 
-1. Pick an introductory textbook or structured course.
-2. Read the official documentation while completing exercises.
-3. Build and test a practical project; write a short report on results and limitations.
-4. Use the research, videos and community resources for continued study.
-
-[Source credits and licenses](../../RESOURCE-SOURCES.md) · [Access review](../../RESOURCE-AUDIT.md)
+Choose a textbook or introductory course, consult official documentation, practice and document a small project, then deepen understanding through research and video lessons.

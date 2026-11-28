@@ -1,12 +1,12 @@
 # Programming — Resource Library
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Original list](../../archive/v2-original-resources/programming.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Video selection policy](../../VIDEO-LANGUAGE-POLICY.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
 
 Learn languages through exercises and practical utilities.
 
-**272 distinct URLs · 21 subtopics · 13 publisher-reviewed.**
+**223 distinct active links · 21 subtopics · 43 selected English-oriented video resources · 12 publisher-reviewed links.**
 
-Start with publisher-reviewed items. Imported learning-index entries are candidates, not individually verified free resources. Commercial or conditional listings are separated. Third-party content remains on its original site.
+Video listings prioritize established English-language educational channels and course providers. Individual recordings have not all been listened to; choose original English audio where available. Unconfirmed or mixed-language video links are excluded from this active library. Other resource candidates are not guaranteed free; check provider terms.
 
 ## Topic index
 
@@ -19,10 +19,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Rust](#topic-7)
 - [PHP](#topic-8)
 - [TypeScript](#topic-9)
-- [Dart & Flutter](#topic-10)
-- [Swift](#topic-11)
-- [SQL](#topic-12)
-- [Kotlin](#topic-13)
+- [Swift](#topic-10)
+- [Dart & Flutter](#topic-11)
+- [Kotlin](#topic-12)
+- [SQL](#topic-13)
 - [Bash / Shell](#topic-14)
 - [R](#topic-15)
 - [Julia](#topic-16)
@@ -38,29 +38,28 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Books
 
-- [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) — Free learning; optional paid edition · Publisher reviewed — Online practical Python book.
+- [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) — Free learning; optional paid edition · Publisher reviewed
 - [Python for Everybody (Free PDF)](https://www.py4e.com/book) — Unconfirmed · Original listing
 - [Think Python](https://greenteapress.com/wp/think-python-2e/) — Unconfirmed · Original listing
 
 ### Websites & documentation
 
-- [Python Tutorial](https://docs.python.org/3/tutorial/) — Free learning · Publisher reviewed — Official language tutorial for people new to Python.
+- [Python Tutorial](https://docs.python.org/3/tutorial/) — Free learning · Publisher reviewed
 
 ### Courses
 
-- [CS50 Python](https://cs50.harvard.edu/python/) — Free self-study course; optional paid credential · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
-- [Python for Everybody](https://www.py4e.com/) — Free learning · Publisher reviewed — Introductory Python learning materials.
+- [CS50 Python](https://cs50.harvard.edu/python/) — Free self-study course; optional paid credential · Publisher reviewed
+- [Python for Everybody](https://www.py4e.com/) — Free learning · Publisher reviewed
 - [FreeCodeCamp Python](https://www.freecodecamp.org/learn/scientific-computing-with-python/) — Unconfirmed · Original listing
 - [Google's Python Class](https://developers.google.com/edu/python) — Unconfirmed · Original listing
 
 ### YouTube & video
 
-- [CS50P lecture 0](https://www.youtube.com/watch?v=JP7ITIXGpHk) — Public lecture video · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
-- [Amigoscode Python](https://www.youtube.com/watch?v=KqtOXtvErCk) — Unconfirmed · Original listing
-- [Corey Schafer](https://www.youtube.com/c/Coreyms) — Unconfirmed · Original listing
-- [FreeCodeCamp Python Full Course](https://www.youtube.com/watch?v=rfscVS0vtbw) — Unconfirmed · Original listing
-- [Programming With Mosh - Python](https://www.youtube.com/watch?v=_uQrJ0TkZlc) — Unconfirmed · Original listing
-- [Tech With Tim](https://www.youtube.com/c/TechWithTim) — Unconfirmed · Original listing
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Harvard CS50](https://www.youtube.com/@cs50) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [TechWorld with Nana — Python course](https://youtu.be/t8pPdKYpowI) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Corey Schafer](https://www.youtube.com/c/Coreyms) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Tech With Tim](https://www.youtube.com/c/TechWithTim) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -93,11 +92,12 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Academind](https://www.youtube.com/c/Academind) — Unconfirmed · Original listing
-- [FreeCodeCamp JavaScript Full Course](https://www.youtube.com/watch?v=jS4aFq5-91M) — Unconfirmed · Original listing
-- [The Net Ninja](https://www.youtube.com/c/TheNetNinja) — Unconfirmed · Original listing
-- [Traversy Media](https://www.youtube.com/c/TraversyMedia) — Unconfirmed · Original listing
-- [Web Dev Simplified](https://www.youtube.com/c/WebDevSimplified) — Unconfirmed · Original listing
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [The Coding Train](https://www.youtube.com/@TheCodingTrain) — Access unconfirmed; check provider terms · Candidate · English-oriented provider (audio not independently confirmed)
+- [Academind](https://www.youtube.com/c/Academind) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [The Net Ninja](https://www.youtube.com/c/TheNetNinja) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Traversy Media](https://www.youtube.com/c/TraversyMedia) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Web Dev Simplified](https://www.youtube.com/c/WebDevSimplified) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -120,16 +120,16 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [Harvard CS50x](https://cs50.harvard.edu/x/) — Free learning; optional paid credential · Publisher reviewed — Introductory computer science and problem sets.
+- [Harvard CS50x](https://cs50.harvard.edu/x/) — Free learning; optional paid credential · Publisher reviewed
 - [Learn C](https://www.learn-c.org/) — Unconfirmed · Candidate
 - [TutorialsPoint C](https://www.tutorialspoint.com/cprogramming/index.htm) — Unconfirmed · Original listing
 
 ### YouTube & video
 
-- [CodeVault C Programming](https://www.youtube.com/watch?v=spUNpyF58BY) — Unconfirmed · Original listing
-- [FreeCodeCamp C Programming Course](https://www.youtube.com/watch?v=KJgsSFOSQv0) — Unconfirmed · Original listing
-- [Jacob Sorber](https://www.youtube.com/@JacobSorber) — Unconfirmed · Original listing
-- [mycodeschool](https://www.youtube.com/c/mycodeschool) — Unconfirmed · Original listing
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Harvard CS50](https://www.youtube.com/@cs50) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Jacob Sorber](https://www.youtube.com/@JacobSorber) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [mycodeschool](https://www.youtube.com/c/mycodeschool) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -161,11 +161,9 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Caleb Curry C++](https://www.youtube.com/watch?v=mUQZ1qmKlLY) — Unconfirmed · Original listing
-- [CodeBeauty C++](https://www.youtube.com/c/CodeBeauty) — Unconfirmed · Original listing
-- [FreeCodeCamp C++ Full Course](https://www.youtube.com/watch?v=vLnPwxZdW4Y) — Unconfirmed · Original listing
-- [mycodeschool](https://www.youtube.com/c/mycodeschool) — Unconfirmed · Original listing
-- [The Cherno (C++ Masterclass)](https://www.youtube.com/playlist?list=PLlrATfBNZ98fqE45g3jZA_hLGUrD4bo6_) — Unconfirmed · Original listing
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [CodeBeauty C++](https://www.youtube.com/c/CodeBeauty) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [mycodeschool](https://www.youtube.com/c/mycodeschool) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -207,11 +205,8 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Amigoscode Java](https://www.youtube.com/watch?v=Ej_02ICOIgs) — Unconfirmed · Original listing
-- [Bro Code Java](https://www.youtube.com/watch?v=xk4_1vDrzzo) — Unconfirmed · Original listing
-- [CodeWithHarry Java](https://www.youtube.com/watch?v=grEKMHGYyns) — Unconfirmed · Original listing
-- [Java Brains](https://www.youtube.com/c/JavaBrainsChannel) — Unconfirmed · Original listing
-- [Telusko Java](https://www.youtube.com/watch?v=eIrMbAQSU34) — Unconfirmed · Original listing
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Java Brains](https://www.youtube.com/c/JavaBrainsChannel) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -233,23 +228,21 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Websites & documentation
 
-- [Effective Go](https://go.dev/doc/effective_go) — Public official guide · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
-- [Go by Example](https://gobyexample.com/) — Public annotated examples · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [Effective Go](https://go.dev/doc/effective_go) — Public official guide · Publisher reviewed
+- [Go by Example](https://gobyexample.com/) — Public annotated examples · Publisher reviewed
 
 ### Courses
 
-- [A Tour of Go](https://go.dev/tour/) — Free learning · Publisher reviewed — Official interactive introduction to Go.
+- [A Tour of Go](https://go.dev/tour/) — Free learning · Publisher reviewed
 - [Exercism.io Go](https://exercism.org/tracks/go) — Unconfirmed · Original listing
 - [Tour of Go](https://tour.golang.org/welcome/1) — Unconfirmed · Original listing
 
 ### YouTube & video
 
-- [FreeCodeCamp Go Course](https://www.youtube.com/watch?v=YS4e4q9oBaU) — Unconfirmed · Original listing
-- [FreeCodeCamp Golang](https://www.youtube.com/watch?v=yyUHQIec83I) — Unconfirmed · Original listing
-- [Golang Cafe](https://www.youtube.com/@golangcafe) — Unconfirmed · Original listing
-- [Golang Dojo](https://www.youtube.com/c/GolangDojo) — Unconfirmed · Original listing
-- [JustForFunc Golang](https://www.youtube.com/c/JustForFunc) — Unconfirmed · Original listing
-- [TechWorld with Nana Golang](https://www.youtube.com/watch?v=mxnHFa2RFxM) — Unconfirmed · Original listing
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Golang Cafe](https://www.youtube.com/@golangcafe) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Golang Dojo](https://www.youtube.com/c/GolangDojo) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [JustForFunc Golang](https://www.youtube.com/c/JustForFunc) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -261,7 +254,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Books
 
-- [The Rust Programming Language](https://doc.rust-lang.org/book/) — Free learning · Publisher reviewed — Official online Rust book.
+- [The Rust Programming Language](https://doc.rust-lang.org/book/) — Free learning · Publisher reviewed
 - [Rust By Example](https://doc.rust-lang.org/rust-by-example/) — Unconfirmed · Original listing
 - [Rust for Rustaceans](https://nostarch.com/rust-rustaceans) — Unconfirmed · Original listing
 
@@ -277,11 +270,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Chris Biscardi Rust](https://www.youtube.com/c/chrisbiscardi) — Unconfirmed · Original listing
-- [Jon Gjengset](https://www.youtube.com/c/jonhoo) — Unconfirmed · Original listing
-- [Let's Get Rusty](https://www.youtube.com/c/letsgetrusty) — Unconfirmed · Original listing
-- [Tensor Programming](https://www.youtube.com/c/TensorProgramming) — Unconfirmed · Original listing
-- [The Primeagen Rust](https://www.youtube.com/playlist?list=PLzMcBGfZo4-kqyzTzJWCV6ly1bAD5X4zL) — Unconfirmed · Original listing
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Chris Biscardi Rust](https://www.youtube.com/c/chrisbiscardi) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Jon Gjengset](https://www.youtube.com/c/jonhoo) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Let's Get Rusty](https://www.youtube.com/c/letsgetrusty) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -317,11 +309,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Code With Dary](https://www.youtube.com/c/CodeWithDary) — Unconfirmed · Original listing
-- [CodeCourse](https://www.youtube.com/c/Codecourse) — Unconfirmed · Original listing
-- [FreeCodeCamp PHP](https://www.youtube.com/watch?v=OK_JCtrrv-c) — Unconfirmed · Original listing
-- [Program With Gio](https://www.youtube.com/c/ProgramWithGio) — Unconfirmed · Original listing
-- [The Net Ninja PHP](https://www.youtube.com/playlist?list=PL4cUxeGkcC9jx2TTZk3IGWKSbtugYdrlu) — Unconfirmed · Original listing
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Code With Dary](https://www.youtube.com/c/CodeWithDary) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [CodeCourse](https://www.youtube.com/c/Codecourse) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Program With Gio](https://www.youtube.com/c/ProgramWithGio) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -353,11 +344,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Academind TypeScript](https://www.youtube.com/watch?v=BwuLxPH8IDs) — Unconfirmed · Original listing
-- [FreeCodeCamp TypeScript](https://www.youtube.com/watch?v=gieEQFIfgYc) — Unconfirmed · Original listing
-- [Mosh TypeScript](https://www.youtube.com/watch?v=30LWjhZzg50) — Unconfirmed · Original listing
-- [The Net Ninja PHP](https://www.youtube.com/playlist?list=PL4cUxeGkcC9jx2TTZk3IGWKSbtugYdrlu) — Unconfirmed · Original listing
-- [Traversy Media TypeScript](https://www.youtube.com/watch?v=BCg4U1FzODs) — Unconfirmed · Original listing
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -368,42 +355,6 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped) — Unconfirmed · Original listing
 
 <a id="topic-10"></a>
-
-## Dart & Flutter
-
-### Books
-
-- [Beginning Flutter](https://www.apress.com/gp/book/9781484251805) — Unconfirmed · Original listing
-- [Flutter Apprentice](https://www.raywenderlich.com/books/flutter-apprentice/v2.0) — Unconfirmed · Original listing
-- [Flutter Complete Reference](https://leanpub.com/fluttercompletereference) — Unconfirmed · Original listing
-
-### Websites & documentation
-
-- [Dart language guide](https://dart.dev/language) — Unconfirmed · Candidate
-
-### Courses
-
-- [Codecademy Flutter](https://www.codecademy.com/learn/learn-flutter) — Unconfirmed · Original listing
-- [Flutter Bootcamp with Dart](https://www.udemy.com/course/flutter-bootcamp-with-dart/) — Unconfirmed · Original listing
-- [Flutter Docs](https://flutter.dev/docs) — Unconfirmed · Original listing
-
-### YouTube & video
-
-- [CodeWithChris Swift](https://www.youtube.com/c/CodeWithChris) — Unconfirmed · Original listing
-- [Fireship Flutter](https://www.youtube.com/watch?v=1gDhl4leEzA) — Unconfirmed · Original listing
-- [Flutter Explained](https://www.youtube.com/c/FlutterExplained) — Unconfirmed · Original listing
-- [Flutter Official YouTube](https://www.youtube.com/c/FlutterDev) — Unconfirmed · Original listing
-- [The Net Ninja PHP](https://www.youtube.com/playlist?list=PL4cUxeGkcC9jx2TTZk3IGWKSbtugYdrlu) — Unconfirmed · Original listing
-
-### Practice & projects
-
-- [Flutter codelabs](https://docs.flutter.dev/codelabs) — Unconfirmed · Candidate
-
-### Communities & extra resources
-
-- [Awesome Flutter](https://github.com/Solido/awesome-flutter) — Unconfirmed · Original listing
-
-<a id="topic-11"></a>
 
 ## Swift
 
@@ -426,17 +377,81 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [CodeWithChris Swift](https://www.youtube.com/c/CodeWithChris) — Unconfirmed · Original listing
-- [Kilo Loco Swift](https://www.youtube.com/c/KiloLoco) — Unconfirmed · Original listing
-- [Lets Build That App Swift](https://www.youtube.com/c/BrianVoong) — Unconfirmed · Original listing
-- [Sean Allen Swift](https://www.youtube.com/c/SeanAllen) — Unconfirmed · Original listing
-- [The Net Ninja SwiftUI](https://www.youtube.com/playlist?list=PL4cUxeGkcC9jLYyp2Aoh6hcWuxFDX6PBJ) — Unconfirmed · Original listing
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [CodeWithChris Swift](https://www.youtube.com/c/CodeWithChris) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Lets Build That App Swift](https://www.youtube.com/c/BrianVoong) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Sean Allen Swift](https://www.youtube.com/c/SeanAllen) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
 - [Exercism Swift](https://exercism.org/tracks/swift) — Unconfirmed · Candidate
 
+<a id="topic-11"></a>
+
+## Dart & Flutter
+
+### Books
+
+- [Beginning Flutter](https://www.apress.com/gp/book/9781484251805) — Unconfirmed · Original listing
+- [Flutter Apprentice](https://www.raywenderlich.com/books/flutter-apprentice/v2.0) — Unconfirmed · Original listing
+- [Flutter Complete Reference](https://leanpub.com/fluttercompletereference) — Unconfirmed · Original listing
+
+### Websites & documentation
+
+- [Dart language guide](https://dart.dev/language) — Unconfirmed · Candidate
+
+### Courses
+
+- [Codecademy Flutter](https://www.codecademy.com/learn/learn-flutter) — Unconfirmed · Original listing
+- [Flutter Bootcamp with Dart](https://www.udemy.com/course/flutter-bootcamp-with-dart/) — Unconfirmed · Original listing
+- [Flutter Docs](https://flutter.dev/docs) — Unconfirmed · Original listing
+
+### YouTube & video
+
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [CodeWithChris Swift](https://www.youtube.com/c/CodeWithChris) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Flutter Explained](https://www.youtube.com/c/FlutterExplained) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Flutter Official YouTube](https://www.youtube.com/c/FlutterDev) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+
+### Practice & projects
+
+- [Flutter codelabs](https://docs.flutter.dev/codelabs) — Unconfirmed · Candidate
+
+### Communities & extra resources
+
+- [Awesome Flutter](https://github.com/Solido/awesome-flutter) — Unconfirmed · Original listing
+
 <a id="topic-12"></a>
+
+## Kotlin
+
+### Books
+
+- [Atomic Kotlin](https://www.atomickotlin.com/) — Unconfirmed · Original listing
+- [Kotlin Docs](https://kotlinlang.org/docs/home.html) — Unconfirmed · Original listing
+- [Kotlin Programming (Big Nerd Ranch)](https://www.bignerdranch.com/books/kotlin-programming-the-big-nerd-ranch-guide/) — Unconfirmed · Original listing
+
+### Courses
+
+- [Kotlin Tour](https://kotlinlang.org/docs/kotlin-tour-welcome.html) — Unconfirmed · Candidate
+- [Codecademy Kotlin](https://www.codecademy.com/learn/learn-kotlin) — Unconfirmed · Original listing
+- [Google Android Kotlin](https://developer.android.com/courses/kotlin-fundamentals/overview) — Unconfirmed · Original listing
+- [JetBrains Kotlin Koans](https://play.kotlinlang.org/koans/overview) — Unconfirmed · Original listing
+
+### YouTube & video
+
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Philipp Lackner Kotlin](https://www.youtube.com/c/PhilippLackner) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+
+### Practice & projects
+
+- [Exercism Kotlin](https://exercism.org/tracks/kotlin) — Unconfirmed · Candidate
+
+### Communities & extra resources
+
+- [Kotlin Playground](https://play.kotlinlang.org/) — Unconfirmed · Original listing
+
+<a id="topic-13"></a>
 
 ## SQL
 
@@ -463,51 +478,17 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [FreeCodeCamp SQL Full Course](https://www.youtube.com/watch?v=HXV3zeQKqGY) — Unconfirmed · Original listing
-- [Mosh SQL](https://www.youtube.com/watch?v=7S_tz1z_5bA) — Unconfirmed · Original listing
-- [TechTFQ SQL](https://www.youtube.com/@TechTFQ) — Unconfirmed · Original listing
-- [The Net Ninja SwiftUI](https://www.youtube.com/playlist?list=PL4cUxeGkcC9jLYyp2Aoh6hcWuxFDX6PBJ) — Unconfirmed · Original listing
-- [Traversy Media SQL Crash](https://www.youtube.com/watch?v=9Pzj7Aj25lw) — Unconfirmed · Original listing
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Harvard CS50](https://www.youtube.com/@cs50) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [TechTFQ SQL](https://www.youtube.com/@TechTFQ) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
-- [SQLBolt](https://sqlbolt.com/) — Free learning · Publisher reviewed — SQL exercises in the browser.
+- [SQLBolt](https://sqlbolt.com/) — Free learning · Publisher reviewed
 
 ### Communities & extra resources
 
 - [SQL Cheatsheet](https://www.sqltutorial.org/sql-cheat-sheet/) — Unconfirmed · Original listing
-
-<a id="topic-13"></a>
-
-## Kotlin
-
-### Books
-
-- [Atomic Kotlin](https://www.atomickotlin.com/) — Unconfirmed · Original listing
-- [Kotlin Docs](https://kotlinlang.org/docs/home.html) — Unconfirmed · Original listing
-- [Kotlin Programming (Big Nerd Ranch)](https://www.bignerdranch.com/books/kotlin-programming-the-big-nerd-ranch-guide/) — Unconfirmed · Original listing
-
-### Courses
-
-- [Kotlin Tour](https://kotlinlang.org/docs/kotlin-tour-welcome.html) — Unconfirmed · Candidate
-- [Codecademy Kotlin](https://www.codecademy.com/learn/learn-kotlin) — Unconfirmed · Original listing
-- [Google Android Kotlin](https://developer.android.com/courses/kotlin-fundamentals/overview) — Unconfirmed · Original listing
-- [JetBrains Kotlin Koans](https://play.kotlinlang.org/koans/overview) — Unconfirmed · Original listing
-
-### YouTube & video
-
-- [MindOrks Kotlin](https://www.youtube.com/c/Mindorks) — Unconfirmed · Original listing
-- [Philipp Lackner Kotlin](https://www.youtube.com/c/PhilippLackner) — Unconfirmed · Original listing
-- [ProgrammingKnowledge Kotlin](https://www.youtube.com/watch?v=F9UC9DY-vIU) — Unconfirmed · Original listing
-- [Stevdza-San Kotlin](https://www.youtube.com/c/StevdzaSan) — Unconfirmed · Original listing
-
-### Practice & projects
-
-- [Exercism Kotlin](https://exercism.org/tracks/kotlin) — Unconfirmed · Candidate
-
-### Communities & extra resources
-
-- [Kotlin Playground](https://play.kotlinlang.org/) — Unconfirmed · Original listing
 
 <a id="topic-14"></a>
 
@@ -537,11 +518,8 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [LinuxHint](https://www.youtube.com/c/LinuxHint) — Unconfirmed · Original listing
-- [ProgrammingKnowledge Bash](https://www.youtube.com/watch?v=oxuRxtrO2Ag) — Unconfirmed · Original listing
-- [The Net Ninja Bash](https://www.youtube.com/playlist?list=PL4cUxeGkcC9gcy9lrvMJ75z9maRw4byYp) — Unconfirmed · Original listing
-- [Traversy Media Shell Scripting](https://www.youtube.com/watch?v=spLXjxJXzzI) — Unconfirmed · Original listing
-- [TutoriaLinux](https://www.youtube.com/user/tutoriaLinux) — Unconfirmed · Original listing
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [TutoriaLinux](https://www.youtube.com/user/tutoriaLinux) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
@@ -553,7 +531,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Books
 
-- [R for Data Science](https://r4ds.hadley.nz/) — Free learning; optional paid edition · Publisher reviewed — Online R data science book.
+- [R for Data Science](https://r4ds.hadley.nz/) — Free learning; optional paid edition · Publisher reviewed
 - [Hands-On Programming with R](https://rstudio-education.github.io/hopr/) — Unconfirmed · Original listing
 - [R for Data Science](https://r4ds.had.co.nz/) — Unconfirmed · Original listing
 - [The Art of R Programming](https://www.nostarch.com/artofr.htm) — Unconfirmed · Original listing
@@ -571,11 +549,8 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [DataCamp R Programming](https://www.youtube.com/playlist?list=PLjgj6kdf_snY0wlfC5sM4w_2jzvJ1aQvK) — Unconfirmed · Original listing
-- [FreeCodeCamp R Full Course](https://www.youtube.com/watch?v=_V8eKsto3Ug) — Unconfirmed · Original listing
-- [R Programming Tutorials](https://www.youtube.com/c/ProgrammingKnowledge) — Unconfirmed · Original listing
-- [Simplilearn R Programming](https://www.youtube.com/watch?v=fDRa82lxzaU) — Unconfirmed · Original listing
-- [StatQuest with Josh Starmer](https://www.youtube.com/user/joshstarmer) — Unconfirmed · Original listing
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [StatQuest with Josh Starmer](https://www.youtube.com/user/joshstarmer) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -607,11 +582,9 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Chris Rackauckas Julia](https://www.youtube.com/c/ChrisRackauckas) — Unconfirmed · Original listing
-- [JuliaCon](https://www.youtube.com/c/JuliaCon) — Unconfirmed · Original listing
-- [Official Julia YouTube](https://www.youtube.com/c/JuliaLanguage) — Unconfirmed · Original listing
-- [Statistical Programming Julia](https://www.youtube.com/watch?v=of9vBqiV5uA) — Unconfirmed · Original listing
-- [The Julia Language](https://www.youtube.com/@JuliaLanguage) — Unconfirmed · Original listing
+- [Chris Rackauckas Julia](https://www.youtube.com/c/ChrisRackauckas) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Official Julia YouTube](https://www.youtube.com/c/JuliaLanguage) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [The Julia Language](https://www.youtube.com/@JuliaLanguage) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -649,11 +622,9 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Drifting Ruby](https://www.youtube.com/c/DriftingRuby) — Unconfirmed · Original listing
-- [GoRails](https://www.youtube.com/c/GoRails) — Unconfirmed · Original listing
-- [ProgrammingKnowledge Ruby](https://www.youtube.com/watch?v=t_ispmWmdjY) — Unconfirmed · Original listing
-- [Ruby on Rails](https://www.youtube.com/c/RubyonRails) — Unconfirmed · Original listing
-- [Traversy Media Ruby](https://www.youtube.com/watch?v=Dji9ALCgfpM) — Unconfirmed · Original listing
+- [Drifting Ruby](https://www.youtube.com/c/DriftingRuby) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [GoRails](https://www.youtube.com/c/GoRails) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Ruby on Rails](https://www.youtube.com/c/RubyonRails) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -681,10 +652,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [FreeCodeCamp Haskell](https://www.youtube.com/watch?v=02_H3LjqMr8) — Unconfirmed · Original listing
-- [Functional Programming with Haskell](https://www.youtube.com/watch?v=pRTiAIZ1cOM) — Unconfirmed · Original listing
-- [Haskell at School of Haskell](https://www.youtube.com/watch?v=Y0ZbJ_lg8mY) — Unconfirmed · Original listing
-- [Nikita Voloboev Haskell](https://www.youtube.com/c/nikitavoloboev) — Unconfirmed · Original listing
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -726,10 +694,9 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [FreeCodeCamp Scala](https://www.youtube.com/watch?v=DzFt0YkZo8M) — Unconfirmed · Original listing
-- [Rock The JVM](https://www.youtube.com/c/Rockthejvm) — Unconfirmed · Original listing
-- [ScalaCenter](https://www.youtube.com/c/ScalaCenter) — Unconfirmed · Original listing
-- [ScalaCourses](https://www.youtube.com/c/ScalaCourses) — Unconfirmed · Original listing
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Rock The JVM](https://www.youtube.com/c/Rockthejvm) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [ScalaCenter](https://www.youtube.com/c/ScalaCenter) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -771,10 +738,9 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Jacob Sorber Assembly](https://www.youtube.com/c/JacobSorber) — Unconfirmed · Original listing
-- [Low Level Learning](https://www.youtube.com/c/LowLevelLearning) — Unconfirmed · Original listing
-- [OpenSecurityTraining](https://www.youtube.com/user/OpenSecurityTraining) — Unconfirmed · Original listing
-- [x86 Assembly Crash Course](https://www.youtube.com/watch?v=75gBFiFtAb8) — Unconfirmed · Original listing
+- [Jacob Sorber Assembly](https://www.youtube.com/c/JacobSorber) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Low Level Learning](https://www.youtube.com/c/LowLevelLearning) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [OpenSecurityTraining](https://www.youtube.com/user/OpenSecurityTraining) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -790,21 +756,21 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Books
 
-- [Pro Git](https://git-scm.com/book/en/v2) — Free learning · Publisher reviewed — Full online Git book.
+- [Pro Git](https://git-scm.com/book/en/v2) — Free learning · Publisher reviewed
 
 ### Websites & documentation
 
-- [Go by Example](https://gobyexample.com/) — Public annotated examples · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
-- [Python Tutorial](https://docs.python.org/3/tutorial/) — Free learning · Publisher reviewed — Official language tutorial for people new to Python.
+- [Go by Example](https://gobyexample.com/) — Public annotated examples · Publisher reviewed
+- [Python Tutorial](https://docs.python.org/3/tutorial/) — Free learning · Publisher reviewed
 - [Java learning portal](https://dev.java/learn/) — Unconfirmed · Candidate
 
 ### Courses
 
-- [CS50 Python](https://cs50.harvard.edu/python/) — Free self-study course; optional paid credential · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [CS50 Python](https://cs50.harvard.edu/python/) — Free self-study course; optional paid credential · Publisher reviewed
 
 ### Practice & projects
 
-- [A Tour of Go](https://go.dev/tour/) — Free learning · Publisher reviewed — Official interactive introduction to Go.
+- [A Tour of Go](https://go.dev/tour/) — Free learning · Publisher reviewed
 - [Exercism](https://exercism.org/) — Unconfirmed · Candidate
 
 ## Practical project
@@ -813,9 +779,4 @@ Build a tested command-line application.
 
 ## Suggested study sequence
 
-1. Pick an introductory textbook or structured course.
-2. Read the official documentation while completing exercises.
-3. Build and test a practical project; write a short report on results and limitations.
-4. Use the research, videos and community resources for continued study.
-
-[Source credits and licenses](../../RESOURCE-SOURCES.md) · [Access review](../../RESOURCE-AUDIT.md)
+Choose a textbook or introductory course, consult official documentation, practice and document a small project, then deepen understanding through research and video lessons.

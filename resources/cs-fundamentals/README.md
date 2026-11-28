@@ -1,27 +1,27 @@
 # Computer science — Resource Library
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Original list](../../archive/v2-original-resources/cs-fundamentals.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Video selection policy](../../VIDEO-LANGUAGE-POLICY.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
 
 Begin with computation, algorithms and systems.
 
-**269 distinct URLs · 12 subtopics · 10 publisher-reviewed.**
+**218 distinct active links · 12 subtopics · 7 selected English-oriented video resources · 11 publisher-reviewed links.**
 
-Start with publisher-reviewed items. Imported learning-index entries are candidates, not individually verified free resources. Commercial or conditional listings are separated. Third-party content remains on its original site.
+Video listings prioritize established English-language educational channels and course providers. Individual recordings have not all been listened to; choose original English audio where available. Unconfirmed or mixed-language video links are excluded from this active library. Other resource candidates are not guaranteed free; check provider terms.
 
 ## Topic index
 
 - [Start here](#topic-1)
 - [Computer science foundations](#topic-2)
-- [Networks](#topic-3)
-- [Algorithms & data structures](#topic-4)
-- [Explore next (unverified)](#topic-5)
-- [Computer architecture](#topic-6)
-- [Operating systems](#topic-7)
+- [Algorithms & data structures](#topic-3)
+- [Explore next (unverified)](#topic-4)
+- [Computer architecture](#topic-5)
+- [Operating systems](#topic-6)
+- [Networks](#topic-7)
 - [Discrete mathematics](#topic-8)
-- [Compilers & languages](#topic-9)
-- [Concurrency & parallelism](#topic-10)
-- [Programming paradigms](#topic-11)
-- [Theory of computation](#topic-12)
+- [Theory of computation](#topic-9)
+- [Compilers & languages](#topic-10)
+- [Concurrency & parallelism](#topic-11)
+- [Programming paradigms](#topic-12)
 
 <a id="topic-1"></a>
 
@@ -29,11 +29,11 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Websites & documentation
 
-- [Harvard CS50x](https://cs50.harvard.edu/x/) — Free learning; optional paid credential · Publisher reviewed — Introductory computer science and problem sets.
-- [MIT Missing Semester](https://missing.csail.mit.edu/) — Free learning · Publisher reviewed — Command line, development tools and version control.
-- [MIT OpenCourseWare](https://ocw.mit.edu/) — Free learning; enrollment not included · Publisher reviewed — Open course material across computing and other disciplines.
-- [Open Data Structures](https://opendatastructures.org/) — Free learning · Publisher reviewed — Open textbook about algorithms and data structures.
-- [OSSU Computer Science](https://github.com/ossu/computer-science) — Free learning; individual course terms vary · Publisher reviewed — A structured self-study curriculum.
+- [Harvard CS50x](https://cs50.harvard.edu/x/) — Free learning; optional paid credential · Publisher reviewed
+- [MIT Missing Semester](https://missing.csail.mit.edu/) — Free learning · Publisher reviewed
+- [MIT OpenCourseWare](https://ocw.mit.edu/) — Free learning; enrollment not included · Publisher reviewed
+- [Open Data Structures](https://opendatastructures.org/) — Free learning · Publisher reviewed
+- [OSSU Computer Science](https://github.com/ossu/computer-science) — Free learning; individual course terms vary · Publisher reviewed
 
 <a id="topic-2"></a>
 
@@ -41,7 +41,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Books
 
-- [Introduction to Computer Science (OpenStax)](https://openstax.org/books/introduction-computer-science/pages/preface) — Free web and PDF; print optional · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [Introduction to Computer Science (OpenStax)](https://openstax.org/books/introduction-computer-science/pages/preface) — Free web and PDF; print optional · Publisher reviewed
 - [A Data-Centric Introduction to Computing](https://dcic-world.org) — Listed free by source; access unconfirmed · Candidate
 - [Computational Thinking](https://www.cs.cmu.edu/~15110-s13/Wing06-ct.pdf) — Listed free by source; access unconfirmed · Candidate
 - [Computer Science Class XI](https://cbseacademic.nic.in/web_material/doc/cs/1_Computer-Science-Python-Book-Class-XI.pdf) — Listed free by source; access unconfirmed · Candidate
@@ -55,9 +55,9 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [Harvard CS50x](https://cs50.harvard.edu/x/) — Free learning; optional paid credential · Publisher reviewed — Introductory computer science and problem sets.
-- [Khan Academy Computing](https://www.khanacademy.org/computing) — Public computing lessons · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
-- [MIT Missing Semester](https://missing.csail.mit.edu/) — Free learning · Publisher reviewed — Command line, development tools and version control.
+- [Harvard CS50x](https://cs50.harvard.edu/x/) — Free learning; optional paid credential · Publisher reviewed
+- [Khan Academy Computing](https://www.khanacademy.org/computing) — Public computing lessons · Publisher reviewed
+- [MIT Missing Semester](https://missing.csail.mit.edu/) — Free learning · Publisher reviewed
 - [Berkeley's CS  61A: Taught using SICP](https://archive.org/details/ucberkeley-webcast-PL3E89002AA9B9879E?tab=collection) — Listed free by source; access unconfirmed · Candidate
 - [Design of Computer Programs](https://www.udacity.com/course/design-of-computer-programs--cs212) — Listed free by source; access unconfirmed · Candidate
 - [How to Build a Native OpenUSD XR Application](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-OV-12+V1) — Listed free by source; access unconfirmed · Candidate
@@ -71,63 +71,17 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [MIT OpenCourseWare channel](https://www.youtube.com/@mitocw) — Public videos; platform ads may appear · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
-- [Discrete Mathematics for Computer Science Specialization](https://www.youtube.com/playlist?list=PLtS8Ubq2bIlXO4qEM5BOsBy6xWQNVFu8l) — Listed free by source; access unconfirmed · Candidate
-- [MIT 6.824 Distributed Systems (Spring 2020)](https://www.youtube.com/playlist?list=PLrw6a1wE39_tb2fErI4-WkMbsvGQk9_UB) — Listed free by source; access unconfirmed · Candidate
-- [Computer Networking Crash Course - FreeCodeCamp](https://www.youtube.com/watch?v=qiQR5rTSshw) — Unconfirmed · Original listing
+- [MIT OpenCourseWare channel](https://www.youtube.com/@mitocw) — Public videos; platform ads may appear · Publisher reviewed · English-oriented provider (audio not independently confirmed)
+- [Harvard CS50](https://www.youtube.com/@cs50) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Stanford Online](https://www.youtube.com/@stanfordonline) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
 
 <a id="topic-3"></a>
-
-## Networks
-
-### Books
-
-- [An Introduction to Computer Networks](https://intronetworks.cs.luc.edu) — Listed free by source; access unconfirmed · Candidate
-- [Beej's Guide to Network Programming - Using Internet Sockets](https://beej.us/guide/bgnet/) — Listed free by source; access unconfirmed · Candidate
-- [Bits, Signals, and Packets: An Introduction to Digital Communications and Networks](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/readings/) — Listed free by source; access unconfirmed · Candidate
-- [Code Connected vol.1](https://hintjens.wdfiles.com/local--files/main%3Afiles/cc1pe.pdf) — Listed free by source; access unconfirmed · Candidate
-- [Computer Networking: Principles, Protocols and Practice](https://www.computer-networking.info/) — Unconfirmed · Candidate
-- [Computer Networks: A Systems Approach](https://book.systemsapproach.org) — Listed free by source; access unconfirmed · Candidate
-- [Distributed systems for fun and profit](https://book.mixu.net/distsys/single-page.html) — Listed free by source; access unconfirmed · Candidate
-- [High-Performance Browser Networking](https://hpbn.co) — Listed free by source; access unconfirmed · Candidate
-- [How HTTPS Works](https://howhttps.works) — Listed free by source; access unconfirmed · Candidate
-- [HTTP Succinctly, Syncfusion](https://www.syncfusion.com/resources/techportal/ebooks/http) — Listed free by source; access unconfirmed · Candidate
-- [HTTP2 Explained](https://daniel.haxx.se/http2/) — Listed free by source; access unconfirmed · Candidate
-- [Introduction to HTTP](https://launchschool.com/books/http) — Listed free by source; access unconfirmed · Candidate
-- [IPv6 for IPv4 Experts](https://sites.google.com/site/yartikhiy/home/ipv6book) — Listed free by source; access unconfirmed · Candidate
-- [Kafka gentle introduction](https://www.gentlydownthe.stream) — Listed free by source; access unconfirmed · Candidate
-- [Kafka, The definitive Guide](https://assets.confluent.io/m/1b509accf21490f0/original/20170707-EB-Confluent_Kafka_Definitive-Guide_Complete.pdf) — Listed free by source; access unconfirmed · Candidate
-- [Linux IP Stacks Commentary](https://www.satchell.net/ipstacks/) — Listed free by source; access unconfirmed · Candidate
-- [Linux Networking](https://linux-training.be/linuxnet.pdf) — Listed free by source; access unconfirmed · Candidate
-- [Mininet Walkthrough](https://mininet.org/walkthrough/) — Listed free by source; access unconfirmed · Candidate
-- [Network Science](http://networksciencebook.com) — Listed free by source; access unconfirmed · Candidate
-- [Networking! ACK!](https://wizardzines.com/zines/networking/) — Listed free by source; access unconfirmed · Candidate
-- [PyNet: Build your own networking library in Python](https://robcox2910.github.io/pynet/) — Listed free by source; access unconfirmed · Candidate
-- [Securing Wireless Networks for the Home User Guide](https://mohamedation.com/securing-wifi/en/) — Listed free by source; access unconfirmed · Candidate
-- [The TCP/IP Guide](http://www.tcpipguide.com/free/t_toc.htm) — Listed free by source; access unconfirmed · Candidate
-- [Understanding IP Addressing: Everything you ever wanted to know](http://pages.di.unipi.it/ricci/501302.pdf) — Listed free by source; access unconfirmed · Candidate
-- [ZeroMQ Guide](https://zguide.zeromq.org) — Listed free by source; access unconfirmed · Candidate
-
-### Courses
-
-- [Computer Networking: A Top-Down Approach 8th edition](http://gaia.cs.umass.edu/kurose_ross/online_lectures.htm) — Listed free by source; access unconfirmed · Candidate
-- [Computer Networks 5e](https://media.pearsoncmg.com/ph/streaming/esm/tanenbaum5e_videonotes/tanenbaum_videoNotes.html) — Listed free by source; access unconfirmed · Candidate
-- [Networking from Scratch](https://networkingfromscratch.vercel.app) — Listed free by source; access unconfirmed · Candidate
-
-### YouTube & video
-
-- [CompTIA N10-008 Network+ Training Course](https://www.youtube.com/playlist?list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G) — Listed free by source; access unconfirmed · Candidate
-- [Computer Networking Full Course - OSI Model Deep Dive with Real Life Examples](https://www.youtube.com/watch?v=IPvYjXCsTg8) — Listed free by source; access unconfirmed · Candidate
-- [Free CCNA 200-301 // Complete Course // NetworkChuck 2023](https://www.youtube.com/playlist?list=PLIhvC56v63IJVXv0GJcl9vO5Z6znCVb1P) — Listed free by source; access unconfirmed · Candidate
-- [Computer Networking Crash Course - FreeCodeCamp](https://www.youtube.com/watch?v=qiQR5rTSshw) — Unconfirmed · Original listing
-
-<a id="topic-4"></a>
 
 ## Algorithms & data structures
 
 ### Books
 
-- [Open Data Structures](https://opendatastructures.org/) — Free learning · Publisher reviewed — Open textbook about algorithms and data structures.
+- [Open Data Structures](https://opendatastructures.org/) — Free learning · Publisher reviewed
 - [A Common-Sense Guide to Data Structures & Algorithms](https://github.com/GauravWalia19/Free-Algorithms-Books/blob/main/Library/src/JAVASCRIPT/A-Common-Sense-Guide-to-Data-Structures-and-Algorithms-Level-Up-Your-Core-Programming-Skills.pdf) — Listed free by source; access unconfirmed · Candidate
 - [A Field Guide To Genetic Programming](https://web.archive.org/web/20191020195105/http://www0.cs.ucl.ac.uk/staff/W.Langdon/ftp/papers/poli08_fieldguide.pdf) — Listed free by source; access unconfirmed · Candidate
 - [Algorithm Design](https://archive.org/details/AlgorithmDesign1stEditionByJonKleinbergAndEvaTardos2005PDF) — Listed free by source; access unconfirmed · Candidate
@@ -201,56 +155,26 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Advanced Data Structures](https://www.youtube.com/playlist?list=PLv9sD0fPjvSHqIOLTIvHJWjkdH0IdzmXT) — Listed free by source; access unconfirmed · Candidate
-- [Algorithms](https://www.youtube.com/playlist?list=PLDN4rrl48XKpZkf03iYFl-O29szjTrs_O) — Listed free by source; access unconfirmed · Candidate
-- [C Programming & Data Structures](https://www.youtube.com/playlist?list=PLBlnK6fEyqRhX6r2uhhlubuF5QextdCSM) — Listed free by source; access unconfirmed · Candidate
-- [Codechef Solutions](https://www.youtube.com/playlist?list=PLRKOqqzwh75huOam-77G1v9uHjO9WWBRX) — Listed free by source; access unconfirmed · Candidate
-- [Computer Sc - Programming and Data Structure](https://www.youtube.com/playlist?list=PLD9781AC5EBC9FA16) — Listed free by source; access unconfirmed · Candidate
-- [CS Tutorials](https://www.youtube.com/playlist?list=PL9xmBV_5YoZPKwb4XPB1sG7S6kNpN9JJo) — Listed free by source; access unconfirmed · Candidate
-- [Data Structure and Algorithm](https://www.youtube.com/playlist?list=PLLvKknWU7N4y_eGpQdg1Y-hORO7cxtoLU) — Listed free by source; access unconfirmed · Candidate
-- [Data Structures](https://www.youtube.com/playlist?list=PL2_aWCzGMAwI3W_JlcBbtYTwiQSsOTa6P) — Listed free by source; access unconfirmed · Candidate
-- [Data Structures](https://youtube.com/playlist?list=PLBlnK6fEyqRj9lld8sWIUNwlKfdUoPd1Y) — Listed free by source; access unconfirmed · Candidate
-- [Data Structures](https://www.youtube.com/playlist?list=PLpPXw4zFa0uKKhaSz87IowJnOTzh9tiBk) — Listed free by source; access unconfirmed · Candidate
-- [Data Structures \\| Python](https://www.youtube.com/playlist?list=PLzgPDYo_3xukPJdH6hVQ6Iic7KiJuoA-l) — Listed free by source; access unconfirmed · Candidate
-- [Data Structures and Algorithms](https://www.youtube.com/playlist?list=PLBZBJbE_rGRV8D7XZ08LK6z-4zPoWzu5H) — Listed free by source; access unconfirmed · Candidate
-- [Data Structures and Algorithms](https://www.youtube.com/playlist?list=PLdo5W4Nhv31bbKJzrsKfMpo_grxuLl8LU) — Listed free by source; access unconfirmed · Candidate
-- [Data Structures And Algorithms DSA In JAVA Full Course](https://www.youtube.com/playlist?list=PLrk5tgtnMN6StFV60jlQ9W-RXyHppbp8G) — Listed free by source; access unconfirmed · Candidate
-- [Data Structures and Algorithms for Beginners](https://www.youtube.com/watch?v=BBpAmxU_NQo) — Listed free by source; access unconfirmed · Candidate
-- [Data Structures and Algorithms Full Course](https://www.youtube.com/watch?v=LcKqYoX8uH4) — Listed free by source; access unconfirmed · Candidate
-- [Data Structures and Algorithms in Java Full Course](https://youtube.com/playlist?list=PL6Zs6LgrJj3tDXv8a_elC6eT_4R5gfX4d) — Listed free by source; access unconfirmed · Candidate
-- [Data Structures and Algorithms in Python Full Course for Beginners](https://www.youtube.com/watch?v=pkYVOmU3MgA) — Listed free by source; access unconfirmed · Candidate
-- [Data Structures Easy to Advanced Course - Full Tutorial from a Google Engineer](https://www.youtube.com/watch?v=RBSGKlAvoiM) — Listed free by source; access unconfirmed · Candidate
-- [Dynamic Programming](https://www.youtube.com/playlist?list=PLMCXHnjXnTnto1pZVvH7rbZ9W5neZ7Yhc) — Listed free by source; access unconfirmed · Candidate
-- [Dynamic Programming](https://www.youtube.com/playlist?list=PLDV1Zeh2NRsAsbafOroUBnNV8fhZa7P4u) — Listed free by source; access unconfirmed · Candidate
-- [Dynamic Programming Playlist \\| Interview Questions \\| Recursion \\| Tabulation \\| Striver \\| C++ \\| Java \\| DSA \\| Placements](https://www.youtube.com/playlist?list=PLgUwDviBIf0qUlt5H_kiKYaNSqJ81PMMY) — Listed free by source; access unconfirmed · Candidate
-- [Graph Series by Striver \\| C++ \\| Java \\| Interview Centric \\| Algorithms \\| Problems](https://www.youtube.com/playlist?list=PLgUwDviBIf0oE3gA41TKO2H5bHpPd7fzn) — Listed free by source; access unconfirmed · Candidate
-- [Graph Theory playlist](https://www.youtube.com/playlist?list=PLDV1Zeh2NRsDGO4--qE8yH72HFL1Km93P) — Listed free by source; access unconfirmed · Candidate
-- [JavaScript Algorithms and Data Structures](https://www.youtube.com/playlist?list=PLC3y8-rFHvwjPxNAKvZpdnsr41E0fCMMP) — Listed free by source; access unconfirmed · Candidate
-- [Online Java + DSA + Interview preparation course](https://www.youtube.com/playlist?list=PL9gnSGHSqcnr_DxHsP7AW9ftq0AtAyYqJ) — Listed free by source; access unconfirmed · Candidate
-- [Red Black Tree in Data Structures](https://www.youtube.com/playlist?list=PLPzfPcir5uPT8KFST1Ba3vN6k9yKE9ZK4) — Listed free by source; access unconfirmed · Candidate
-- [Sorting Algorithms](https://www.youtube.com/playlist?list=PL2_aWCzGMAwKedT2KfDMB9YA5DgASZb3U) — Listed free by source; access unconfirmed · Candidate
-- [Sorting Algorithms](https://www.youtube.com/playlist?list=PLzgPDYo_3xunyLTJlmoH8IAUvet4-Ka0y) — Listed free by source; access unconfirmed · Candidate
-- [Strivers A2Z-DSA Course \\| DSA Playlist \\| Placements](https://www.youtube.com/playlist?list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz) — Listed free by source; access unconfirmed · Candidate
-- [Tree Algorithms](https://www.youtube.com/playlist?list=PLDV1Zeh2NRsDfGc8rbQ0_58oEZQVtvoIc) — Listed free by source; access unconfirmed · Candidate
-- [Trees by Striver \\| C++ \\| Java \\| Placements \\| Binary Trees and Traversals \\| Problems](https://www.youtube.com/playlist?list=PLgUwDviBIf0q8Hkd7bK2Bpryj2xVJk8Vk) — Listed free by source; access unconfirmed · Candidate
-- [FreeCodeCamp DSA Course](https://www.youtube.com/watch?v=8hly31xKli0) — Unconfirmed · Original listing
+- [MIT OpenCourseWare channel](https://www.youtube.com/@mitocw) — Public videos; platform ads may appear · Publisher reviewed · English-oriented provider (audio not independently confirmed)
+- [freeCodeCamp — English channel](https://www.youtube.com/@freecodecamp) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [William Fiset (Data Structures Deep Dive)](https://www.youtube.com/c/WilliamFiset-videos) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
 - [Visual Algo](https://visualgo.net/en) — Unconfirmed · Original listing
 
-<a id="topic-5"></a>
+<a id="topic-4"></a>
 
 ## Explore next (unverified)
 
 ### Websites & documentation
 
-- [Nand2Tetris](https://www.nand2tetris.org/) — Free materials for nonprofit use; course platform terms vary · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
-- [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) — Free individual chapters; compiled PDF and print optional · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [Nand2Tetris](https://www.nand2tetris.org/) — Free materials for nonprofit use; course platform terms vary · Publisher reviewed
+- [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) — Free individual chapters; compiled PDF and print optional · Publisher reviewed
 - [Computer Networking: Principles, Protocols and Practice](https://www.computer-networking.info/) — Unconfirmed · Candidate
 - [Teach Yourself CS](https://teachyourselfcs.com/) — Unconfirmed · Candidate
 
-<a id="topic-6"></a>
+<a id="topic-5"></a>
 
 ## Computer architecture
 
@@ -264,21 +188,19 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [Nand2Tetris](https://www.nand2tetris.org/) — Free materials for nonprofit use; course platform terms vary · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [Nand2Tetris](https://www.nand2tetris.org/) — Free materials for nonprofit use; course platform terms vary · Publisher reviewed
 
 ### YouTube & video
 
-- [Advanced Computer Architecture](https://www.youtube.com/playlist?list=PL1iLu2CSC9EWZMIh4_V5dGroMAwA84Lmz) — Listed free by source; access unconfirmed · Candidate
-- [Computer Organization & Architecture](https://www.youtube.com/playlist?list=PLgwJf8NK-2e7XZXcFujMw--IDZ2nnsXNT) — Listed free by source; access unconfirmed · Candidate
-- [Computer Organization & Architecture (COA)](https://www.youtube.com/playlist?list=PLBlnK6fEyqRgLLlzdgiTUKULKJPYc0A4q) — Listed free by source; access unconfirmed · Candidate
+- [MIT OpenCourseWare channel](https://www.youtube.com/@mitocw) — Public videos; platform ads may appear · Publisher reviewed · English-oriented provider (audio not independently confirmed)
 
-<a id="topic-7"></a>
+<a id="topic-6"></a>
 
 ## Operating systems
 
 ### Books
 
-- [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) — Free individual chapters; compiled PDF and print optional · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) — Free individual chapters; compiled PDF and print optional · Publisher reviewed
 - [A short introduction to operating systems (2001)](https://markburgess.org/os/os.pdf) — Listed free by source; access unconfirmed · Candidate
 - [Computer Science from the Bottom Up](https://www.bottomupcs.com) — Listed free by source; access unconfirmed · Candidate
 - [Flexible Operating System Internals: The Design and Implementation of the Anykernel and Rump Kernels](https://aaltodoc.aalto.fi/handle/123456789/6318) — Listed free by source; access unconfirmed · Candidate
@@ -306,9 +228,49 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Berkeley's CS 162: Operating Systems and Systems Programming](https://www.youtube.com/watch?v=feAOZuID1HM) — Listed free by source; access unconfirmed · Candidate
-- [Operating System](https://www.youtube.com/playlist?list=PLBlnK6fEyqRiVhbXDGLXDk_OQAeuVcp2O) — Listed free by source; access unconfirmed · Candidate
-- [Operating Systems](https://www.youtube.com/playlist?list=PLdo5W4Nhv31a5ucW_S1K3-x6ztBRD-PNa) — Listed free by source; access unconfirmed · Candidate
+- [MIT OpenCourseWare channel](https://www.youtube.com/@mitocw) — Public videos; platform ads may appear · Publisher reviewed · English-oriented provider (audio not independently confirmed)
+
+<a id="topic-7"></a>
+
+## Networks
+
+### Books
+
+- [An Introduction to Computer Networks](https://intronetworks.cs.luc.edu) — Listed free by source; access unconfirmed · Candidate
+- [Beej's Guide to Network Programming - Using Internet Sockets](https://beej.us/guide/bgnet/) — Listed free by source; access unconfirmed · Candidate
+- [Bits, Signals, and Packets: An Introduction to Digital Communications and Networks](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/readings/) — Listed free by source; access unconfirmed · Candidate
+- [Code Connected vol.1](https://hintjens.wdfiles.com/local--files/main%3Afiles/cc1pe.pdf) — Listed free by source; access unconfirmed · Candidate
+- [Computer Networking: Principles, Protocols and Practice](https://www.computer-networking.info/) — Unconfirmed · Candidate
+- [Computer Networks: A Systems Approach](https://book.systemsapproach.org) — Listed free by source; access unconfirmed · Candidate
+- [Distributed systems for fun and profit](https://book.mixu.net/distsys/single-page.html) — Listed free by source; access unconfirmed · Candidate
+- [High-Performance Browser Networking](https://hpbn.co) — Listed free by source; access unconfirmed · Candidate
+- [How HTTPS Works](https://howhttps.works) — Listed free by source; access unconfirmed · Candidate
+- [HTTP Succinctly, Syncfusion](https://www.syncfusion.com/resources/techportal/ebooks/http) — Listed free by source; access unconfirmed · Candidate
+- [HTTP2 Explained](https://daniel.haxx.se/http2/) — Listed free by source; access unconfirmed · Candidate
+- [Introduction to HTTP](https://launchschool.com/books/http) — Listed free by source; access unconfirmed · Candidate
+- [IPv6 for IPv4 Experts](https://sites.google.com/site/yartikhiy/home/ipv6book) — Listed free by source; access unconfirmed · Candidate
+- [Kafka gentle introduction](https://www.gentlydownthe.stream) — Listed free by source; access unconfirmed · Candidate
+- [Kafka, The definitive Guide](https://assets.confluent.io/m/1b509accf21490f0/original/20170707-EB-Confluent_Kafka_Definitive-Guide_Complete.pdf) — Listed free by source; access unconfirmed · Candidate
+- [Linux IP Stacks Commentary](https://www.satchell.net/ipstacks/) — Listed free by source; access unconfirmed · Candidate
+- [Linux Networking](https://linux-training.be/linuxnet.pdf) — Listed free by source; access unconfirmed · Candidate
+- [Mininet Walkthrough](https://mininet.org/walkthrough/) — Listed free by source; access unconfirmed · Candidate
+- [Network Science](http://networksciencebook.com) — Listed free by source; access unconfirmed · Candidate
+- [Networking! ACK!](https://wizardzines.com/zines/networking/) — Listed free by source; access unconfirmed · Candidate
+- [PyNet: Build your own networking library in Python](https://robcox2910.github.io/pynet/) — Listed free by source; access unconfirmed · Candidate
+- [Securing Wireless Networks for the Home User Guide](https://mohamedation.com/securing-wifi/en/) — Listed free by source; access unconfirmed · Candidate
+- [The TCP/IP Guide](http://www.tcpipguide.com/free/t_toc.htm) — Listed free by source; access unconfirmed · Candidate
+- [Understanding IP Addressing: Everything you ever wanted to know](http://pages.di.unipi.it/ricci/501302.pdf) — Listed free by source; access unconfirmed · Candidate
+- [ZeroMQ Guide](https://zguide.zeromq.org) — Listed free by source; access unconfirmed · Candidate
+
+### Courses
+
+- [Computer Networking: A Top-Down Approach 8th edition](http://gaia.cs.umass.edu/kurose_ross/online_lectures.htm) — Listed free by source; access unconfirmed · Candidate
+- [Computer Networks 5e](https://media.pearsoncmg.com/ph/streaming/esm/tanenbaum5e_videonotes/tanenbaum_videoNotes.html) — Listed free by source; access unconfirmed · Candidate
+- [Networking from Scratch](https://networkingfromscratch.vercel.app) — Listed free by source; access unconfirmed · Candidate
+
+### YouTube & video
+
+- [Professor Messer — Network+ videos](https://www.professormesser.com/get-n10-009-network-plus-certified/) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
 
 <a id="topic-8"></a>
 
@@ -332,77 +294,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Graph Theory](https://www.youtube.com/playlist?list=PLZ6w_oR8t_Pw4P3t5be9WMhj1ISH7yFWI) — Listed free by source; access unconfirmed · Candidate
-- [Graph Theory](https://www.youtube.com/playlist?list=PLztBpqftvzxXBhbYxoaZJmnZF6AUQr1mH) — Listed free by source; access unconfirmed · Candidate
-- [Graph Theory - DM](https://www.youtube.com/playlist?list=PLYrahs7hsYIQiSNxTfZndQz7jWPXsA1ur) — Listed free by source; access unconfirmed · Candidate
-- [Graph Theory part-1](https://www.youtube.com/playlist?list=PLGxuz-nmYlQOiIOriTXMEoGoybUC3Jmrn) — Listed free by source; access unconfirmed · Candidate
-- [Graph Theory playlist](https://www.youtube.com/playlist?list=PLDV1Zeh2NRsDGO4--qE8yH72HFL1Km93P) — Listed free by source; access unconfirmed · Candidate
+- [3Blue1Brown linear algebra](https://www.3blue1brown.com/topics/linear-algebra) — Public video lessons · Publisher reviewed · English-oriented provider (audio not independently confirmed)
+- [MIT OpenCourseWare channel](https://www.youtube.com/@mitocw) — Public videos; platform ads may appear · Publisher reviewed · English-oriented provider (audio not independently confirmed)
 
 <a id="topic-9"></a>
-
-## Compilers & languages
-
-### Books
-
-- [An Introduction to GCC](https://web.archive.org/web/20170326232435/http://www.network-theory.co.uk/docs/gccintro/index.html) — Listed free by source; access unconfirmed · Candidate
-- [Basics of Compiler Design (Anniversary Edition)](http://www.diku.dk/~torbenm/Basics/) — Listed free by source; access unconfirmed · Candidate
-- [Compiler Construction using C# (SLANGFOR.NET)](https://github.com/mmj-the-fighter/slang_for_dot_net_revision/blob/main/bookA4Desk.pdf) — Listed free by source; access unconfirmed · Candidate
-- [Compiler Design in C (1990)](https://holub.com/goodies/compiler/compilerDesignInC.pdf) — Listed free by source; access unconfirmed · Candidate
-- [Compiler Design: Theory, Tools, and Examples, C/C++ Edition](https://web.archive.org/web/20230816024714/http://elvis.rowan.edu/~bergmann/books/Compiler_Design/c_cpp/Text/C_CppEd.pdf) — Listed free by source; access unconfirmed · Candidate
-- [Compiler Design: Theory, Tools, and Examples, Java Edition](https://web.archive.org/web/20230816024714/http://elvis.rowan.edu/~bergmann/books/Compiler_Design/java/CompilerDesignBook.pdf) — Listed free by source; access unconfirmed · Candidate
-- [Compiling Scala for the Java Virtual Machine](https://lampwww.epfl.ch/~schinz/thesis-final-A4.pdf) — Listed free by source; access unconfirmed · Candidate
-- [Compiling Techniques (1969)](https://www.chilton-computing.org.uk/acl/literature/books/compilingtechniques/overview.htm) — Listed free by source; access unconfirmed · Candidate
-- [Crafting Interpreters](https://www.craftinginterpreters.com/contents.html) — Listed free by source; access unconfirmed · Candidate
-- [EXPL NITC: Build your own Compiler](https://silcnitc.github.io) — Listed free by source; access unconfirmed · Candidate
-- [Implementing Functional Languages: A Tutorial](https://research.microsoft.com/en-us/um/people/simonpj/Papers/pj-lester-book/) — Listed free by source; access unconfirmed · Candidate
-- [Introduction to Compilers and Language Design](https://www3.nd.edu/~dthain/compilerbook/compilerbook.pdf) — Listed free by source; access unconfirmed · Candidate
-- [Let's Build a Compiler](https://www.stack.nl/~marcov/compiler.pdf) — Listed free by source; access unconfirmed · Candidate
-- [Pebble: Build your own programming language and compiler in Python](https://robcox2910.github.io/pebble-lang/) — Listed free by source; access unconfirmed · Candidate
-- [Practical and Theoretical Aspects of Compiler Construction](https://web.stanford.edu/class/archive/cs/cs143/cs143.1128/) — Listed free by source; access unconfirmed · Candidate
-- [The ANTLR Mega Tutorial](https://tomassetti.me/antlr-mega-tutorial/) — Listed free by source; access unconfirmed · Candidate
-
-### Courses
-
-- [Stanford's Compilers](https://www.edx.org/course/compilers) — Listed free by source; access unconfirmed · Candidate
-
-### YouTube & video
-
-- [Compiler Design](https://www.youtube.com/playlist?list=PLWPirh4EWFpGa0qAEcNGJo2HSRC5_KMT6) — Listed free by source; access unconfirmed · Candidate
-- [Compiler Design](https://www.youtube.com/playlist?list=PLLvKknWU7N4zpJWLqk7DXK26JwTB-gFmZ) — Listed free by source; access unconfirmed · Candidate
-- [Compiler Design](https://www.youtube.com/playlist?list=PLBlnK6fEyqRjT3oJxFXRgjPNzeS-LFY-q) — Listed free by source; access unconfirmed · Candidate
-- [Compiler Design](https://www.youtube.com/playlist?list=PLXj4XH7LcRfC9pGMWuM6UWE3V4YZ9TZzM) — Listed free by source; access unconfirmed · Candidate
-- [Compilers](https://www.youtube.com/playlist?list=PL6KMWPQP_DM97Hh0PYNgJord-sANFTI3i) — Listed free by source; access unconfirmed · Candidate
-
-<a id="topic-10"></a>
-
-## Concurrency & parallelism
-
-### Books
-
-- [High Performance Computing](http://cnx.org/contents/bb821554-7f76-44b1-89e7-8a2a759d1347%405.2) — Listed free by source; access unconfirmed · Candidate
-- [High Performance Computing Training](https://hpc.llnl.gov/documentation/tutorials) — Listed free by source; access unconfirmed · Candidate
-- [High-Performance Scientific Computing](https://andreask.cs.illinois.edu/Teaching/HPCFall2012) — Listed free by source; access unconfirmed · Candidate
-- [Introduction to High-Performance Scientific Computing](http://pages.tacc.utexas.edu/~eijkhout/istc/istc.html) — Listed free by source; access unconfirmed · Candidate
-- [Introduction to Parallel Computing](https://hpc.llnl.gov/documentation/tutorials/introduction-parallel-computing-tutorial) — Listed free by source; access unconfirmed · Candidate
-- [Is Parallel Programming Hard, And, If So, What Can You Do About It?](https://www.kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook.html) — Listed free by source; access unconfirmed · Candidate
-- [Programming on Parallel Machines; GPU, Multicore, Clusters and More](http://heather.cs.ucdavis.edu/parprocbook) — Listed free by source; access unconfirmed · Candidate
-- [The OpenCL Programming Book](https://us.fixstars.com/products/opencl/book/OpenCLProgrammingBook/contents/) — Listed free by source; access unconfirmed · Candidate
-
-<a id="topic-11"></a>
-
-## Programming paradigms
-
-### Books
-
-- [Flow based Programming](https://jpaulmorrison.com/fbp/) — Listed free by source; access unconfirmed · Candidate
-- [Introduction to Functional Programming](https://www.cl.cam.ac.uk/teaching/Lectures/funprog-jrh-1996/) — Listed free by source; access unconfirmed · Candidate
-- [Learn Functional Programming](https://learn-functional-programming.com) — Listed free by source; access unconfirmed · Candidate
-- [Making Sense of Stream Processing](https://assets.confluent.io/m/2a60fabedb2dfbb1/original/20190307-EB-Making_Sense_of_Stream_Processing_Confluent.pdf) — Listed free by source; access unconfirmed · Candidate
-- [Mostly Adequate Guide to Functional Programming](https://mostly-adequate.gitbooks.io/mostly-adequate-guide/content/) — Listed free by source; access unconfirmed · Candidate
-- [The Pure Function Pipeline Data Flow v3.0 ---- the Grand Unified Programming Theory](https://github.com/linpengcheng/PurefunctionPipelineDataflow) — Listed free by source; access unconfirmed · Candidate
-- [Type Theory and Functional Programming](https://www.cs.kent.ac.uk/people/staff/sjt/TTFP/) — Listed free by source; access unconfirmed · Candidate
-
-<a id="topic-12"></a>
 
 ## Theory of computation
 
@@ -431,9 +326,63 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Formal Languages & Automata Theory](https://www.youtube.com/playlist?list=PLLvKknWU7N4zvTGcw9N2_7eZSTTkryb0U) — Listed free by source; access unconfirmed · Candidate
-- [Theory of Computation](https://www.youtube.com/playlist?list=PLyqSpQzTE6M9-v4V62bCygAVYGluaijyo) — Listed free by source; access unconfirmed · Candidate
-- [Theory of Computation & Automata Theory](https://www.youtube.com/playlist?list=PLBlnK6fEyqRgp46KUv4ZY69yXmpwKOIev) — Listed free by source; access unconfirmed · Candidate
+- [MIT OpenCourseWare channel](https://www.youtube.com/@mitocw) — Public videos; platform ads may appear · Publisher reviewed · English-oriented provider (audio not independently confirmed)
+
+<a id="topic-10"></a>
+
+## Compilers & languages
+
+### Books
+
+- [An Introduction to GCC](https://web.archive.org/web/20170326232435/http://www.network-theory.co.uk/docs/gccintro/index.html) — Listed free by source; access unconfirmed · Candidate
+- [Basics of Compiler Design (Anniversary Edition)](http://www.diku.dk/~torbenm/Basics/) — Listed free by source; access unconfirmed · Candidate
+- [Compiler Construction using C# (SLANGFOR.NET)](https://github.com/mmj-the-fighter/slang_for_dot_net_revision/blob/main/bookA4Desk.pdf) — Listed free by source; access unconfirmed · Candidate
+- [Compiler Design in C (1990)](https://holub.com/goodies/compiler/compilerDesignInC.pdf) — Listed free by source; access unconfirmed · Candidate
+- [Compiler Design: Theory, Tools, and Examples, C/C++ Edition](https://web.archive.org/web/20230816024714/http://elvis.rowan.edu/~bergmann/books/Compiler_Design/c_cpp/Text/C_CppEd.pdf) — Listed free by source; access unconfirmed · Candidate
+- [Compiler Design: Theory, Tools, and Examples, Java Edition](https://web.archive.org/web/20230816024714/http://elvis.rowan.edu/~bergmann/books/Compiler_Design/java/CompilerDesignBook.pdf) — Listed free by source; access unconfirmed · Candidate
+- [Compiling Scala for the Java Virtual Machine](https://lampwww.epfl.ch/~schinz/thesis-final-A4.pdf) — Listed free by source; access unconfirmed · Candidate
+- [Compiling Techniques (1969)](https://www.chilton-computing.org.uk/acl/literature/books/compilingtechniques/overview.htm) — Listed free by source; access unconfirmed · Candidate
+- [Crafting Interpreters](https://www.craftinginterpreters.com/contents.html) — Listed free by source; access unconfirmed · Candidate
+- [EXPL NITC: Build your own Compiler](https://silcnitc.github.io) — Listed free by source; access unconfirmed · Candidate
+- [Implementing Functional Languages: A Tutorial](https://research.microsoft.com/en-us/um/people/simonpj/Papers/pj-lester-book/) — Listed free by source; access unconfirmed · Candidate
+- [Introduction to Compilers and Language Design](https://www3.nd.edu/~dthain/compilerbook/compilerbook.pdf) — Listed free by source; access unconfirmed · Candidate
+- [Let's Build a Compiler](https://www.stack.nl/~marcov/compiler.pdf) — Listed free by source; access unconfirmed · Candidate
+- [Pebble: Build your own programming language and compiler in Python](https://robcox2910.github.io/pebble-lang/) — Listed free by source; access unconfirmed · Candidate
+- [Practical and Theoretical Aspects of Compiler Construction](https://web.stanford.edu/class/archive/cs/cs143/cs143.1128/) — Listed free by source; access unconfirmed · Candidate
+- [The ANTLR Mega Tutorial](https://tomassetti.me/antlr-mega-tutorial/) — Listed free by source; access unconfirmed · Candidate
+
+### Courses
+
+- [Stanford's Compilers](https://www.edx.org/course/compilers) — Listed free by source; access unconfirmed · Candidate
+
+<a id="topic-11"></a>
+
+## Concurrency & parallelism
+
+### Books
+
+- [High Performance Computing](http://cnx.org/contents/bb821554-7f76-44b1-89e7-8a2a759d1347%405.2) — Listed free by source; access unconfirmed · Candidate
+- [High Performance Computing Training](https://hpc.llnl.gov/documentation/tutorials) — Listed free by source; access unconfirmed · Candidate
+- [High-Performance Scientific Computing](https://andreask.cs.illinois.edu/Teaching/HPCFall2012) — Listed free by source; access unconfirmed · Candidate
+- [Introduction to High-Performance Scientific Computing](http://pages.tacc.utexas.edu/~eijkhout/istc/istc.html) — Listed free by source; access unconfirmed · Candidate
+- [Introduction to Parallel Computing](https://hpc.llnl.gov/documentation/tutorials/introduction-parallel-computing-tutorial) — Listed free by source; access unconfirmed · Candidate
+- [Is Parallel Programming Hard, And, If So, What Can You Do About It?](https://www.kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook.html) — Listed free by source; access unconfirmed · Candidate
+- [Programming on Parallel Machines; GPU, Multicore, Clusters and More](http://heather.cs.ucdavis.edu/parprocbook) — Listed free by source; access unconfirmed · Candidate
+- [The OpenCL Programming Book](https://us.fixstars.com/products/opencl/book/OpenCLProgrammingBook/contents/) — Listed free by source; access unconfirmed · Candidate
+
+<a id="topic-12"></a>
+
+## Programming paradigms
+
+### Books
+
+- [Flow based Programming](https://jpaulmorrison.com/fbp/) — Listed free by source; access unconfirmed · Candidate
+- [Introduction to Functional Programming](https://www.cl.cam.ac.uk/teaching/Lectures/funprog-jrh-1996/) — Listed free by source; access unconfirmed · Candidate
+- [Learn Functional Programming](https://learn-functional-programming.com) — Listed free by source; access unconfirmed · Candidate
+- [Making Sense of Stream Processing](https://assets.confluent.io/m/2a60fabedb2dfbb1/original/20190307-EB-Making_Sense_of_Stream_Processing_Confluent.pdf) — Listed free by source; access unconfirmed · Candidate
+- [Mostly Adequate Guide to Functional Programming](https://mostly-adequate.gitbooks.io/mostly-adequate-guide/content/) — Listed free by source; access unconfirmed · Candidate
+- [The Pure Function Pipeline Data Flow v3.0 ---- the Grand Unified Programming Theory](https://github.com/linpengcheng/PurefunctionPipelineDataflow) — Listed free by source; access unconfirmed · Candidate
+- [Type Theory and Functional Programming](https://www.cs.kent.ac.uk/people/staff/sjt/TTFP/) — Listed free by source; access unconfirmed · Candidate
 
 ## Practical project
 
@@ -441,9 +390,4 @@ Implement a small data structure and document its complexity.
 
 ## Suggested study sequence
 
-1. Pick an introductory textbook or structured course.
-2. Read the official documentation while completing exercises.
-3. Build and test a practical project; write a short report on results and limitations.
-4. Use the research, videos and community resources for continued study.
-
-[Source credits and licenses](../../RESOURCE-SOURCES.md) · [Access review](../../RESOURCE-AUDIT.md)
+Choose a textbook or introductory course, consult official documentation, practice and document a small project, then deepen understanding through research and video lessons.

@@ -1,12 +1,12 @@
 # System design — Resource Library
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Original list](../../archive/v2-original-resources/system-design.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Video selection policy](../../VIDEO-LANGUAGE-POLICY.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
 
 Explore architecture and distributed systems.
 
-**423 distinct URLs · 16 subtopics · 5 publisher-reviewed.**
+**385 distinct active links · 16 subtopics · 12 selected English-oriented video resources · 6 publisher-reviewed links.**
 
-Start with publisher-reviewed items. Imported learning-index entries are candidates, not individually verified free resources. Commercial or conditional listings are separated. Third-party content remains on its original site.
+Video listings prioritize established English-language educational channels and course providers. Individual recordings have not all been listened to; choose original English audio where available. Unconfirmed or mixed-language video links are excluded from this active library. Other resource candidates are not guaranteed free; check provider terms.
 
 ## Topic index
 
@@ -33,7 +33,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Books
 
-- [Architecture of Open Source Applications](https://aosabook.org/en/) — Free learning; optional paid edition · Publisher reviewed — Open-source software architecture case studies.
+- [Architecture of Open Source Applications](https://aosabook.org/en/) — Free learning; optional paid edition · Publisher reviewed
 - [Agile Planning: From Ideas to Story Cards](https://launchschool.com/books/agile_planning) — Listed free by source; access unconfirmed · Candidate
 - [Architectural Metapatterns: The Pattern Language of Software Architecture](https://github.com/denyspoltorak/publications/tree/main/ArchitecturalMetapatterns) — Listed free by source; access unconfirmed · Candidate
 - [Architectural Styles and the Design of Network-based Software Architectures](https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm) — Listed free by source; access unconfirmed · Candidate
@@ -93,7 +93,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [MIT 6.5840 Distributed Systems](https://pdos.csail.mit.edu/6.824/) — Free learning; enrollment not included · Publisher reviewed — Open course schedule and lab materials.
+- [MIT 6.5840 Distributed Systems](https://pdos.csail.mit.edu/6.824/) — Free learning; enrollment not included · Publisher reviewed
 
 <details><summary>Commercial, preview or conditional access (1)</summary>
 
@@ -103,20 +103,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Basics of System Design](https://www.youtube.com/playlist?list=PLt4nG7RVVk1g_LutiJ8_LvE914rIE5z4u) — Listed free by source; access unconfirmed · Candidate
-- [Low Level Design + MultiThreading Course](https://www.youtube.com/playlist?list=PLpxM6m39X_t-Rk9lZVVD4U6JycAAIIEDW) — Listed free by source; access unconfirmed · Candidate
-- [System Design](https://www.youtube.com/playlist?list=PLsdq-3Z1EPT27BuTnJ_trF7BsaTpYLqst) — Listed free by source; access unconfirmed · Candidate
-- [System Design](https://www.youtube.com/playlist?list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX) — Listed free by source; access unconfirmed · Candidate
-- [System Design](https://www.youtube.com/playlist?list=PLliXPok7ZonnZd99TE0Zzn1MZlE4u08GW) — Listed free by source; access unconfirmed · Candidate
-- [System Design Fundamentals](https://www.youtube.com/playlist?list=PLCRMIe5FDPsd0gVs500xeOewfySTsmEjf) — Listed free by source; access unconfirmed · Candidate
-- [System Design Interview Preparation Series](https://www.youtube.com/playlist?list=PLhgw50vUymycJPN6ZbGTpVKAJ0cL4OEH3) — Listed free by source; access unconfirmed · Candidate
-- [System Design Playlist](https://www.youtube.com/playlist?list=PLQEaRBV9gAFvzp6XhcNFpk1WdOcyVo9qT) — Listed free by source; access unconfirmed · Candidate
-- [System Design Primer Course](https://www.youtube.com/playlist?list=PLTCrU9sGyburBw9wNOHebv9SjlE4Elv5a) — Listed free by source; access unconfirmed · Candidate
-- [ByteByteGo YouTube Companion Course (Alex Xu)](https://www.youtube.com/c/ByteByteGo) — Unconfirmed · Original listing
-- [Gaurav Sen (System Design Master)](https://www.youtube.com/c/GauravSen) — Unconfirmed · Original listing
-- [Nana’s Kubernetes](https://www.youtube.com/c/TechWorldwithNana) — Unconfirmed · Original listing
-- [Success in Tech (Great system design explanations)](https://www.youtube.com/c/SuccessInTech) — Unconfirmed · Original listing
-- [System Design Primer (Tech Dummies - Explains visually)](https://www.youtube.com/c/TechDummiesNarendraL) — Unconfirmed · Original listing
+- [ByteByteGo — system design](https://www.youtube.com/@ByteByteGo) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [ByteByteGo YouTube Companion Course (Alex Xu)](https://www.youtube.com/c/ByteByteGo) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Gaurav Sen (System Design Master)](https://www.youtube.com/c/GauravSen) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Nana’s Kubernetes](https://www.youtube.com/c/TechWorldwithNana) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -171,26 +161,11 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [15-721 Advanced Database Systems (Spring 2023)](https://www.youtube.com/playlist?list=PLSE8ODhjZXjYzlLMbX3cR0sxWnRM7CLFn) — Listed free by source; access unconfirmed · Candidate
-- [CMU Intro to Database Systems](https://www.youtube.com/playlist?list=PLSE8ODhjZXjaKScG3l0nuOiDTTqpfnWFf) — Listed free by source; access unconfirmed · Candidate
-- [Database Management System \\| CS & IT \\| GATE 2024](https://www.youtube.com/playlist?list=PLPvaSRcEQh4kfVIyezAQu9Mvj5FBk_OEN) — Listed free by source; access unconfirmed · Candidate
-- [Database Management Systems](https://www.youtube.com/playlist?list=PLZ2ps__7DhBYc4jkUk_yQAjYEVFzVzhdU) — Listed free by source; access unconfirmed · Candidate
-- [Database Management Systems](https://www.youtube.com/playlist?list=PLBlnK6fEyqRi_CUQ-FXxgzKQ1dwr_ZJWZ) — Listed free by source; access unconfirmed · Candidate
-- [Database Systems - Cornell University Course (SQL, NoSQL, Large-Scale Data Analysis)](https://www.youtube.com/watch?v=4cWkVbC2bNE) — Listed free by source; access unconfirmed · Candidate
-- [Databases in Depth](https://www.youtube.com/playlist?list=PLliXPok7ZonnALnedG5doBOSCXlU14yJF) — Listed free by source; access unconfirmed · Candidate
-- [DBMS for GATE Exams](https://www.youtube.com/playlist?list=PLWPirh4EWFpGrpcMfZ6UcdI786QdtSxV8) — Listed free by source; access unconfirmed · Candidate
-- [Learning Redis Tutorial](https://www.youtube.com/playlist?list=PLTgRMOcmRb3Mt3iBO2eosx5vXHeaM92TG) — Listed free by source; access unconfirmed · Candidate
-- [Redis Beginner Tutorials](https://www.youtube.com/playlist?list=PLhW3qG5bs-L8n1fsiT8z_VnDhnUk4vaVq) — Listed free by source; access unconfirmed · Candidate
-- [Redis CLI Course](https://www.youtube.com/playlist?list=PLhfxuQVMs-nw6wu3HaD4YcO6wlF0AXMkp) — Listed free by source; access unconfirmed · Candidate
-- [Redis Crash Course](https://www.youtube.com/playlist?list=PLoAsubXIl8uKqhvGFeH8g_gzHPwyFoVJQ) — Listed free by source; access unconfirmed · Candidate
-- [Redis Data Types](https://www.youtube.com/playlist?list=PL83Wfqi-zYZEnzA9nguVbC-USbBIlRG0y) — Listed free by source; access unconfirmed · Candidate
-- [Redis Stack](https://www.youtube.com/playlist?list=PL83Wfqi-zYZFIQyTMUU6X7rPW2kVV-Ppb) — Listed free by source; access unconfirmed · Candidate
-- [Redis Tutorial for Beginners](https://www.youtube.com/playlist?list=PLS1QulWo1RIYZZxQdap7Sd0ARKFI-XVsd) — Listed free by source; access unconfirmed · Candidate
-- [AWS Database Deep Dive](https://www.youtube.com/playlist?list=PLhr1KZpdzukdEkJrTpXz_9YWIFqDcz17Y) — Unconfirmed · Original listing
-- [Gaurav Sen (System Design Master)](https://www.youtube.com/c/GauravSen) — Unconfirmed · Original listing
-- [Kafka Basics (Confluent)](https://www.youtube.com/c/Confluent) — Unconfirmed · Original listing
-- [Nana’s Kubernetes](https://www.youtube.com/c/TechWorldwithNana) — Unconfirmed · Original listing
-- [Redis Official YouTube](https://www.youtube.com/c/RedisInc) — Unconfirmed · Original listing
+- [ByteByteGo — system design](https://www.youtube.com/@ByteByteGo) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Gaurav Sen (System Design Master)](https://www.youtube.com/c/GauravSen) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Kafka Basics (Confluent)](https://www.youtube.com/c/Confluent) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Nana’s Kubernetes](https://www.youtube.com/c/TechWorldwithNana) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Redis Official YouTube](https://www.youtube.com/c/RedisInc) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
@@ -226,12 +201,12 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Amigoscode DevOps](https://www.youtube.com/c/amigoscode) — Unconfirmed · Original listing
-- [ByteByteGo YouTube Companion Course (Alex Xu)](https://www.youtube.com/c/ByteByteGo) — Unconfirmed · Original listing
-- [Gaurav Sen (System Design Master)](https://www.youtube.com/c/GauravSen) — Unconfirmed · Original listing
-- [Microservices Architecture - TechWorld with Nana (Free Playlist)](https://www.youtube.com/watch?v=3Geq4zP40e4) — Unconfirmed · Original listing
-- [Nana’s Kubernetes](https://www.youtube.com/c/TechWorldwithNana) — Unconfirmed · Original listing
-- [Programming with Mosh Backend](https://www.youtube.com/c/programmingwithmosh) — Unconfirmed · Original listing
+- [ByteByteGo — system design](https://www.youtube.com/@ByteByteGo) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Amigoscode DevOps](https://www.youtube.com/c/amigoscode) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [ByteByteGo YouTube Companion Course (Alex Xu)](https://www.youtube.com/c/ByteByteGo) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Gaurav Sen (System Design Master)](https://www.youtube.com/c/GauravSen) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Nana’s Kubernetes](https://www.youtube.com/c/TechWorldwithNana) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Programming with Mosh Backend](https://www.youtube.com/c/programmingwithmosh) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
@@ -343,11 +318,8 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [CompTIA N10-008 Network+ Training Course](https://www.youtube.com/playlist?list=PLG49S3nxzAnlCJiCrOYuRYb6cne864a7G) — Listed free by source; access unconfirmed · Candidate
-- [Computer Networking Full Course - OSI Model Deep Dive with Real Life Examples](https://www.youtube.com/watch?v=IPvYjXCsTg8) — Listed free by source; access unconfirmed · Candidate
-- [Free CCNA 200-301 // Complete Course // NetworkChuck 2023](https://www.youtube.com/playlist?list=PLIhvC56v63IJVXv0GJcl9vO5Z6znCVb1P) — Listed free by source; access unconfirmed · Candidate
-- [Computer Networking Crash Course - FreeCodeCamp](https://www.youtube.com/watch?v=qiQR5rTSshw) — Unconfirmed · Original listing
-- [Computer Networking: A Top-Down Approach](https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm) — Unconfirmed · Original listing
+- [TechWorld with Nana — DevOps and cloud](https://www.youtube.com/@TechWorldwithNana) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Computer Networking: A Top-Down Approach](https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -363,7 +335,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Books
 
-- [Google SRE books](https://sre.google/books/) — Free learning · Publisher reviewed — Online reliability engineering books.
+- [Google SRE books](https://sre.google/books/) — Free learning · Publisher reviewed
 - [High Performance Computing](http://cnx.org/contents/bb821554-7f76-44b1-89e7-8a2a759d1347%405.2) — Listed free by source; access unconfirmed · Candidate
 - [High Performance Computing Training](https://hpc.llnl.gov/documentation/tutorials) — Listed free by source; access unconfirmed · Candidate
 - [High-Performance Scientific Computing](https://andreask.cs.illinois.edu/Teaching/HPCFall2012) — Listed free by source; access unconfirmed · Candidate
@@ -377,7 +349,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [MIT 6.5840 Distributed Systems](https://pdos.csail.mit.edu/6.824/) — Free learning; enrollment not included · Publisher reviewed — Open course schedule and lab materials.
+- [MIT 6.5840 Distributed Systems](https://pdos.csail.mit.edu/6.824/) — Free learning; enrollment not included · Publisher reviewed
 
 <details><summary>Commercial, preview or conditional access (1)</summary>
 
@@ -387,11 +359,11 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Ben Eater (Distributed Fundamentals)](https://www.youtube.com/c/BenEater) — Unconfirmed · Original listing
-- [ByteByteGo YouTube Companion Course (Alex Xu)](https://www.youtube.com/c/ByteByteGo) — Unconfirmed · Original listing
-- [Distributed Systems (MIT Lectures)](https://www.youtube.com/playlist?list=PLkcQbKbegkMqiWfTq3igMxg5GXLa8JKzw) — Unconfirmed · Original listing
-- [Gaurav Sen (System Design Master)](https://www.youtube.com/c/GauravSen) — Unconfirmed · Original listing
-- [System Design Primer (Tech Dummies - Explains visually)](https://www.youtube.com/c/TechDummiesNarendraL) — Unconfirmed · Original listing
+- [MIT OpenCourseWare channel](https://www.youtube.com/@mitocw) — Public videos; platform ads may appear · Publisher reviewed · English-oriented provider (audio not independently confirmed)
+- [ByteByteGo — system design](https://www.youtube.com/@ByteByteGo) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+- [Ben Eater (Distributed Fundamentals)](https://www.youtube.com/c/BenEater) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [ByteByteGo YouTube Companion Course (Alex Xu)](https://www.youtube.com/c/ByteByteGo) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
+- [Gaurav Sen (System Design Master)](https://www.youtube.com/c/GauravSen) — Unconfirmed · Original listing · English-oriented provider (audio not independently confirmed)
 
 ### Communities & extra resources
 
@@ -433,18 +405,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [MIT Missing Semester](https://missing.csail.mit.edu/) — Free learning · Publisher reviewed — Command line, development tools and version control.
-- [OSSU Computer Science](https://github.com/ossu/computer-science) — Free learning; individual course terms vary · Publisher reviewed — A structured self-study curriculum.
+- [MIT Missing Semester](https://missing.csail.mit.edu/) — Free learning · Publisher reviewed
+- [OSSU Computer Science](https://github.com/ossu/computer-science) — Free learning; individual course terms vary · Publisher reviewed
 - [Software Engineering — The Easy Way](https://thetpmguy.github.io/software-engineering-the-easy-way/) — Listed free by source; access unconfirmed · Candidate
 - [Sourcemap: Ninety Days to Read Any System](https://sourcemap.co) — Listed free by source; access unconfirmed · Candidate
-
-### YouTube & video
-
-- [Cypress In 3 Hours](https://www.youtube.com/watch?v=jX3v3N6oN5M) — Listed free by source; access unconfirmed · Candidate
-- [Robot Framework Tutorial](https://www.youtube.com/playlist?list=PLL34mf651faORDOyJrk0E6k9FM-wKgfPV) — Listed free by source; access unconfirmed · Candidate
-- [Selenium Full Course- Learn Selenium in 12 Hours](https://www.youtube.com/watch?v=FRn5J31eAMw) — Listed free by source; access unconfirmed · Candidate
-- [Selenium WebDriver Tutorial](https://www.youtube.com/playlist?list=PLL34mf651faPB-LyEP0-a7Avp_RHO0Lsm) — Listed free by source; access unconfirmed · Candidate
-- [Software Engineering](https://www.youtube.com/playlist?list=PLWPirh4EWFpG2b1L3CL-OAPYcM25jLjXH) — Listed free by source; access unconfirmed · Candidate
 
 <a id="topic-7"></a>
 
@@ -457,19 +421,13 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [MongoDB University](https://university.mongodb.com) — Listed free by source; access unconfirmed · Candidate
 - [Redis University (Free Certified Redis Courses)](https://university.redis.com/) — Unconfirmed · Original listing
 
-### YouTube & video
-
-- [Neo4j (Graph Database) Crash Course](https://www.youtube.com/watch?v=8jNPelugC2s) — Listed free by source; access unconfirmed · Candidate
-- [Neo4j Graph Database Tutorial](https://www.youtube.com/playlist?list=PLqfPEK2RTgChcOZ6qHgSfwiBPCz2Bzdjh) — Listed free by source; access unconfirmed · Candidate
-- [NoSQL Tutorial for Beginners](https://www.youtube.com/playlist?list=PLsyeobzWxl7r0bn6dzVA8bQNxcx7DRl5F) — Listed free by source; access unconfirmed · Candidate
-
 <a id="topic-8"></a>
 
 ## Foundations & general resources
 
 ### Books
 
-- [Architecture of Open Source Applications](https://aosabook.org/en/) — Free learning; optional paid edition · Publisher reviewed — Open-source software architecture case studies.
+- [Architecture of Open Source Applications](https://aosabook.org/en/) — Free learning; optional paid edition · Publisher reviewed
 
 ### Websites & documentation
 
@@ -701,9 +659,4 @@ Create an architecture diagram and explain trade-offs.
 
 ## Suggested study sequence
 
-1. Pick an introductory textbook or structured course.
-2. Read the official documentation while completing exercises.
-3. Build and test a practical project; write a short report on results and limitations.
-4. Use the research, videos and community resources for continued study.
-
-[Source credits and licenses](../../RESOURCE-SOURCES.md) · [Access review](../../RESOURCE-AUDIT.md)
+Choose a textbook or introductory course, consult official documentation, practice and document a small project, then deepen understanding through research and video lessons.

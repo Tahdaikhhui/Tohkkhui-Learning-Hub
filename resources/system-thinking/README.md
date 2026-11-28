@@ -1,21 +1,21 @@
 # Systems thinking — Resource Library
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Original list](../../archive/v2-original-resources/system-thinking.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Video selection policy](../../VIDEO-LANGUAGE-POLICY.md) · [Resource audit](../../RESOURCE-AUDIT.md) · [Source credits](../../RESOURCE-SOURCES.md)
 
 Practice reflection, mental models and learning design.
 
-**210 distinct URLs · 19 subtopics · 5 publisher-reviewed.**
+**208 distinct active links · 18 subtopics · 5 selected English-oriented video resources · 6 publisher-reviewed links.**
 
-Start with publisher-reviewed items. Imported learning-index entries are candidates, not individually verified free resources. Commercial or conditional listings are separated. Third-party content remains on its original site.
+Video listings prioritize established English-language educational channels and course providers. Individual recordings have not all been listened to; choose original English audio where available. Unconfirmed or mixed-language video links are excluded from this active library. Other resource candidates are not guaranteed free; check provider terms.
 
 ## Topic index
 
 - [Learning science](#topic-1)
 - [Free Core Books & Resources](#topic-2)
-- [Free Video Resources](#topic-3)
-- [Personal knowledge management](#topic-4)
-- [Foundations & general resources](#topic-5)
-- [Decision science](#topic-6)
+- [Personal knowledge management](#topic-3)
+- [Foundations & general resources](#topic-4)
+- [Decision science](#topic-5)
+- [System dynamics](#topic-6)
 - [Mental models & decision-making](#topic-7)
 - [Professional learning](#topic-8)
 - [Systems thinking](#topic-9)
@@ -23,12 +23,11 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Communication & decision-making](#topic-11)
 - [Technical writing & knowledge sharing](#topic-12)
 - [Design thinking](#topic-13)
-- [System dynamics](#topic-14)
-- [Complexity science](#topic-15)
-- [Critical thinking](#topic-16)
-- [Scientific reasoning](#topic-17)
-- [Societal systems](#topic-18)
-- [Knowledge management](#topic-19)
+- [Complexity science](#topic-14)
+- [Critical thinking](#topic-15)
+- [Scientific reasoning](#topic-16)
+- [Societal systems](#topic-17)
+- [Knowledge management](#topic-18)
 
 <a id="topic-1"></a>
 
@@ -36,7 +35,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Books
 
-- [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) — Free learning; optional paid edition · Publisher reviewed — Online practical Python book.
+- [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) — Free learning; optional paid edition · Publisher reviewed
 - [Clojure for the Brave and True (free)](https://www.braveclojure.com/) — Listed free by source; access unconfirmed · Candidate
 - [Dive into Python 3 (free)](https://diveintopython3.problemsolving.io/) — Listed free by source; access unconfirmed · Candidate
 - [Haskell School of Expression (free)](http://haskell.galois.com/) — Listed free by source; access unconfirmed · Candidate
@@ -63,7 +62,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Learning Scientists videos](https://www.youtube.com/@TheLearningScientists) — Unconfirmed · Candidate
+- [Learning Scientists videos](https://www.youtube.com/@TheLearningScientists) — Unconfirmed · Candidate · English-oriented provider (audio not independently confirmed)
 
 <a id="topic-2"></a>
 
@@ -79,22 +78,11 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 <a id="topic-3"></a>
 
-## Free Video Resources
-
-### YouTube & video
-
-- [Ali Abdaal — How to Learn Anything Fast](https://www.youtube.com/watch?v=CEkO2RZxrP4) — Unconfirmed · Original listing
-- [Cal Newport — Deep Work Explained](https://www.youtube.com/watch?v=8d5QEWd9wQo) — Unconfirmed · Original listing
-- [Scott Young — Ultralearning Masterclass (YouTube)](https://www.youtube.com/watch?v=VXnSE0ShPNk) — Unconfirmed · Original listing
-- [The Coding Career Handbook (Shawn Wang interviews)](https://www.youtube.com/watch?v=Zd1QTX2Zs1g) — Unconfirmed · Original listing
-
-<a id="topic-4"></a>
-
 ## Personal knowledge management
 
 ### Books
 
-- [Pro Git](https://git-scm.com/book/en/v2) — Free learning · Publisher reviewed — Full online Git book.
+- [Pro Git](https://git-scm.com/book/en/v2) — Free learning · Publisher reviewed
 
 ### Websites & documentation
 
@@ -125,22 +113,22 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Zed editor](https://zed.dev/) — Listed free by source; access unconfirmed · Candidate
 - [Zoxide (better cd)](https://github.com/ajeetdsouza/zoxide) — Listed free by source; access unconfirmed · Candidate
 
-<a id="topic-5"></a>
+<a id="topic-4"></a>
 
 ## Foundations & general resources
 
 ### Courses
 
-- [OpenLearn](https://www.open.edu/openlearn/) — Free learning; course terms vary · Publisher reviewed — Open University learning collection.
+- [OpenLearn](https://www.open.edu/openlearn/) — Free learning; course terms vary · Publisher reviewed
 - [Learning How to Learn resources](https://www.coursera.org/learn/learning-how-to-learn) — Unconfirmed · Candidate
 
-<a id="topic-6"></a>
+<a id="topic-5"></a>
 
 ## Decision science
 
 ### Books
 
-- [OpenStax Introductory Statistics 2e](https://openstax.org/books/introductory-statistics-2e/pages/preface) — Free web and PDF; print optional · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [OpenStax Introductory Statistics 2e](https://openstax.org/books/introductory-statistics-2e/pages/preface) — Free web and PDF; print optional · Publisher reviewed
 
 ### Websites & documentation
 
@@ -150,6 +138,31 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 ### Practice & projects
 
 - [Seeing Theory](https://seeing-theory.brown.edu/) — Access unconfirmed; check provider terms · Candidate
+
+<a id="topic-6"></a>
+
+## System dynamics
+
+### Websites & documentation
+
+- [MIT System Dynamics group](https://mitsloan.mit.edu/faculty/academic-groups/system-dynamics) — Access unconfirmed; check provider terms · Candidate
+- [System Dynamics Society](https://systemdynamics.org/) — Access unconfirmed; check provider terms · Candidate
+
+### Courses
+
+- [MIT Introduction to System Dynamics](https://learn.mit.edu/c/unit/ocw?resource=4191) — Access unconfirmed; check provider terms · Candidate
+- [MIT system dynamics independent learners](https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/introduction-for-independent-learners/) — Access unconfirmed; check provider terms · Candidate
+
+### YouTube & video
+
+- [MIT OpenCourseWare channel](https://www.youtube.com/@mitocw) — Public videos; platform ads may appear · Publisher reviewed · English-oriented provider (audio not independently confirmed)
+- [Santa Fe Institute — Complexity Explorer](https://www.santafe.edu/engage/learn/complexity-explorer) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
+
+### Practice & projects
+
+- [Insight Maker](https://insightmaker.com/) — Access unconfirmed; check provider terms · Candidate
+- [NetLogo](https://ccl.northwestern.edu/netlogo/) — Access unconfirmed; check provider terms · Candidate
+- [NetLogo models library](https://ccl.northwestern.edu/netlogo/models/) — Access unconfirmed; check provider terms · Candidate
 
 <a id="topic-7"></a>
 
@@ -176,6 +189,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Scalability](https://en.wikipedia.org/wiki/Scalability) — Listed free by source; access unconfirmed · Candidate
 - [Specification (technical standard)](https://en.wikipedia.org/wiki/Specification_(technical_standard)) — Listed free by source; access unconfirmed · Candidate
 - [Systems design](https://en.wikipedia.org/wiki/Systems_design) — Listed free by source; access unconfirmed · Candidate
+
+### YouTube & video
+
+- [Wireless Philosophy channel](https://www.youtube.com/@WirelessPhilosophy) — Access unconfirmed; check provider terms · Candidate · English-oriented provider (audio not independently confirmed)
 
 ### Practice & projects
 
@@ -221,6 +238,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 - [Technical debt](https://en.wikipedia.org/wiki/Technical_debt) — Listed free by source; access unconfirmed · Candidate
 - [Trade-off](https://en.wikipedia.org/wiki/Trade-off) — Listed free by source; access unconfirmed · Candidate
 
+### YouTube & video
+
+- [Learning Scientists videos](https://www.youtube.com/@TheLearningScientists) — Unconfirmed · Candidate · English-oriented provider (audio not independently confirmed)
+
 <a id="topic-9"></a>
 
 ## Systems thinking
@@ -231,9 +252,13 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### Courses
 
-- [OpenLearn Systems Thinking Hub](https://www.open.edu/openlearn/systems-thinking-hub) — Free course selection; optional credentials vary · Publisher reviewed — Publisher/creator learning page reviewed; access conditions are listed separately.
+- [OpenLearn Systems Thinking Hub](https://www.open.edu/openlearn/systems-thinking-hub) — Free course selection; optional credentials vary · Publisher reviewed
 - [Systems thinking and practice — OpenLearn](https://www.open.edu/openlearn/digital-computing/systems-thinking-and-practice) — Access unconfirmed; check provider terms · Candidate
 - [Understanding systems thinking in practice — OpenLearn](https://www.open.edu/openlearn/science-maths-technology/understanding-systems-thinking-practice-stip) — Access unconfirmed; check provider terms · Candidate
+
+### YouTube & video
+
+- [Santa Fe Institute — Complexity Explorer](https://www.santafe.edu/engage/learn/complexity-explorer) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
 
 <a id="topic-10"></a>
 
@@ -344,26 +369,6 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 <a id="topic-14"></a>
 
-## System dynamics
-
-### Websites & documentation
-
-- [MIT System Dynamics group](https://mitsloan.mit.edu/faculty/academic-groups/system-dynamics) — Access unconfirmed; check provider terms · Candidate
-- [System Dynamics Society](https://systemdynamics.org/) — Access unconfirmed; check provider terms · Candidate
-
-### Courses
-
-- [MIT Introduction to System Dynamics](https://learn.mit.edu/c/unit/ocw?resource=4191) — Access unconfirmed; check provider terms · Candidate
-- [MIT system dynamics independent learners](https://ocw.mit.edu/courses/15-879-building-serious-system-dynamics-models-from-scratch-spring-2025/pages/introduction-for-independent-learners/) — Access unconfirmed; check provider terms · Candidate
-
-### Practice & projects
-
-- [Insight Maker](https://insightmaker.com/) — Access unconfirmed; check provider terms · Candidate
-- [NetLogo](https://ccl.northwestern.edu/netlogo/) — Access unconfirmed; check provider terms · Candidate
-- [NetLogo models library](https://ccl.northwestern.edu/netlogo/models/) — Access unconfirmed; check provider terms · Candidate
-
-<a id="topic-15"></a>
-
 ## Complexity science
 
 ### Websites & documentation
@@ -376,9 +381,10 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Santa Fe Institute](https://www.youtube.com/@SantaFeInstitute) — Access unconfirmed; check provider terms · Candidate
+- [Santa Fe Institute](https://www.youtube.com/@SantaFeInstitute) — Access unconfirmed; check provider terms · Candidate · English-oriented provider (audio not independently confirmed)
+- [Santa Fe Institute — Complexity Explorer](https://www.santafe.edu/engage/learn/complexity-explorer) — Public video/channel; optional paid products may exist · Candidate · English-oriented provider (audio not independently confirmed)
 
-<a id="topic-16"></a>
+<a id="topic-15"></a>
 
 ## Critical thinking
 
@@ -397,9 +403,9 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 ### YouTube & video
 
-- [Wireless Philosophy channel](https://www.youtube.com/@WirelessPhilosophy) — Access unconfirmed; check provider terms · Candidate
+- [Wireless Philosophy channel](https://www.youtube.com/@WirelessPhilosophy) — Access unconfirmed; check provider terms · Candidate · English-oriented provider (audio not independently confirmed)
 
-<a id="topic-17"></a>
+<a id="topic-16"></a>
 
 ## Scientific reasoning
 
@@ -416,7 +422,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 - [Open Science Framework](https://osf.io/) — Access unconfirmed; check provider terms · Candidate
 
-<a id="topic-18"></a>
+<a id="topic-17"></a>
 
 ## Societal systems
 
@@ -424,7 +430,7 @@ Start with publisher-reviewed items. Imported learning-index entries are candida
 
 - [OpenLearn sustainability](https://www.open.edu/openlearn/nature-environment) — Access unconfirmed; check provider terms · Candidate
 
-<a id="topic-19"></a>
+<a id="topic-18"></a>
 
 ## Knowledge management
 
@@ -442,9 +448,4 @@ Map feedback loops in a real learning or work process.
 
 ## Suggested study sequence
 
-1. Pick an introductory textbook or structured course.
-2. Read the official documentation while completing exercises.
-3. Build and test a practical project; write a short report on results and limitations.
-4. Use the research, videos and community resources for continued study.
-
-[Source credits and licenses](../../RESOURCE-SOURCES.md) · [Access review](../../RESOURCE-AUDIT.md)
+Choose a textbook or introductory course, consult official documentation, practice and document a small project, then deepen understanding through research and video lessons.
