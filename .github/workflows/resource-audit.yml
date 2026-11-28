@@ -1,0 +1,26 @@
+name: Resource reachability audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/resource-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check public resource reachability
+        run: python3 tools/audit_links.py --output link-audit.json --workers 8
+      - name: Save reachability report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: resource-link-audit
+          path: link-audit.json
+          if-no-files-found: warn
