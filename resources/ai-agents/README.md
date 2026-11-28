@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=ai-agents#library) · [Curriculum](../../CURRICULUM.md)
 
-**18 distinct links · 25 populated subdomains**
+**20 distinct links · 27 populated subdomains**
 
 ## Agent architectures
 
@@ -124,6 +124,18 @@
 
 - [LangChain Human-in-the-loop](https://docs.langchain.com/oss/python/langchain/human-in-the-loop)
 
+## Enterprise automation
+
+### Documentation
+
+- [n8n — Integrate AI](https://docs.n8n.io/build/integrate-ai.md)
+
+## Research agents
+
+### Documentation
+
+- [LangChain Deep Agents Overview](https://docs.langchain.com/oss/python/deepagents/overview)
+
 ## Agent foundations
 
 ### Course
@@ -157,15 +169,6 @@
 ### Documentation
 
 - [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview)
-
-<details><summary>Additional curriculum topics (2)</summary>
-
-- Enterprise automation
-- Research agents
-
-These topics still require dedicated learning materials.
-
-</details>
 
 ---
 

@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=cybersecurity#library) · [Curriculum](../../CURRICULUM.md)
 
-**19 distinct links · 25 populated subdomains**
+**23 distinct links · 28 populated subdomains**
 
 ## Security fundamentals
 
@@ -29,6 +29,10 @@
 ### Documentation
 
 - [Linux Kernel documentation](https://www.kernel.org/doc/html/latest/)
+
+### Course
+
+- [Linux Foundation — Introduction to Linux](https://training.linuxfoundation.org/training/introduction-to-linux/)
 
 ## Cryptography
 
@@ -89,6 +93,24 @@
 ### Research & essays
 
 - [NIST Guide to Integrating Forensic Techniques into Incident Response](https://www.nist.gov/publications/guide-integrating-forensic-techniques-incident-response)
+
+## Malware analysis fundamentals
+
+### Research & essays
+
+- [NIST Guide to Malware Incident Prevention and Handling](https://www.nist.gov/publications/guide-malware-incident-prevention-and-handling-desktops-and-laptops)
+
+## Reverse engineering in controlled environments
+
+### Documentation
+
+- [Ghidra — Official Project and Learning Materials](https://github.com/NationalSecurityAgency/ghidra)
+
+## Cloud security
+
+### Documentation
+
+- [Azure Security Fundamentals](https://learn.microsoft.com/en-us/azure/security/fundamentals/)
 
 ## Mobile security
 
@@ -163,16 +185,6 @@
 ### Course
 
 - [MIT Computer Systems Security](https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/)
-
-<details><summary>Additional curriculum topics (3)</summary>
-
-- Malware analysis fundamentals
-- Reverse engineering in controlled environments
-- Cloud security
-
-These topics still require dedicated learning materials.
-
-</details>
 
 ---
 

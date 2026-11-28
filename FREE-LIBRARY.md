@@ -1,6 +1,6 @@
 # Free learning library — source notes
 
-295 distinct educational URLs across 15 domains. New additions include directly inspected public learning pages. Earlier selection retained without re-verification. Optional compute, certificates and hosting may cost.
+323 distinct educational URLs across 15 domains. New additions include directly inspected public learning pages. Earlier selection retained without blanket re-verification. Optional software, compute, certificates and hosting may cost.
 
 [New review evidence](verification/review-2026-11-28-expansion.json)
 
@@ -428,3 +428,35 @@
 - [Hugging Face — Thought-Action-Observation Cycle](https://huggingface.co/learn/agents-course/unit1/agent-steps-and-structure) — Agent reasoning and action cycle.
 - [Hugging Face Agents Course — Final Unit](https://huggingface.co/learn/agents-course/unit4/introduction) — Agent evaluation assignment and benchmark; optional compute may cost.
 - [Stanford Encyclopedia of Philosophy — Philosophy of Technology](https://plato.stanford.edu/entries/technology/) — Scholarly introduction to philosophy of technology.
+
+
+## Third targeted subdomain expansion
+
+- [Refactoring Guru — Catalog of Refactoring](https://refactoring.guru/refactoring/catalog) — Public explanations of code smells and refactoring techniques; optional paid books.
+- [Azure Security Fundamentals](https://learn.microsoft.com/en-us/azure/security/fundamentals/) — Shared responsibility and cloud security controls; cloud use may cost.
+- [NIST Guide to Malware Incident Prevention and Handling](https://www.nist.gov/publications/guide-malware-incident-prevention-and-handling-desktops-and-laptops) — Defensive malware incident guidance.
+- [Ghidra — Official Project and Learning Materials](https://github.com/NationalSecurityAgency/ghidra) — Open-source reverse engineering framework and documentation; use only permitted samples in isolated environments.
+- [Computer History Museum — AI and Robotics Timeline](https://www.computerhistory.org/timeline/ai-robotics/) — Historical milestones in AI and robotics.
+- [Stanford Encyclopedia of Philosophy — Artificial Intelligence](https://plato.stanford.edu/entries/artificial-intelligence/) — Scholarly overview of AI, reasoning and historical approaches including expert systems.
+- [MIT Introduction to Robotics](https://ocw.mit.edu/courses/2-12-introduction-to-robotics-fall-2005/) — Lecture notes, assignments, exams and projects.
+- [Hugging Face — Image-text-to-text](https://huggingface.co/docs/transformers/tasks/image_text_to_text) — Vision-language model tutorial; compute may cost.
+- [Sparks of Artificial General Intelligence — Early Experiments with GPT-4](https://arxiv.org/abs/2303.12712) — Open research paper presenting an early, contested interpretation of GPT-4 capabilities; not proof that AGI exists.
+- [n8n — Integrate AI](https://docs.n8n.io/build/integrate-ai.md) — Public workflow integration guide; hosted services may cost.
+- [LangChain Deep Agents Overview](https://docs.langchain.com/oss/python/deepagents/overview) — Agent architecture for multi-step tasks and research workflows; model usage may cost.
+- [Julia SciML Software Ecosystem](https://docs.sciml.ai/Overview/stable/overview/) — Scientific computing and machine learning methods.
+- [Microsoft Excel Help and Learning](https://support.microsoft.com/en-us/excel/) — Public instruction on formulas, data analysis and spreadsheets; software licenses may apply.
+- [Tableau Free Training Videos](https://www.tableau.com/learn/training) — Provider-listed free video training; some tools or accounts may require separate terms.
+- [Causal Inference: What If](https://miguelhernan.org/whatifbook) — Author-provided free textbook, code and data.
+- [Linux Foundation — Introduction to Linux](https://training.linuxfoundation.org/training/introduction-to-linux/) — Provider-listed free Linux course; registration may be required.
+- [CNCF Platforms White Paper](https://tag-app-delivery.cncf.io/whitepapers/platforms/) — Open technical guidance on internal platforms and platform engineering.
+- [Google Cloud Well-Architected Framework — Cost Optimization](https://docs.cloud.google.com/architecture/framework/cost-optimization) — Cloud cost management concepts; actual cloud services may cost.
+- [Three.js Custom BufferGeometry](https://threejs.org/manual/pages/custom-buffergeometry.html) — Construct and manipulate mesh geometry programmatically.
+- [MIT Advanced Projects in the Visual Arts — Personal Narrative](https://ocw.mit.edu/courses/4-366-advanced-projects-in-the-visual-arts-personal-narrative-spring-2004/) — Film and video production exercises and projects.
+- [MIT Entrepreneurial Finance](https://ocw.mit.edu/courses/15-431-entrepreneurial-finance-spring-2011/) — Study financing, valuation and startup funding decisions.
+- [MIT Scaling Entrepreneurial Ventures](https://ocw.mit.edu/courses/15-392-scaling-entrepreneurial-ventures-spring-2026/) — Public course material includes product development at scale and operations.
+- [MIT Oral Communication in the Earth, Atmospheric, and Planetary Sciences](https://ocw.mit.edu/courses/12-445-oral-communication-in-the-earth-atmospheric-and-planetary-sciences-fall-2010/) — Technical presentation practice and feedback.
+- [MIT Introduction to Network Models](https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/) — Complex networks, centrality, random graphs and diffusion.
+- [OpenStax — Overcoming Cognitive Biases and Engaging in Critical Reflection](https://openstax.org/books/introduction-philosophy/pages/2-2-overcoming-cognitive-biases-and-engaging-in-critical-reflection) — Public textbook section on reasoning biases.
+- [Obsidian Help — Getting Started](https://obsidian.md/help/) — Public guides for linked notes and personal knowledge management.
+- [Stanford Encyclopedia of Philosophy — Bounded Rationality](https://plato.stanford.edu/entries/bounded-rationality/) — Scholarly account of decision-making under cognitive constraints.
+- [MIT Making Science and Engineering Pictures](https://ocw.mit.edu/courses/res-10-001-making-science-and-engineering-pictures-a-practical-guide-to-presenting-your-work-spring-2026/) — Practical visual presentation of scientific and engineering work.

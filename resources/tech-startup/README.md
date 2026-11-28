@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=tech-startup#library) · [Curriculum](../../CURRICULUM.md)
 
-**15 distinct links · 23 populated subdomains**
+**17 distinct links · 25 populated subdomains**
 
 ## Entrepreneurship foundations
 
@@ -26,6 +26,12 @@
 
 - [Y Combinator Startup School](https://www.startupschool.org/)
 
+## Product management
+
+### Course
+
+- [MIT Scaling Entrepreneurial Ventures](https://ocw.mit.edu/courses/15-392-scaling-entrepreneurial-ventures-spring-2026/)
+
 ## Market research
 
 ### Book
@@ -43,6 +49,7 @@
 ### Course
 
 - [MIT Entrepreneurship Core Courses](https://ocw.mit.edu/course-lists/entrepreneurship-core-courses-5/)
+- [MIT Scaling Entrepreneurial Ventures](https://ocw.mit.edu/courses/15-392-scaling-entrepreneurial-ventures-spring-2026/)
 
 ## Business analytics
 
@@ -132,6 +139,12 @@
 
 - [Stanford eCorner](https://stvp.stanford.edu/ecorner)
 
+## Startup funding education
+
+### Course
+
+- [MIT Entrepreneurial Finance](https://ocw.mit.edu/courses/15-431-entrepreneurial-finance-spring-2011/)
+
 ## Startup foundations
 
 ### Course
@@ -154,11 +167,9 @@
 
 - [Harvard CS50 Computer Science for Business](https://cs50.harvard.edu/business/)
 
-<details><summary>Additional curriculum topics (3)</summary>
+<details><summary>Additional curriculum topics (1)</summary>
 
-- Product management
 - Lean startup methodology
-- Startup funding education
 
 These topics still require dedicated learning materials.
 

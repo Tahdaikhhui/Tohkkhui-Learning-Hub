@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=animation-vfx#library) · [Curriculum](../../CURRICULUM.md)
 
-**21 distinct links · 27 populated subdomains**
+**24 distinct links · 30 populated subdomains**
 
 ## Graphic design
 
@@ -22,6 +22,10 @@
 
 - [Inkscape Tutorials and Help](https://wiki.inkscape.org/wiki/Tutorials_and_help)
 
+### Course
+
+- [MIT Making Science and Engineering Pictures](https://ocw.mit.edu/courses/res-10-001-making-science-and-engineering-pictures-a-practical-guide-to-presenting-your-work-spring-2026/)
+
 ## Motion graphics
 
 ### Documentation
@@ -39,6 +43,12 @@
 ### Documentation
 
 - [Three.js Animation System](https://threejs.org/manual/pages/animation-system.html)
+
+## Modeling
+
+### Documentation
+
+- [Three.js Custom BufferGeometry](https://threejs.org/manual/pages/custom-buffergeometry.html)
 
 ## Texturing
 
@@ -81,6 +91,12 @@
 ### Video lessons
 
 - [DaVinci Resolve official training](https://www.blackmagicdesign.com/products/davinciresolve/training)
+
+## Cinematography
+
+### Course
+
+- [MIT Advanced Projects in the Visual Arts — Personal Narrative](https://ocw.mit.edu/courses/4-366-advanced-projects-in-the-visual-arts-personal-narrative-spring-2004/)
 
 ## Creative coding
 
@@ -163,6 +179,12 @@
 
 - [Audacity Guides](https://www.audacityteam.org/help/)
 
+## Portfolio development
+
+### Course
+
+- [MIT Advanced Projects in the Visual Arts — Personal Narrative](https://ocw.mit.edu/courses/4-366-advanced-projects-in-the-visual-arts-personal-narrative-spring-2004/)
+
 ## Digital art
 
 ### Documentation
@@ -176,13 +198,10 @@
 - [GIMP manual](https://docs.gimp.org/3.2/en/)
 - [GIMP community tutorials](https://www.gimp.org/tutorials/)
 
-<details><summary>Additional curriculum topics (5)</summary>
+<details><summary>Additional curriculum topics (2)</summary>
 
 - Typography
 - Blender
-- Modeling
-- Cinematography
-- Portfolio development
 
 These topics still require dedicated learning materials.
 

@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=machine-learning#library) · [Curriculum](../../CURRICULUM.md)
 
-**32 distinct links · 26 populated subdomains**
+**33 distinct links · 27 populated subdomains**
 
 ## Mathematical foundations
 
@@ -160,6 +160,12 @@
 
 - [Google ML Crash Course — Production ML Systems](https://developers.google.com/machine-learning/crash-course/production-ml-systems)
 
+## Scientific machine learning
+
+### Documentation
+
+- [Julia SciML Software Ecosystem](https://docs.sciml.ai/Overview/stable/overview/)
+
 ## Research implementation
 
 ### Book
@@ -189,14 +195,6 @@
 ### Documentation
 
 - [JAX documentation](https://docs.jax.dev/en/latest/)
-
-<details><summary>Additional curriculum topics (1)</summary>
-
-- Scientific machine learning
-
-These topics still require dedicated learning materials.
-
-</details>
 
 ---
 

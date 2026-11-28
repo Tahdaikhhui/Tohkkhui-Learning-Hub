@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=programming#library) · [Curriculum](../../CURRICULUM.md)
 
-**48 distinct links · 39 populated subdomains**
+**49 distinct links · 40 populated subdomains**
 
 ## Python
 
@@ -221,6 +221,12 @@
 
 - [Pro Git](https://git-scm.com/book/en/v2)
 
+## Clean code
+
+### Documentation
+
+- [Refactoring Guru — Catalog of Refactoring](https://refactoring.guru/refactoring/catalog)
+
 ## Software architecture
 
 ### Book
@@ -284,14 +290,6 @@
 ### Documentation
 
 - [Refactoring Guru design patterns](https://refactoring.guru/design-patterns)
-
-<details><summary>Additional curriculum topics (1)</summary>
-
-- Clean code
-
-These topics still require dedicated learning materials.
-
-</details>
 
 ---
 

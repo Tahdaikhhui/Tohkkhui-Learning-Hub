@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=system-thinking#library) · [Curriculum](../../CURRICULUM.md)
 
-**16 distinct links · 19 populated subdomains**
+**20 distinct links · 23 populated subdomains**
 
 ## Systems thinking
 
@@ -27,6 +27,12 @@
 ### Course
 
 - [MIT Introduction to System Dynamics](https://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/)
+
+## Network science
+
+### Course
+
+- [MIT Introduction to Network Models](https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/)
 
 ## Decision theory
 
@@ -58,6 +64,18 @@
 
 - [Stanford Encyclopedia of Philosophy — Scientific Method](https://plato.stanford.edu/entries/scientific-method/)
 
+## Cognitive biases
+
+### Book chapter
+
+- [OpenStax — Overcoming Cognitive Biases and Engaging in Critical Reflection](https://openstax.org/books/introduction-philosophy/pages/2-2-overcoming-cognitive-biases-and-engaging-in-critical-reflection)
+
+## Mental models
+
+### Research & essays
+
+- [Stanford Encyclopedia of Philosophy — Bounded Rationality](https://plato.stanford.edu/entries/bounded-rationality/)
+
 ## Probabilistic thinking
 
 ### Book
@@ -81,6 +99,12 @@
 ### Research & essays
 
 - [Stanford Encyclopedia of Philosophy — Philosophy of Technology](https://plato.stanford.edu/entries/technology/)
+
+## Knowledge management
+
+### Documentation
+
+- [Obsidian Help — Getting Started](https://obsidian.md/help/)
 
 ## Learning science
 
@@ -119,13 +143,9 @@
 - [NetLogo Web](https://www.netlogoweb.org/)
 - [Seeing Theory](https://seeing-theory.brown.edu/)
 
-<details><summary>Additional curriculum topics (5)</summary>
+<details><summary>Additional curriculum topics (1)</summary>
 
-- Network science
-- Cognitive biases
-- Mental models
 - First-principles reasoning
-- Knowledge management
 
 These topics still require dedicated learning materials.
 

@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=ai#library) · [Curriculum](../../CURRICULUM.md)
 
-**20 distinct links · 22 populated subdomains**
+**25 distinct links · 27 populated subdomains**
 
 ## AI foundations
 
@@ -11,6 +11,13 @@
 - [Elements of AI](https://www.elementsofai.com/)
 - [MIT Artificial Intelligence](https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/)
 - [Harvard CS50 Artificial Intelligence](https://cs50.harvard.edu/ai/)
+
+## History of artificial intelligence
+
+### Research & essays
+
+- [Computer History Museum — AI and Robotics Timeline](https://www.computerhistory.org/timeline/ai-robotics/)
+- [Stanford Encyclopedia of Philosophy — Artificial Intelligence](https://plato.stanford.edu/entries/artificial-intelligence/)
 
 ## Search algorithms
 
@@ -29,6 +36,12 @@
 ### Course
 
 - [Harvard CS50 Artificial Intelligence](https://cs50.harvard.edu/ai/)
+
+## Expert systems
+
+### Research & essays
+
+- [Stanford Encyclopedia of Philosophy — Artificial Intelligence](https://plato.stanford.edu/entries/artificial-intelligence/)
 
 ## Natural language processing
 
@@ -79,6 +92,12 @@
 
 - [Hugging Face Transformers](https://huggingface.co/docs/transformers/index)
 
+## Multimodal AI
+
+### Documentation
+
+- [Hugging Face — Image-text-to-text](https://huggingface.co/docs/transformers/tasks/image_text_to_text)
+
 ## Prompt engineering
 
 ### Documentation
@@ -122,11 +141,23 @@
 
 - [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/)
 
+## Robotics
+
+### Course
+
+- [MIT Introduction to Robotics](https://ocw.mit.edu/courses/2-12-introduction-to-robotics-fall-2005/)
+
 ## Reinforcement learning foundations
 
 ### Course
 
 - [Spinning Up in Deep RL](https://spinningup.openai.com/en/latest/)
+
+## Artificial general intelligence research
+
+### Research & essays
+
+- [Sparks of Artificial General Intelligence — Early Experiments with GPT-4](https://arxiv.org/abs/2303.12712)
 
 ## AI research methodology
 
@@ -151,18 +182,6 @@
 ### Course
 
 - [Spinning Up in Deep RL](https://spinningup.openai.com/en/latest/)
-
-<details><summary>Additional curriculum topics (5)</summary>
-
-- History of artificial intelligence
-- Expert systems
-- Multimodal AI
-- Robotics
-- Artificial general intelligence research
-
-These topics still require dedicated learning materials.
-
-</details>
 
 ---
 

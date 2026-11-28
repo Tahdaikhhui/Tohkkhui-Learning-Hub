@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=data-science#library) · [Curriculum](../../CURRICULUM.md)
 
-**26 distinct links · 26 populated subdomains**
+**29 distinct links · 29 populated subdomains**
 
 ## Python for data science
 
@@ -96,11 +96,23 @@
 
 - [Microsoft Learn Power BI](https://learn.microsoft.com/en-us/training/powerplatform/power-bi)
 
+## Excel
+
+### Documentation
+
+- [Microsoft Excel Help and Learning](https://support.microsoft.com/en-us/excel/)
+
 ## Power BI
 
 ### Course
 
 - [Microsoft Learn Power BI](https://learn.microsoft.com/en-us/training/powerplatform/power-bi)
+
+## Tableau learning resources
+
+### Video lessons
+
+- [Tableau Free Training Videos](https://www.tableau.com/learn/training)
 
 ## Statistical inference
 
@@ -113,6 +125,12 @@
 ### Book
 
 - [The Turing Way](https://book.the-turing-way.org/)
+
+## Causal inference
+
+### Book
+
+- [Causal Inference: What If](https://miguelhernan.org/whatifbook)
 
 ## Time-series analysis
 
@@ -143,6 +161,7 @@
 ### Book
 
 - [The Turing Way](https://book.the-turing-way.org/)
+- [Causal Inference: What If](https://miguelhernan.org/whatifbook)
 
 ## R
 
@@ -179,16 +198,6 @@
 ### Documentation
 
 - [From Data to Viz](https://www.data-to-viz.com/)
-
-<details><summary>Additional curriculum topics (3)</summary>
-
-- Excel
-- Tableau learning resources
-- Causal inference
-
-These topics still require dedicated learning materials.
-
-</details>
 
 ---
 

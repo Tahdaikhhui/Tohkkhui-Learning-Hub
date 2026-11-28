@@ -1,0 +1,233 @@
+{
+  "date": "2026-11-28",
+  "scope": "Public destination pages retrieved; provider course and textbook descriptions inspected. No independent audio playback, account-specific or nested-course verification. Cross references to previous entries are not new verification claims.",
+  "newPages": [
+    {
+      "url": "https://refactoring.guru/refactoring/catalog",
+      "title": "Refactoring Guru — Catalog of Refactoring",
+      "domain": "programming",
+      "topic": "Clean code",
+      "basis": "Public explanations of code smells and refactoring techniques; optional paid books."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/security/fundamentals/",
+      "title": "Azure Security Fundamentals",
+      "domain": "cybersecurity",
+      "topic": "Cloud security",
+      "basis": "Shared responsibility and cloud security controls; cloud use may cost."
+    },
+    {
+      "url": "https://www.nist.gov/publications/guide-malware-incident-prevention-and-handling-desktops-and-laptops",
+      "title": "NIST Guide to Malware Incident Prevention and Handling",
+      "domain": "cybersecurity",
+      "topic": "Malware analysis fundamentals",
+      "basis": "Defensive malware incident guidance."
+    },
+    {
+      "url": "https://github.com/NationalSecurityAgency/ghidra",
+      "title": "Ghidra — Official Project and Learning Materials",
+      "domain": "cybersecurity",
+      "topic": "Reverse engineering in controlled environments",
+      "basis": "Open-source reverse engineering framework and documentation; use only permitted samples in isolated environments."
+    },
+    {
+      "url": "https://www.computerhistory.org/timeline/ai-robotics/",
+      "title": "Computer History Museum — AI and Robotics Timeline",
+      "domain": "ai",
+      "topic": "History of artificial intelligence",
+      "basis": "Historical milestones in AI and robotics."
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/artificial-intelligence/",
+      "title": "Stanford Encyclopedia of Philosophy — Artificial Intelligence",
+      "domain": "ai",
+      "topic": "Expert systems",
+      "basis": "Scholarly overview of AI, reasoning and historical approaches including expert systems."
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/2-12-introduction-to-robotics-fall-2005/",
+      "title": "MIT Introduction to Robotics",
+      "domain": "ai",
+      "topic": "Robotics",
+      "basis": "Lecture notes, assignments, exams and projects."
+    },
+    {
+      "url": "https://huggingface.co/docs/transformers/tasks/image_text_to_text",
+      "title": "Hugging Face — Image-text-to-text",
+      "domain": "ai",
+      "topic": "Multimodal AI",
+      "basis": "Vision-language model tutorial; compute may cost."
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.12712",
+      "title": "Sparks of Artificial General Intelligence — Early Experiments with GPT-4",
+      "domain": "ai",
+      "topic": "Artificial general intelligence research",
+      "basis": "Open research paper presenting an early, contested interpretation of GPT-4 capabilities; not proof that AGI exists."
+    },
+    {
+      "url": "https://docs.n8n.io/build/integrate-ai.md",
+      "title": "n8n — Integrate AI",
+      "domain": "ai-agents",
+      "topic": "Enterprise automation",
+      "basis": "Public workflow integration guide; hosted services may cost."
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/deepagents/overview",
+      "title": "LangChain Deep Agents Overview",
+      "domain": "ai-agents",
+      "topic": "Research agents",
+      "basis": "Agent architecture for multi-step tasks and research workflows; model usage may cost."
+    },
+    {
+      "url": "https://docs.sciml.ai/Overview/stable/overview/",
+      "title": "Julia SciML Software Ecosystem",
+      "domain": "machine-learning",
+      "topic": "Scientific machine learning",
+      "basis": "Scientific computing and machine learning methods."
+    },
+    {
+      "url": "https://support.microsoft.com/en-us/excel/",
+      "title": "Microsoft Excel Help and Learning",
+      "domain": "data-science",
+      "topic": "Excel",
+      "basis": "Public instruction on formulas, data analysis and spreadsheets; software licenses may apply."
+    },
+    {
+      "url": "https://www.tableau.com/learn/training",
+      "title": "Tableau Free Training Videos",
+      "domain": "data-science",
+      "topic": "Tableau learning resources",
+      "basis": "Provider-listed free video training; some tools or accounts may require separate terms."
+    },
+    {
+      "url": "https://miguelhernan.org/whatifbook",
+      "title": "Causal Inference: What If",
+      "domain": "data-science",
+      "topic": "Causal inference",
+      "basis": "Author-provided free textbook, code and data."
+    },
+    {
+      "url": "https://training.linuxfoundation.org/training/introduction-to-linux/",
+      "title": "Linux Foundation — Introduction to Linux",
+      "domain": "cloud-devops",
+      "topic": "System administration",
+      "basis": "Provider-listed free Linux course; registration may be required."
+    },
+    {
+      "url": "https://tag-app-delivery.cncf.io/whitepapers/platforms/",
+      "title": "CNCF Platforms White Paper",
+      "domain": "cloud-devops",
+      "topic": "Platform engineering",
+      "basis": "Open technical guidance on internal platforms and platform engineering."
+    },
+    {
+      "url": "https://docs.cloud.google.com/architecture/framework/cost-optimization",
+      "title": "Google Cloud Well-Architected Framework — Cost Optimization",
+      "domain": "cloud-devops",
+      "topic": "Cost management",
+      "basis": "Cloud cost management concepts; actual cloud services may cost."
+    },
+    {
+      "url": "https://threejs.org/manual/pages/custom-buffergeometry.html",
+      "title": "Three.js Custom BufferGeometry",
+      "domain": "animation-vfx",
+      "topic": "Modeling",
+      "basis": "Construct and manipulate mesh geometry programmatically."
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/4-366-advanced-projects-in-the-visual-arts-personal-narrative-spring-2004/",
+      "title": "MIT Advanced Projects in the Visual Arts — Personal Narrative",
+      "domain": "animation-vfx",
+      "topic": "Cinematography",
+      "basis": "Film and video production exercises and projects."
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/15-431-entrepreneurial-finance-spring-2011/",
+      "title": "MIT Entrepreneurial Finance",
+      "domain": "tech-startup",
+      "topic": "Startup funding education",
+      "basis": "Study financing, valuation and startup funding decisions."
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/15-392-scaling-entrepreneurial-ventures-spring-2026/",
+      "title": "MIT Scaling Entrepreneurial Ventures",
+      "domain": "tech-startup",
+      "topic": "Product management",
+      "basis": "Public course material includes product development at scale and operations."
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/12-445-oral-communication-in-the-earth-atmospheric-and-planetary-sciences-fall-2010/",
+      "title": "MIT Oral Communication in the Earth, Atmospheric, and Planetary Sciences",
+      "domain": "interview-prep",
+      "topic": "Technical presentations",
+      "basis": "Technical presentation practice and feedback."
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/1-022-introduction-to-network-models-fall-2018/",
+      "title": "MIT Introduction to Network Models",
+      "domain": "system-thinking",
+      "topic": "Network science",
+      "basis": "Complex networks, centrality, random graphs and diffusion."
+    },
+    {
+      "url": "https://openstax.org/books/introduction-philosophy/pages/2-2-overcoming-cognitive-biases-and-engaging-in-critical-reflection",
+      "title": "OpenStax — Overcoming Cognitive Biases and Engaging in Critical Reflection",
+      "domain": "system-thinking",
+      "topic": "Cognitive biases",
+      "basis": "Public textbook section on reasoning biases."
+    },
+    {
+      "url": "https://obsidian.md/help/",
+      "title": "Obsidian Help — Getting Started",
+      "domain": "system-thinking",
+      "topic": "Knowledge management",
+      "basis": "Public guides for linked notes and personal knowledge management."
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/bounded-rationality/",
+      "title": "Stanford Encyclopedia of Philosophy — Bounded Rationality",
+      "domain": "system-thinking",
+      "topic": "Mental models",
+      "basis": "Scholarly account of decision-making under cognitive constraints."
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/res-10-001-making-science-and-engineering-pictures-a-practical-guide-to-presenting-your-work-spring-2026/",
+      "title": "MIT Making Science and Engineering Pictures",
+      "domain": "animation-vfx",
+      "topic": "Visual communication",
+      "basis": "Practical visual presentation of scientific and engineering work."
+    }
+  ],
+  "distinct": 323,
+  "placements": 491,
+  "filled": 403,
+  "total": 408,
+  "remainingTopics": [
+    [
+      "blockchain",
+      [
+        "Blockchain research"
+      ]
+    ],
+    [
+      "animation-vfx",
+      [
+        "Typography",
+        "Blender"
+      ]
+    ],
+    [
+      "tech-startup",
+      [
+        "Lean startup methodology"
+      ]
+    ],
+    [
+      "system-thinking",
+      [
+        "First-principles reasoning"
+      ]
+    ]
+  ]
+}

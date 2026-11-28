@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=interview-prep#library) · [Curriculum](../../CURRICULUM.md)
 
-**18 distinct links · 18 populated subdomains**
+**19 distinct links · 19 populated subdomains**
 
 ## Technical interview preparation
 
@@ -51,6 +51,10 @@
 
 - [UC Berkeley Interview Process Overview](https://www.career.berkeley.edu/prepare-for-success/interviewing/)
 
+### Course
+
+- [MIT Oral Communication in the Earth, Atmospheric, and Planetary Sciences](https://ocw.mit.edu/courses/12-445-oral-communication-in-the-earth-atmospheric-and-planetary-sciences-fall-2010/)
+
 ## Resume development
 
 ### Documentation
@@ -81,6 +85,12 @@
 ### Practice
 
 - [CSES Problem Set](https://cses.fi/problemset/)
+
+## Technical presentations
+
+### Course
+
+- [MIT Oral Communication in the Earth, Atmospheric, and Planetary Sciences](https://ocw.mit.edu/courses/12-445-oral-communication-in-the-earth-atmospheric-and-planetary-sciences-fall-2010/)
 
 ## Workplace skills
 
@@ -130,14 +140,6 @@
 ### Book
 
 - [The Debugging Book](https://www.debuggingbook.org/)
-
-<details><summary>Additional curriculum topics (1)</summary>
-
-- Technical presentations
-
-These topics still require dedicated learning materials.
-
-</details>
 
 ---
 

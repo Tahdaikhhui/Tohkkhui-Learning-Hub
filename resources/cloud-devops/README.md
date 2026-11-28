@@ -2,13 +2,19 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=cloud-devops#library) · [Curriculum](../../CURRICULUM.md)
 
-**21 distinct links · 27 populated subdomains**
+**24 distinct links · 30 populated subdomains**
 
 ## Linux
 
 ### Documentation
 
 - [Linux Kernel documentation](https://www.kernel.org/doc/html/latest/)
+
+## System administration
+
+### Course
+
+- [Linux Foundation — Introduction to Linux](https://training.linuxfoundation.org/training/introduction-to-linux/)
 
 ## Networking
 
@@ -129,6 +135,12 @@
 
 - [Azure Cloud Design Patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns/)
 
+## Platform engineering
+
+### Research & essays
+
+- [CNCF Platforms White Paper](https://tag-app-delivery.cncf.io/whitepapers/platforms/)
+
 ## Performance optimization
 
 ### Documentation
@@ -138,6 +150,12 @@
 ### Course
 
 - [MIT Performance Engineering of Software Systems](https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/)
+
+## Cost management
+
+### Documentation
+
+- [Google Cloud Well-Architected Framework — Cost Optimization](https://docs.cloud.google.com/architecture/framework/cost-optimization)
 
 ## Containers
 
@@ -178,16 +196,6 @@
 ### Documentation
 
 - [Ansible getting started](https://docs.ansible.com/projects/ansible/latest/getting_started/index.html)
-
-<details><summary>Additional curriculum topics (3)</summary>
-
-- System administration
-- Platform engineering
-- Cost management
-
-These topics still require dedicated learning materials.
-
-</details>
 
 ---
 
