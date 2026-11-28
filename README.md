@@ -77,13 +77,13 @@ Choose one meaningful outcome. Study actively, recall what you learned without n
 
 <img src="assets/wolf-mark.svg" width="108" alt="Geometric network wolf emblem" align="right">
 
-TOHKHHUI takes its name from the Marma language of the Indigenous Marma community in the Chittagong Hill Tracts of Bangladesh. As explained by the creator, the word refers to a wild dog or hyena.
+I chose the name TOHKHHUI from the Marma language of the Indigenous Marma community in the Chittagong Hill Tracts of Bangladesh. In Marma, the word refers to a wild dog or hyena.
 
-The name honours those who pursue education amid hardship, limited resources and even opposition. As a wild creature searches for sustenance, an independent learner seeks knowledge with determination, adaptability and patience. The pursuit is not about domination: it is about understanding, dignity and the freedom to shape one's own life.
+To me, it represents the independent learner who pursues knowledge with the same determination with which a creature in the wild seeks survival. It honours those who continue their education amid poverty, hardship, limited guidance and opposition, not because struggle is noble in itself, but because the freedom to learn is worth defending.
 
 **Curiosity → Connection → Understanding → Independence**
 
-The geometric wolf emblem and particle animation are visual interpretations of this philosophy, rather than a literal translation or a depiction of a particular animal species. The deeper purpose is to turn personal struggle into shared opportunity, making education more accessible for those who follow.
+I built TOHKHHUI to turn the solitary pursuit of knowledge into shared opportunity. The geometric wolf is a visual expression of that spirit, not a literal depiction of the animal named by the word.
 
 [Read the complete philosophy](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/about.html)
 

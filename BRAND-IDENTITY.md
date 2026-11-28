@@ -10,4 +10,4 @@ Local Chromium visual prototype test (same wolf geometry and animation CSS, reco
 
 ## Cultural origin and interpretation
 
-The creator identifies TOHKHHUI as a Marma word from the Indigenous Marma community of Bangladesh's Chittagong Hill Tracts, referring to a wild dog or hyena. This creator-supplied meaning is the cultural basis of the name. The geometric wolf is a symbolic visual interpretation, not a literal species identification. The central philosophy honours people who seek education in the face of adversity and turn knowledge into shared opportunity. The linguistic gloss has not been independently verified.
+TOHKHHUI draws its name from Marma, the language of the Indigenous Marma community in Bangladesh's Chittagong Hill Tracts. The project's intended meaning is wild dog or hyena. The geometric wolf is a symbolic visual interpretation, not a literal species identification. The central philosophy honours people who seek education in the face of adversity and turn knowledge into shared opportunity. The Marma gloss is supplied by the project owner and has not been independently verified.
