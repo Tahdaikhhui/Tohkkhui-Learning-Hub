@@ -77,13 +77,15 @@ Choose one meaningful outcome. Study actively, recall what you learned without n
 
 <img src="assets/wolf-mark.svg" width="108" alt="Geometric network wolf emblem" align="right">
 
-I chose the name TOHKHHUI from the Marma language of the Indigenous Marma community in the Chittagong Hill Tracts of Bangladesh. In Marma, the word refers to a wild dog or hyena.
+TOHKHHUI is a word from Marma, the language of the Indigenous Marma community of the Chittagong Hill Tracts in Bangladesh, meaning a wild dog or hyena. The project grew out of the lived reality of seeking an education in the hills, where access to learning and modern infrastructure can be severely limited.
 
-To me, it represents the independent learner who pursues knowledge with the same determination with which a creature in the wild seeks survival. It honours those who continue their education amid poverty, hardship, limited guidance and opposition, not because struggle is noble in itself, but because the freedom to learn is worth defending.
+> While much of the twenty-first century debates artificial intelligence and the future of technology, some children in remote hill settlements must still walk long distances simply to reach a classroom. The distance is not a measure of human potential, but of unequal opportunity.
+
+Like a creature in the wild searching for sustenance, the independent learner pursues knowledge with determination, adaptability and patience. The hunger is not for conquest, but for understanding, dignity and freedom. The geometric wolf is a visual expression of that resolve.
 
 **Curiosity → Connection → Understanding → Independence**
 
-I built TOHKHHUI to turn the solitary pursuit of knowledge into shared opportunity. The geometric wolf is a visual expression of that spirit, not a literal depiction of the animal named by the word.
+TOHKHHUI exists to turn the struggle for knowledge into shared opportunity, so that future generations can devote more of their energy to learning and less to fighting for the right to learn.
 
 [Read the complete philosophy](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/about.html)
 
