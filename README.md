@@ -18,6 +18,8 @@ Education should never be limited by where someone comes from, what they can aff
 
 Explore free courses, books, lectures, practical projects, and structured learning pathways. Develop real skills, question assumptions, connect ideas across disciplines, and gradually become the architect of your own education.
 
+[Read the full philosophy of TOHKHHUI](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#method) — why access matters, how information becomes understanding, and what it means to learn independently.
+
 ## 02 / The knowledge network
 
 <img src="assets/ecosystem-index.svg" alt="375 active learning links, 15 domains, 408 curriculum topics, 75 roadmap stages" width="100%">
