@@ -1,6 +1,14 @@
 # Systems Thinking
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#library)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#library) · [Roadmaps](../../CURRICULUM.md)
+
+## Learning roadmap
+
+- **Start from zero:** Draw a feedback loop from everyday life.
+- **Foundation:** Identify stocks, flows, delays and assumptions.
+- **Intermediate:** Model a small system and change one assumption at a time.
+- **Advanced:** Compare simulation, network effects, decisions and unintended consequences.
+- **Professional & research:** Write a reproducible systems case study with sensitivity analysis.
 
 ## System dynamics
 
@@ -21,6 +29,7 @@
 ## Simulation
 
 - [NetLogo Web](https://www.netlogoweb.org/)
+- [Seeing Theory](https://seeing-theory.brown.edu/)
 
 ---
 

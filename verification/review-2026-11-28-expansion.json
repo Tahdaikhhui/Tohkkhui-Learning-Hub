@@ -1,0 +1,395 @@
+{
+  "date": "2026-11-28",
+  "previousDistinct": 91,
+  "newDistinct": 39,
+  "scope": "New entry pages inspected via public web retrieval. Earlier collection retained without blanket re-verification. Institutional English-language course and playlist title evidence, not independent audio playback.",
+  "records": [
+    {
+      "url": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/video_galleries/lecture-videos/",
+      "title": "MIT Mathematics for Computer Science — lectures",
+      "domain": "cs-fundamentals",
+      "topic": "Discrete mathematics",
+      "format": "Video lessons",
+      "checked": "2026-11-28",
+      "evidence": "MIT course gallery"
+    },
+    {
+      "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63EdVPNLG3ToM6LaEUuStEY",
+      "title": "MIT 6.006 Introduction to Algorithms — Spring 2020",
+      "domain": "cs-fundamentals",
+      "topic": "Algorithms",
+      "format": "Video lessons",
+      "checked": "2026-11-28",
+      "evidence": "YouTube playlist title and MIT 2020 gallery"
+    },
+    {
+      "url": "https://www.cs.cmu.edu/~213/schedule.html",
+      "title": "CMU Introduction to Computer Systems — public schedule",
+      "domain": "cs-fundamentals",
+      "topic": "Computer systems",
+      "format": "Course",
+      "checked": "2026-11-28",
+      "evidence": "CMU course schedule"
+    },
+    {
+      "url": "https://www.kernel.org/doc/html/latest/",
+      "title": "Linux Kernel documentation",
+      "domain": "cs-fundamentals",
+      "topic": "Operating systems",
+      "format": "Documentation",
+      "checked": "2026-11-28",
+      "evidence": "Kernel documentation contents"
+    },
+    {
+      "url": "https://cs50.harvard.edu/scratch/",
+      "title": "Harvard CS50 Scratch",
+      "domain": "programming",
+      "topic": "Visual programming",
+      "format": "Course",
+      "checked": "2026-11-28",
+      "evidence": "Harvard OpenCourseWare"
+    },
+    {
+      "url": "https://www.learnpython.org/",
+      "title": "Learn Python interactive tutorial",
+      "domain": "programming",
+      "topic": "Python",
+      "format": "Practice",
+      "checked": "2026-11-28",
+      "evidence": "Public tutorial index"
+    },
+    {
+      "url": "https://www.learn-cpp.org/",
+      "title": "Learn C++ interactive tutorial",
+      "domain": "programming",
+      "topic": "C++",
+      "format": "Practice",
+      "checked": "2026-11-28",
+      "evidence": "Public tutorial index"
+    },
+    {
+      "url": "https://www.learnjavaonline.org/",
+      "title": "Learn Java interactive tutorial",
+      "domain": "programming",
+      "topic": "Java",
+      "format": "Practice",
+      "checked": "2026-11-28",
+      "evidence": "Public tutorial index"
+    },
+    {
+      "url": "https://www.learn-js.org/",
+      "title": "Learn JavaScript interactive tutorial",
+      "domain": "programming",
+      "topic": "JavaScript",
+      "format": "Practice",
+      "checked": "2026-11-28",
+      "evidence": "Public tutorial index"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/",
+      "title": "Microsoft C# language guide",
+      "domain": "programming",
+      "topic": "C#",
+      "format": "Documentation",
+      "checked": "2026-11-28",
+      "evidence": "Microsoft Learn public guide"
+    },
+    {
+      "url": "https://lua.org/pil/contents.html",
+      "title": "Programming in Lua — first edition",
+      "domain": "programming",
+      "topic": "Lua",
+      "format": "Book",
+      "checked": "2026-11-28",
+      "evidence": "Author book contents"
+    },
+    {
+      "url": "https://www.debuggingbook.org/",
+      "title": "The Debugging Book",
+      "domain": "programming",
+      "topic": "Debugging",
+      "format": "Book",
+      "checked": "2026-11-28",
+      "evidence": "Public book contents"
+    },
+    {
+      "url": "https://www.fuzzingbook.org/",
+      "title": "The Fuzzing Book",
+      "domain": "programming",
+      "topic": "Software testing",
+      "format": "Book",
+      "checked": "2026-11-28",
+      "evidence": "Public book contents"
+    },
+    {
+      "url": "https://cs50.harvard.edu/sql/",
+      "title": "Harvard CS50 SQL",
+      "domain": "programming",
+      "topic": "SQL",
+      "format": "Course",
+      "checked": "2026-11-28",
+      "evidence": "Harvard OpenCourseWare"
+    },
+    {
+      "url": "https://cs50.harvard.edu/sql/",
+      "title": "Harvard CS50 SQL",
+      "domain": "data-science",
+      "topic": "SQL",
+      "format": "Course",
+      "checked": "2026-11-28",
+      "evidence": "Harvard OpenCourseWare"
+    },
+    {
+      "url": "https://cs50.harvard.edu/web/",
+      "title": "Harvard CS50 Web Programming",
+      "domain": "web-development",
+      "topic": "Full stack",
+      "format": "Course",
+      "checked": "2026-11-28",
+      "evidence": "Harvard OpenCourseWare"
+    },
+    {
+      "url": "https://cs50.harvard.edu/cybersecurity/",
+      "title": "Harvard CS50 Cybersecurity",
+      "domain": "cybersecurity",
+      "topic": "Security foundations",
+      "format": "Course",
+      "checked": "2026-11-28",
+      "evidence": "Harvard free self-study course"
+    },
+    {
+      "url": "https://www.nist.gov/cyberframework",
+      "title": "NIST Cybersecurity Framework",
+      "domain": "cybersecurity",
+      "topic": "Governance and risk",
+      "format": "Documentation",
+      "checked": "2026-11-28",
+      "evidence": "NIST official resource"
+    },
+    {
+      "url": "https://asvs.owasp.org/",
+      "title": "OWASP ASVS",
+      "domain": "cybersecurity",
+      "topic": "Application security",
+      "format": "Documentation",
+      "checked": "2026-11-28",
+      "evidence": "Official standard overview"
+    },
+    {
+      "url": "https://cheatsheetseries.owasp.org/",
+      "title": "OWASP Cheat Sheet Series",
+      "domain": "cybersecurity",
+      "topic": "Secure development",
+      "format": "Documentation",
+      "checked": "2026-11-28",
+      "evidence": "Public documentation index"
+    },
+    {
+      "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rOaMFbaqxPDoLWjDaRAdP9D",
+      "title": "Stanford CS224N — Spring 2024 lectures",
+      "domain": "ai",
+      "topic": "Natural language processing",
+      "format": "Video lessons",
+      "checked": "2026-11-28",
+      "evidence": "Stanford official page identifies free playlist; YouTube title checked"
+    },
+    {
+      "url": "https://academy.langchain.com/",
+      "title": "LangChain Academy",
+      "domain": "ai-agents",
+      "topic": "Agent frameworks",
+      "format": "Course",
+      "checked": "2026-11-28",
+      "evidence": "Provider FAQ explicitly states course content is free"
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "title": "LangGraph overview",
+      "domain": "ai-agents",
+      "topic": "Agent frameworks",
+      "format": "Documentation",
+      "checked": "2026-11-28",
+      "evidence": "Official documentation"
+    },
+    {
+      "url": "https://www.deeplearningbook.org/",
+      "title": "Deep Learning — Goodfellow, Bengio and Courville",
+      "domain": "machine-learning",
+      "topic": "Deep learning",
+      "format": "Book",
+      "checked": "2026-11-28",
+      "evidence": "Author site explicitly identifies free full text"
+    },
+    {
+      "url": "https://scikit-learn.org/stable/auto_examples/index.html",
+      "title": "scikit-learn example gallery",
+      "domain": "machine-learning",
+      "topic": "Model evaluation",
+      "format": "Practice",
+      "checked": "2026-11-28",
+      "evidence": "Public example gallery"
+    },
+    {
+      "url": "https://seeing-theory.brown.edu/",
+      "title": "Seeing Theory",
+      "domain": "data-science",
+      "topic": "Statistics",
+      "format": "Practice",
+      "checked": "2026-11-28",
+      "evidence": "Brown University chapter index"
+    },
+    {
+      "url": "https://www.openintro.org/book/ims/",
+      "title": "Introduction to Modern Statistics",
+      "domain": "data-science",
+      "topic": "Statistics",
+      "format": "Book",
+      "checked": "2026-11-28",
+      "evidence": "OpenIntro book page"
+    },
+    {
+      "url": "https://www.probabilitycourse.com/",
+      "title": "Probability, Statistics and Random Processes",
+      "domain": "data-science",
+      "topic": "Probability",
+      "format": "Book",
+      "checked": "2026-11-28",
+      "evidence": "Public textbook page"
+    },
+    {
+      "url": "https://www.data-to-viz.com/",
+      "title": "From Data to Viz",
+      "domain": "data-science",
+      "topic": "Visualization",
+      "format": "Documentation",
+      "checked": "2026-11-28",
+      "evidence": "Public educational decision tree"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/training/paths/az-400-work-git-for-enterprise-devops/",
+      "title": "Microsoft Learn — Development for Enterprise DevOps",
+      "domain": "cloud-devops",
+      "topic": "CI/CD",
+      "format": "Course",
+      "checked": "2026-11-28",
+      "evidence": "Microsoft module index"
+    },
+    {
+      "url": "https://docs.ansible.com/projects/ansible/latest/getting_started/index.html",
+      "title": "Ansible getting started",
+      "domain": "cloud-devops",
+      "topic": "Configuration management",
+      "format": "Documentation",
+      "checked": "2026-11-28",
+      "evidence": "Official redirected documentation"
+    },
+    {
+      "url": "https://prometheus.io/docs/introduction/first_steps/",
+      "title": "Prometheus first steps",
+      "domain": "cloud-devops",
+      "topic": "Monitoring",
+      "format": "Documentation",
+      "checked": "2026-11-28",
+      "evidence": "Official redirected documentation"
+    },
+    {
+      "url": "https://opentelemetry.io/docs/",
+      "title": "OpenTelemetry documentation",
+      "domain": "cloud-devops",
+      "topic": "Observability",
+      "format": "Documentation",
+      "checked": "2026-11-28",
+      "evidence": "Official documentation"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+      "title": "Azure Cloud Design Patterns",
+      "domain": "system-design",
+      "topic": "Cloud patterns",
+      "format": "Documentation",
+      "checked": "2026-11-28",
+      "evidence": "Microsoft public architecture guide"
+    },
+    {
+      "url": "https://aosabook.org/en/",
+      "title": "The Architecture of Open Source Applications",
+      "domain": "system-design",
+      "topic": "Architecture case studies",
+      "format": "Book",
+      "checked": "2026-11-28",
+      "evidence": "Public book contents"
+    },
+    {
+      "url": "https://pdos.csail.mit.edu/6.824/",
+      "title": "MIT 6.5840 Distributed Systems",
+      "domain": "system-design",
+      "topic": "Distributed systems",
+      "format": "Course",
+      "checked": "2026-11-28",
+      "evidence": "MIT official course page"
+    },
+    {
+      "url": "https://ethereum.org/learn/",
+      "title": "Ethereum learning guide",
+      "domain": "blockchain",
+      "topic": "Ethereum foundations",
+      "format": "Documentation",
+      "checked": "2026-11-28",
+      "evidence": "Public learning guide"
+    },
+    {
+      "url": "https://ethereum.org/developers/tutorials/",
+      "title": "Ethereum development tutorials",
+      "domain": "blockchain",
+      "topic": "Application development",
+      "format": "Practice",
+      "checked": "2026-11-28",
+      "evidence": "Public tutorial index"
+    },
+    {
+      "url": "https://thebookofshaders.com/",
+      "title": "The Book of Shaders",
+      "domain": "animation-vfx",
+      "topic": "Creative coding",
+      "format": "Book",
+      "checked": "2026-11-28",
+      "evidence": "Public book contents"
+    },
+    {
+      "url": "https://cs50.harvard.edu/business/",
+      "title": "Harvard CS50 Computer Science for Business",
+      "domain": "tech-startup",
+      "topic": "Technology foundations",
+      "format": "Course",
+      "checked": "2026-11-28",
+      "evidence": "Harvard free self-study course"
+    },
+    {
+      "url": "https://aosabook.org/en/",
+      "title": "The Architecture of Open Source Applications",
+      "domain": "interview-prep",
+      "topic": "System design",
+      "format": "Book",
+      "checked": "2026-11-28",
+      "evidence": "Public book contents"
+    },
+    {
+      "url": "https://www.debuggingbook.org/",
+      "title": "The Debugging Book",
+      "domain": "interview-prep",
+      "topic": "Debugging",
+      "format": "Book",
+      "checked": "2026-11-28",
+      "evidence": "Public book contents"
+    },
+    {
+      "url": "https://seeing-theory.brown.edu/",
+      "title": "Seeing Theory",
+      "domain": "system-thinking",
+      "topic": "Simulation",
+      "format": "Practice",
+      "checked": "2026-11-28",
+      "evidence": "Public chapter index"
+    }
+  ]
+}

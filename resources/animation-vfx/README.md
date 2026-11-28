@@ -1,6 +1,14 @@
 # Creative Technology
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#library)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#library) · [Roadmaps](../../CURRICULUM.md)
+
+## Learning roadmap
+
+- **Start from zero:** Learn composition, color, timing and basic drawing or modeling.
+- **Foundation:** Create an animation or game scene; learn keyframes and lighting.
+- **Intermediate:** Build a rendered scene or interactive project with a documented workflow.
+- **Advanced:** Explore compositing, shaders, procedural assets and optimization.
+- **Professional & research:** Publish a polished portfolio piece with breakdowns and licensed assets.
 
 ## Game development
 
@@ -14,6 +22,7 @@
 ## Creative coding
 
 - [p5.js tutorials](https://p5js.org/tutorials/)
+- [The Book of Shaders](https://thebookofshaders.com/)
 
 ## Image editing
 

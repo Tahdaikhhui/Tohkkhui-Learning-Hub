@@ -1,6 +1,14 @@
 # Web Development
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#library)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#library) · [Roadmaps](../../CURRICULUM.md)
+
+## Learning roadmap
+
+- **Start from zero:** Create a semantic HTML page with CSS and keyboard navigation.
+- **Foundation:** Build responsive pages and JavaScript interactions; learn HTTP.
+- **Intermediate:** Create a frontend and backend with a database, validation and tests.
+- **Advanced:** Study authentication, API architecture, accessibility, caching and deployment.
+- **Professional & research:** Deploy an accessible application; measure performance and document security.
 
 ## Web fundamentals
 
@@ -10,6 +18,7 @@
 
 - [The Odin Project](https://www.theodinproject.com/)
 - [University of Helsinki Full Stack Open](https://fullstackopen.com/en/)
+- [Harvard CS50 Web Programming](https://cs50.harvard.edu/web/)
 
 ## Frontend
 

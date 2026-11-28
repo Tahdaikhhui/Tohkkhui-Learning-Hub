@@ -1,6 +1,14 @@
 # Programming
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#library)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#library) · [Roadmaps](../../CURRICULUM.md)
+
+## Learning roadmap
+
+- **Start from zero:** Write a short input/output program in a browser or editor.
+- **Foundation:** Learn variables, loops, functions, types, Git and tests.
+- **Intermediate:** Build a CLI or small application with modules and error handling.
+- **Advanced:** Study concurrency, patterns, performance and debugging; learn a second language.
+- **Professional & research:** Contribute a tested open-source feature and document design decisions.
 
 ## Python
 
@@ -8,6 +16,7 @@
 - [Python tutorial](https://docs.python.org/3/tutorial/)
 - [Google Python Class](https://developers.google.com/edu/python)
 - [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/)
+- [Learn Python interactive tutorial](https://www.learnpython.org/)
 
 ## Rust
 
@@ -20,10 +29,12 @@
 ## C++
 
 - [Learn C++](https://www.learncpp.com/)
+- [Learn C++ interactive tutorial](https://www.learn-cpp.org/)
 
 ## JavaScript
 
 - [The Modern JavaScript Tutorial](https://javascript.info/)
+- [Learn JavaScript interactive tutorial](https://www.learn-js.org/)
 
 ## Version control
 
@@ -64,6 +75,34 @@
 ## Julia
 
 - [Julia Documentation](https://docs.julialang.org/en/v1/)
+
+## Visual programming
+
+- [Harvard CS50 Scratch](https://cs50.harvard.edu/scratch/)
+
+## Java
+
+- [Learn Java interactive tutorial](https://www.learnjavaonline.org/)
+
+## C#
+
+- [Microsoft C# language guide](https://learn.microsoft.com/en-us/dotnet/csharp/)
+
+## Lua
+
+- [Programming in Lua — first edition](https://lua.org/pil/contents.html)
+
+## Debugging
+
+- [The Debugging Book](https://www.debuggingbook.org/)
+
+## Software testing
+
+- [The Fuzzing Book](https://www.fuzzingbook.org/)
+
+## SQL
+
+- [Harvard CS50 SQL](https://cs50.harvard.edu/sql/)
 
 ---
 
