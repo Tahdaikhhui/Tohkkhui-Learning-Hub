@@ -1,34 +1,40 @@
 <div align="center">
 
-<img src="assets/tohkkhui-network.svg" alt="TOHKHHUI — Open Tech Learning Ecosystem" width="100%">
+<img src="assets/tohkkhui-network.svg" alt="TOHKHHUI — Learn freely. Think independently. Build with purpose. Animated particle-to-wolf identity." width="100%">
 
-### One spark. A world of connections.
+# Learn freely. Think independently. Build with purpose.
 
-**Curiosity → Connection → Understanding → Independence**
+**The Open Knowledge Ecosystem**
 
-[**ENTER THE LEARNING HUB**](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Self-Learning Studio](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#study-studio) · [Contribute](CONTRIBUTING.md)
+[**Launch the learning hub**](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/) · [Explore resources](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#library) · [Find your pathway](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#paths) · [Study studio](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#study-studio)
 
 </div>
 
 ---
 
-## The meaning behind TOHKHHUI
+## 01 / Our purpose
 
-The name evokes the wild dog or wolf, as described by the creator. The wolf is used here as a metaphor for self-reliance and cooperation — not a claim about animal behavior or a linguistic translation. The emblem is constructed from interconnected geometric nodes: one particle becomes a network; the network becomes a recognizable whole. In the same way, a question becomes understanding when ideas are connected, tested and applied.
+Education should never be limited by where someone comes from, what they can afford, or the opportunities they have been given. True learning begins with curiosity, grows through practice, and finds its purpose in what we create and contribute to the world.
 
-**Knowledge is not merely accumulated. It is connected, questioned, and transformed into capability.**
+Explore free courses, books, lectures, practical projects, and structured learning pathways. Develop real skills, question assumptions, connect ideas across disciplines, and gradually become the architect of your own education.
 
-The animated banner follows four stages: curiosity, connection, understanding and independence. The website uses the same original vector geometry, an accessible motion preference, and a static wolf emblem for small screens and the favicon.
+## 02 / The knowledge network
 
-## The ecosystem at a glance
+<img src="assets/ecosystem-index.svg" alt="375 active learning links, 15 domains, 408 curriculum topics, 75 roadmap stages" width="100%">
 
-| Learning domains | Free learning entry pages | Historical resource URLs | Self-learning studio |
-|:---:|:---:|:---:|:---:|
-| **15** | **375** | **2,764** | **Interactive** |
+The active collection contains **375 distinct educational URLs**, distributed across **408 populated topic headings**. The original **2,764-URL historical archive** is preserved separately; its links have not all been individually rechecked for free access. Topic coverage is an initial foundation, not an exhaustive curriculum.
 
-TOHKHHUI is an independent open-learning ecosystem that connects foundational knowledge, hands-on technology, creative practice and lifelong learning. It is designed for the self-taught learner, not just the classroom.
+## 03 / Choose your next step
 
-## Explore the knowledge network
+| Workspace | What you can do | Launch |
+|---|---|---|
+| Resource library | Find books, courses, YouTube lessons, documentation and practice; filter, sort, save and complete resources | [Open library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#library) |
+| Learning pathways | Explore domains, search subtopics and follow five-stage roadmaps | [Open pathways](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#paths) |
+| My learning | Resume recently opened resources, manage saved links and track progress | [Open dashboard](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#dashboard) |
+| Study studio | Focus timer, recall journal, weekly study activity and dated review planner | [Open studio](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#study-studio) |
+| About | The philosophy and methodology behind TOHKHHUI | [Read the philosophy](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#method) |
+
+## 04 / Explore the 15 domains
 
 | Domain | Focus | Library |
 |---|---|---|
@@ -48,56 +54,74 @@ TOHKHHUI is an independent open-learning ecosystem that connects foundational kn
 | **Interview Preparation** | Coding practice, complexity | [Explore →](resources/interview-prep/README.md) |
 | **Systems Thinking** | Feedback loops, complexity, simulation | [Explore →](resources/system-thinking/README.md) |
 
-## Learning architecture
+[Complete subdomain directory](SUBDOMAINS.md) · [75 learning stages](CURRICULUM.md)
+
+## 05 / Learning is an active process
 
 ```mermaid
 flowchart LR
-  A[Discover] --> B[Learn]
-  B --> C[Practice]
-  C --> D[Build]
-  D --> E[Reflect]
-  E --> B
-  F[Open resource library] --> B
-  G[Self-learning studio] --> C
-  H[Personal progress] --> E
+    A[Question] --> B[Discover]
+    B --> C[Understand]
+    C --> D[Practice]
+    D --> E[Build]
+    E --> F[Reflect]
+    F --> A
+    E --> G[Share]
 ```
 
-## Domain and subdomain library
+Choose one meaningful outcome. Study actively, recall what you learned without notes, build something, and test whether it works. Return to difficult concepts through spaced review. Progress is not measured solely by the number of courses collected or videos watched.
 
-[Explore the complete curriculum directory](SUBDOMAINS.md) · [Browse subdomains online](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#subdomains)
+## 06 / The meaning of the wolf
 
-408 curriculum topic headings across all 15 domains; all 408 have at least one linked learning resource. This is initial topic coverage, not a claim of exhaustive curricula.
+<img src="assets/wolf-mark.svg" width="108" alt="Geometric network wolf emblem" align="right">
 
-## Curriculum roadmaps
+The name TOHKHHUI evokes a wild dog or wolf, as described by the creator. The emblem is a metaphor for self-reliance and connection. Its animation begins with one particle, forms relationships, and emerges as a coherent whole.
 
-[Explore all 75 learning stages](CURRICULUM.md) or use the [interactive roadmap selector](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#roadmaps). Each domain has five practical levels, from first steps to professional and research projects.
+**Curiosity → Connection → Understanding → Independence**
 
-## Website experience
+The metaphor is about education: isolated information becomes useful knowledge through relationships, critical inquiry and practice. It is not a claim about animal behavior or a linguistic translation.
 
-The live GitHub Pages site now uses focused, deep-linkable workspaces: home, library, learning pathways, personal dashboard, study studio and about. A lightweight particle field, the original particle-to-wolf sequence, and responsive navigation connect the experience. The library includes combined book/course filters, removable filter chips, sorting, explicit open-resource actions, searchable domain cards, and compact/grid views. The dashboard includes a seven-day study chart and completion progress. Review planner data can be exported and merged from a validated backup. All existing progress keys remain intact.
+## 07 / Built for independent learners
 
-## Learning command center
+| Experience | Implementation |
+|---|---|
+| Visual identity | Original particle-to-wolf SVG, kinetic typography and lightweight canvas background |
+| Navigation | Six deep-linkable workspaces, responsive layout and active-page indicators |
+| Discovery | Search, resource-format filters, topic shortcuts, sorting and compact view |
+| Personal learning | Bookmarks, completion history, recent resources and study activity |
+| Practical study | Focus timer, recall journal, review tasks and validated planner backup merge |
+| Accessibility | Keyboard controls, light/dark themes, motion pause and reduced-motion support |
+| Privacy | Local browser storage; no mandatory account or paid membership |
 
-The website now includes a responsive particle-to-wolf animation with kinetic philosophical typography, a persistent motion toggle, mobile navigation, global search, one-click format filters, a YouTube-only filter, recently opened resources, continue-learning shortcuts, local completion metrics, and a dated review planner. Animation pauses outside the hero viewport and when the document is hidden; reduced-motion preferences are respected.
+## 08 / Engineering and maintenance
 
-## Self-Learning Studio
+TOHKHHUI is a static HTML, CSS and JavaScript project hosted on GitHub Pages. The public site uses repository-hosted assets and requires no animation framework or external account.
 
-Turn learning into an active, sustainable practice. Set a weekly outcome, make an if–then plan, start a focus session, recall ideas without notes, and track the past seven days. Your journal and progress remain on your device and can be exported.
+| Project area | Location |
+|---|---|
+| Website source | [site/](site/) |
+| Domain libraries | [resources/](resources/) |
+| Brand assets | [assets/](assets/) |
+| Historical resource index | [archive/domain-index/](archive/domain-index/) |
+| Curriculum | [CURRICULUM.md](CURRICULUM.md) |
+| Sources and attribution | [FREE-LIBRARY.md](FREE-LIBRARY.md) · [RESOURCE-SOURCES.md](RESOURCE-SOURCES.md) |
+| Verification | [RESOURCE-AUDIT.md](RESOURCE-AUDIT.md) · [VIDEO-LANGUAGE-POLICY.md](VIDEO-LANGUAGE-POLICY.md) |
+| Testing | [RELEASE-VALIDATION.md](RELEASE-VALIDATION.md) · [BRAND-IDENTITY.md](BRAND-IDENTITY.md) |
 
-## The resource archive
+Optional external credentials, printed books, compute and hosting may cost money. The hub itself is free. See the source notes for the scope of resource verification.
 
-The [historical domain archive](archive/domain-index/README.md) preserves the original subject hierarchy. The interactive site and public domain pages display the smaller selected collection. The archived inventory does not establish that every older link remains accessible or free. Optional credentials, hosting, compute and printed books may cost money. [Source notes](FREE-LIBRARY.md) · [Audit records](RESOURCE-AUDIT.md) · [Attribution](RESOURCE-SOURCES.md) · [Video policy](VIDEO-LANGUAGE-POLICY.md).
+## 09 / Contribute to open knowledge
 
-## Engineering and contribution
+Help improve the learning paths, suggest high-quality open educational resources, fix broken links, and improve accessibility. Respect the licensing and attribution of original learning materials.
 
-Static HTML, CSS and JavaScript. Responsive layout, dark/light themes, domain/topic filtering, saved resources, progress tracking and local study tools. No account or paid membership required by the hub itself.
+[Contribution guide](CONTRIBUTING.md) · [Maintainer handbook](MAINTAINER_HANDBOOK.md) · [Life Codes](life-codes/README.md) · [MIT License](LICENSE)
 
-[Maintainer handbook](MAINTAINER_HANDBOOK.md) · [Contributing](CONTRIBUTING.md) · [Life Codes](life-codes/README.md) · [MIT License](LICENSE)
+---
 
 <div align="center">
 
-**Understand → Apply → Reflect → Share**
+**TOHKHHUI**
 
-*Open knowledge. Responsible practice. Continuous learning.*
+*Learn freely. Think independently. Build with purpose.*
 
 </div>
