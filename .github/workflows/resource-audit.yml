@@ -5,22 +5,73 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/resource-audit.yml'
+      - 'site/catalog.json'
+      - 'tools/audit_links.py'
 permissions:
   contents: read
+concurrency:
+  group: resource-reachability-audit
+  cancel-in-progress: true
 jobs:
   audit:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3]
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Select catalog partition
+        env:
+          AUDIT_PART: ${{ matrix.part }}
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib
+          p = pathlib.Path("site/catalog.json")
+          d = json.loads(p.read_text(encoding="utf-8"))
+          part = int(os.environ["AUDIT_PART"])
+          d["resources"] = d["resources"][part::4]
+          p.write_text(json.dumps(d), encoding="utf-8")
+          print("URLs in partition:", len(d["resources"]))
+          PY
       - name: Check public resource reachability
-        run: python3 tools/audit_links.py --output link-audit.json --workers 8
-      - name: Save reachability report
+        run: python3 tools/audit_links.py --output link-audit-${{ matrix.part }}.json --workers 6
+      - name: Save partition report
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: resource-link-audit
-          path: link-audit.json
+          name: resource-link-audit-${{ matrix.part }}
+          path: link-audit-${{ matrix.part }}.json
           if-no-files-found: warn
+  summarize:
+    if: always()
+    needs: audit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: resource-link-audit-*
+          path: reports
+          merge-multiple: true
+      - name: Combine partition reports
+        run: |
+          python3 - <<'PY'
+          import collections, json, pathlib, os
+          reports = [json.loads(p.read_text()) for p in pathlib.Path("reports").glob("link-audit-*.json")]
+          rows = [r for report in reports for r in report["results"]]
+          counts = collections.Counter(r["result"] for r in rows)
+          result = {"partitions": len(reports), "count": len(rows), "counts": dict(counts), "note": "Reachability only, not free-access certification.", "results": rows}
+          pathlib.Path("link-audit-summary.json").write_text(json.dumps(result, indent=2))
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+              f.write("# Resource reachability report\n\n")
+              f.write(f"Partitions completed: {len(reports)}/4. URLs checked: {len(rows)}.\n\n")
+              for k,v in counts.items(): f.write(f"- {k}: {v}\n")
+              f.write("\nHTTP reachability does not establish free access.\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resource-link-audit-summary
+          path: link-audit-summary.json
