@@ -1,6 +1,6 @@
-# Free learning library
+# Free learning library — source notes
 
-Inspected 2026-11-28. 73 distinct URLs, 77 placements across 15 domains. These exact educational entry pages were retrieved and their visible educational purpose checked. This is not a guarantee of permanent availability, all linked lessons, English audio in every video or free compute/credentials. Source pages are linked, not copied. The existing catalog is preserved in site/catalog.json and site/catalog.js as an archival inventory; the interactive library loads this smaller inspected set. Some URLs may overlap the existing archive; this is not a count of net-new links.
+91 distinct educational entry pages, 98 placements, 15 domains. Newly added pages were opened and inspected on 28 November 2026. The earlier collection is retained. Individual linked lessons, changing access terms and optional paid services are not guaranteed. No external content is copied.
 
 ## cs-fundamentals
 
@@ -10,6 +10,8 @@ Inspected 2026-11-28. 73 distinct URLs, 77 placements across 15 domains. These e
 - [Nand to Tetris](https://www.nand2tetris.org/) — Build a computer from logic gates to software; public project material.
 - [VisuAlgo](https://visualgo.net/en) — Interactive visualizations of algorithms and data structures.
 - [CSES Problem Set](https://cses.fi/problemset/) — Algorithm exercises; account for submissions.
+- [SICP Distilled](https://www.sicpdistilled.com/) — Programming abstractions and exercises.
+- [MIT Missing Semester](https://missing.csail.mit.edu/) — Command line and developer tools.
 
 ## programming
 
@@ -21,6 +23,16 @@ Inspected 2026-11-28. 73 distinct URLs, 77 placements across 15 domains. These e
 - [The Modern JavaScript Tutorial](https://javascript.info/) — Detailed language and browser programming lessons.
 - [Pro Git](https://git-scm.com/book/en/v2) — The complete online Git book.
 - [Exercism language tracks](https://exercism.org/tracks) — Programming exercises across many languages; account for practice.
+- [Google Python Class](https://developers.google.com/edu/python) — Python lessons and exercises.
+- [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) — Practical Python automation textbook.
+- [Learn C](https://www.learn-c.org/) — Interactive C tutorial.
+- [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html) — Official language guide.
+- [PHP Manual](https://www.php.net/manual/en/) — Official tutorials and reference.
+- [Ruby Documentation](https://www.ruby-lang.org/en/documentation/) — Language tutorials and reference.
+- [Android Developers Training](https://developer.android.com/courses) — Android courses and tutorials.
+- [Introduction to Dart](https://dart.dev/language) — Official Dart language guide.
+- [Haskell Documentation](https://www.haskell.org/documentation/) — Tutorials and references.
+- [Julia Documentation](https://docs.julialang.org/en/v1/) — Official Julia manual.
 
 ## web-development
 
@@ -31,6 +43,7 @@ Inspected 2026-11-28. 73 distinct URLs, 77 placements across 15 domains. These e
 - [React Learn](https://react.dev/learn) — Official React tutorials and interactive examples.
 - [W3C WAI tutorials](https://www.w3.org/WAI/tutorials/) — Accessible interfaces, images, forms and navigation.
 - [PostgreSQL tutorial](https://www.postgresql.org/docs/current/tutorial.html) — Official introduction to relational databases and SQL.
+- [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html) — Official language guide.
 
 ## cybersecurity
 
@@ -45,6 +58,9 @@ Inspected 2026-11-28. 73 distinct URLs, 77 placements across 15 domains. These e
 - [Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1/1) — Open lessons about transformers and language models.
 - [Natural Language Processing with Python](https://www.nltk.org/book/) — Online NLTK textbook with Python examples.
 - [Prompt Engineering Guide](https://www.promptingguide.ai/) — Public written guides to prompting; optional paid courses excluded.
+- [Elements of AI](https://www.elementsofai.com/) — Introduction to AI.
+- [Hugging Face Transformers](https://huggingface.co/docs/transformers/index) — Model training and inference guides.
+- [Aider](https://aider.chat/) — Coding assistant documentation; model usage may cost.
 
 ## ai-agents
 
@@ -52,6 +68,7 @@ Inspected 2026-11-28. 73 distinct URLs, 77 placements across 15 domains. These e
 - [UC Berkeley LLM Agents](https://llmagents-learning.org/f24) — Archived English course syllabus and lecture recordings.
 - [Model Context Protocol](https://modelcontextprotocol.io/docs/getting-started/intro) — Official introduction to connecting AI applications to tools and data.
 - [n8n documentation](https://docs.n8n.io/) — Workflow automation guides; paid hosting is optional and not required to read.
+- [Anthropic — Building effective agents](https://www.anthropic.com/research/building-effective-agents) — Agent architecture patterns.
 
 ## machine-learning
 
@@ -61,6 +78,8 @@ Inspected 2026-11-28. 73 distinct URLs, 77 placements across 15 domains. These e
 - [scikit-learn user guide](https://scikit-learn.org/stable/user_guide.html) — Model training, evaluation and preprocessing documentation.
 - [TensorFlow tutorials](https://www.tensorflow.org/tutorials) — Hands-on framework tutorials; optional compute may cost.
 - [PyTorch tutorials](https://docs.pytorch.org/tutorials/) — Official deep learning tutorials.
+- [Distill](https://distill.pub/) — Interactive machine learning research articles.
+- [JAX documentation](https://docs.jax.dev/en/latest/) — Array computing and differentiation.
 
 ## data-science
 
@@ -70,6 +89,7 @@ Inspected 2026-11-28. 73 distinct URLs, 77 placements across 15 domains. These e
 - [pandas getting started](https://pandas.pydata.org/docs/getting_started/index.html) — Official tutorials for tabular data and analysis.
 - [An Introduction to Statistical Learning](https://www.statlearning.com/) — Official resource page for the free R and Python editions.
 - [SQLite Tutorial](https://www.sqlitetutorial.net/) — Step-by-step SQL and SQLite examples.
+- [Julia Documentation](https://docs.julialang.org/en/v1/) — Official Julia manual.
 
 ## cloud-devops
 
@@ -79,6 +99,7 @@ Inspected 2026-11-28. 73 distinct URLs, 77 placements across 15 domains. These e
 - [Terraform tutorials](https://developer.hashicorp.com/terraform/tutorials) — Public guides; avoid paid cloud provisioning unless intended.
 - [Google SRE books](https://sre.google/books/) — Online reliability engineering books and resources.
 - [Brendan Gregg Linux performance](https://www.brendangregg.com/linuxperf.html) — Performance analysis methods and references.
+- [MIT Missing Semester](https://missing.csail.mit.edu/) — Command line and developer tools.
 
 ## system-design
 
@@ -126,9 +147,7 @@ Inspected 2026-11-28. 73 distinct URLs, 77 placements across 15 domains. These e
 
 ## Self-learning research
 
-- [Teaching the science of learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC5780548/) — cognitive learning strategies.
-- [The Learning Scientists: Six strategies](https://www.learningscientists.org/blog/2016/8/18-1) — accessible evidence-based learning guidance.
-- [NCI: Implementation intentions](https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions) — if–then planning.
-- [Centre for Clinical Interventions: Procrastination](https://www.cci.health.wa.gov.au/Resources/Looking-After-Yourself/Procrastination) — free self-help workbook.
-
-Timer lengths and the seven-day plan are flexible examples, not clinical advice or guaranteed treatments.
+- [Teaching the science of learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC5780548/)
+- [The Learning Scientists](https://www.learningscientists.org/blog/2016/8/18-1)
+- [NCI: Implementation intentions](https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions)
+- [CCI: Procrastination workbook](https://www.cci.health.wa.gov.au/Resources/Looking-After-Yourself/Procrastination)
