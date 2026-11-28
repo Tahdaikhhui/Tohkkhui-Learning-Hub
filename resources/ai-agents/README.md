@@ -1,39 +1,106 @@
 # AI Agents & Automation
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#library) · [Roadmaps](../../CURRICULUM.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=ai-agents#library) · [Five-level curriculum](../../CURRICULUM.md)
 
-## Learning roadmap
+**11 distinct resources · 12 populated subdomains**
 
-- **Start from zero:** Draw an input-tool-output workflow and list failure points.
-- **Foundation:** Build a deterministic local tool workflow and test each action.
-- **Intermediate:** Add retrieval, structured tools and human approval using public or local models.
-- **Advanced:** Compare memory, reliability, security and evaluation under fixed budgets.
-- **Professional & research:** Build a reproducible agent benchmark with failure analysis and safeguards.
+## Agent architectures
 
-## Agent foundations
+### Research & essays
 
-- [Hugging Face Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction)
+- [Anthropic — Building effective agents](https://www.anthropic.com/research/building-effective-agents)
 
-## Agent research
+## Model Context Protocol
 
-- [UC Berkeley LLM Agents](https://llmagents-learning.org/f24)
-
-## Tool integration
+### Documentation
 
 - [Model Context Protocol](https://modelcontextprotocol.io/docs/getting-started/intro)
 
 ## Workflow automation
 
+### Documentation
+
 - [n8n documentation](https://docs.n8n.io/)
 
+## LangChain
+
+### Documentation
+
+- [LangChain overview](https://docs.langchain.com/oss/python/langchain/overview)
+
+## AutoGen
+
+### Documentation
+
+- [AutoGen documentation](https://microsoft.github.io/autogen/stable/)
+
+## CrewAI
+
+### Documentation
+
+- [CrewAI introduction](https://docs.crewai.com/en/introduction)
+
+## Semantic Kernel
+
+### Documentation
+
+- [Semantic Kernel introduction](https://learn.microsoft.com/en-us/semantic-kernel/overview/)
+
+## Agent foundations
+
+### Course
+
+- [Hugging Face Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction)
+
+## Agent research
+
+### Video lessons
+
+- [UC Berkeley LLM Agents](https://llmagents-learning.org/f24)
+
+## Tool integration
+
+### Documentation
+
+- [Model Context Protocol](https://modelcontextprotocol.io/docs/getting-started/intro)
+
 ## Agent architecture
+
+### Research & essays
 
 - [Anthropic — Building effective agents](https://www.anthropic.com/research/building-effective-agents)
 
 ## Agent frameworks
 
+### Course
+
 - [LangChain Academy](https://academy.langchain.com/)
+
+### Documentation
+
 - [LangGraph overview](https://docs.langchain.com/oss/python/langgraph/overview)
+
+<details><summary>Additional curriculum topics (15)</summary>
+
+- Tool calling
+- Function calling
+- Planning and reasoning
+- Agent memory
+- Multi-agent systems
+- Retrieval systems
+- Agent evaluation
+- LangGraph
+- n8n
+- Open-source automation
+- Reliable agent engineering
+- Human-in-the-loop systems
+- Agent security
+- Enterprise automation
+- Research agents
+
+These topics are part of the curriculum plan and do not yet have dedicated entries in the active collection.
+
+</details>
 
 ---
 

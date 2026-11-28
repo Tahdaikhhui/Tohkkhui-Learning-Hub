@@ -1,6 +1,6 @@
 # Free learning library — source notes
 
-130 distinct educational entry pages across 15 domains, 141 placements. 39 additional distinct URLs in this increment. Earlier selection preserved; new pages inspected on 28 November 2026. Individual nested lessons, audio and changing access terms are not guaranteed. Some exercises require free accounts; optional compute or credentials may cost. No external content copied.
+209 distinct educational entry pages across 15 domains. Earlier selection preserved. New entries were inspected at the provider-page level; individual nested lessons and video audio have not been independently tested. Some optional accounts, credentials and compute may cost.
 
 [New review evidence](verification/review-2026-11-28-expansion.json)
 
@@ -196,3 +196,141 @@
 - [The Learning Scientists](https://www.learningscientists.org/blog/2016/8/18-1)
 - [NCI: Implementation intentions](https://cancercontrol.cancer.gov/brp/research/constructs/implementation-intentions)
 - [CCI: Procrastination workbook](https://www.cci.health.wa.gov.au/Resources/Looking-After-Yourself/Procrastination)
+
+
+## Subdomain expansion — 28 November 2026
+
+### Computer Science Fundamentals
+
+- [MIT Mathematics for Computer Science (2010)](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/) — Readings, lectures, problem sets and exams.
+- [MIT Computer System Engineering](https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/) — Systems engineering course materials.
+- [MIT Automata, Computability, and Complexity](https://ocw.mit.edu/courses/6-045j-automata-computability-and-complexity-spring-2011/) — Notes and assignments on theoretical computation.
+- [MIT Database Systems](https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/) — Graduate database architecture readings.
+- [MIT Design and Analysis of Algorithms](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/) — Lectures, notes, assignments and exams.
+- [MIT Computer Language Engineering](https://ocw.mit.edu/courses/6-035-computer-language-engineering-spring-2010/) — Compiler course notes and projects.
+- [MIT User Interface Design and Implementation](https://ocw.mit.edu/courses/6-831-user-interface-design-and-implementation-spring-2011/) — User-interface engineering course.
+- [MIT Circuits and Electronics](https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/) — Circuit fundamentals, lectures and labs.
+- [Open Data Structures](https://opendatastructures.org/) — Open textbook on data structure implementation and analysis.
+
+### Programming & Software Engineering
+
+- [MIT Performance Engineering of Software Systems](https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/) — Lectures, projects and performance engineering assignments.
+- [Oracle Java Tutorials](https://docs.oracle.com/javase/tutorial/) — Classic Java SE tutorials; primarily JDK 8 material.
+- [PowerShell 101](https://learn.microsoft.com/en-us/powershell/scripting/learn/ps101/00-introduction) — Public introductory PowerShell chapters.
+- [Tour of Scala](https://docs.scala-lang.org/tour/tour-of-scala.html) — Official Scala language tour.
+- [Kotlin basic syntax](https://kotlinlang.org/docs/basic-syntax.html) — Official examples and syntax overview.
+- [Swift getting started](https://www.swift.org/getting-started/) — Official setup and introductory Swift instructions.
+- [NASM manual](https://www.nasm.us/doc/) — Assembler reference and instructions.
+- [Refactoring Guru design patterns](https://refactoring.guru/design-patterns) — Public pattern catalog; optional books are paid.
+- [Python unittest](https://docs.python.org/3/library/unittest.html) — Standard-library unit testing guide.
+- [Go by Example](https://gobyexample.com/) — Annotated Go programs.
+- [Effective Go](https://go.dev/doc/effective_go) — Official idiomatic Go guide; not a complete modern language tutorial.
+- [SQLBolt](https://sqlbolt.com/) — Interactive SQL lessons.
+- [freeCodeCamp Java Programming for Beginners](https://www.youtube.com/watch?v=A74TOX803D0) — Full beginner Java video linked by freeCodeCamp.
+
+### Web Development
+
+- [Vue.js guide](https://vuejs.org/guide/introduction.html) — Official Vue introduction and guide.
+- [Angular tutorials](https://angular.dev/tutorials) — Official interactive and local development tutorials.
+- [Svelte interactive tutorial](https://svelte.dev/tutorial) — Official component and reactivity lessons.
+- [Learn Next.js](https://nextjs.org/learn) — Official learning curriculum.
+- [Learn Node.js](https://nodejs.org/learn) — Official runtime and development guides.
+- [Writing your first Django app](https://docs.djangoproject.com/en/stable/intro/tutorial01/) — First part of the official application tutorial.
+- [Flask tutorial](https://flask.palletsprojects.com/en/stable/tutorial/) — Build and test a sample blog application.
+- [FastAPI tutorial](https://fastapi.tiangolo.com/tutorial/) — Official Python API development guide.
+- [Learn GraphQL](https://graphql.org/learn/) — Official API query language tutorials.
+- [MDN HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) — Markup guides and reference.
+- [MDN CSS](https://developer.mozilla.org/en-US/docs/Web/CSS) — Stylesheet guides and reference.
+- [MDN WebSocket API](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API) — Browser WebSocket reference and examples.
+
+### Cybersecurity
+
+- [MITRE ATT&CK](https://attack.mitre.org/) — Public defensive threat knowledge base.
+- [NIST Privacy Framework](https://www.nist.gov/privacy-framework) — Public privacy risk guidance.
+- [MIT Computer Systems Security](https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/) — Course notes, videos and educational labs; practice only with authorization.
+- [MIT Cryptography and Cryptanalysis](https://ocw.mit.edu/courses/6-875-cryptography-and-cryptanalysis-spring-2005/) — Theoretical cryptography readings and assignments.
+
+### Artificial Intelligence
+
+- [MIT Artificial Intelligence](https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/) — University lectures, tutorials and assignments.
+- [Hugging Face Computer Vision Course](https://huggingface.co/learn/computer-vision-course/unit0/welcome/welcome) — Public community course; optional compute can cost.
+- [Stanford CS231n](https://cs231n.stanford.edu/) — Public course schedule and notes; restricted campus video links excluded from recommendations.
+- [Spinning Up in Deep RL](https://spinningup.openai.com/en/latest/) — Educational reinforcement learning guide; older framework versions.
+
+### AI Agents & Automation
+
+- [CrewAI introduction](https://docs.crewai.com/en/introduction) — Official multi-agent framework guide; model use may cost.
+- [AutoGen documentation](https://microsoft.github.io/autogen/stable/) — Official AutoGen framework reference.
+- [LangChain overview](https://docs.langchain.com/oss/python/langchain/overview) — Official orchestration and agent documentation.
+- [Semantic Kernel introduction](https://learn.microsoft.com/en-us/semantic-kernel/overview/) — Official framework introduction.
+
+### Machine Learning
+
+- [MIT Linear Algebra](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/) — Lectures, exercises and exams.
+- [MIT Single Variable Calculus](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/) — Structured calculus course.
+- [Spinning Up in Deep RL](https://spinningup.openai.com/en/latest/) — Deep reinforcement learning concepts and exercises.
+- [3Blue1Brown Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) — Creator's linear algebra video series.
+- [StatQuest video index](https://statquest.org/video_index.html) — Creator-organized videos on validation, statistics and machine learning.
+
+### Data Science & Analytics
+
+- [MIT Probabilistic Systems Analysis and Applied Probability](https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/) — Lectures, exercises and quizzes.
+- [NumPy absolute basics](https://numpy.org/doc/stable/user/absolute_beginners.html) — Official array computation introduction.
+- [Matplotlib tutorials](https://matplotlib.org/stable/tutorials/index.html) — Official plotting tutorials.
+- [SciPy user guide](https://docs.scipy.org/doc/scipy/tutorial/index.html) — Scientific Python tutorials.
+- [SQLBolt](https://sqlbolt.com/) — Interactive SQL lessons.
+- [StatQuest Statistics Fundamentals](https://www.youtube.com/playlist?list=PLblh5JKOoLUK0FLuzwntyYI10UQFUhsY9) — Public statistics playlist listed by its creator.
+- [StatQuest video index](https://statquest.org/video_index.html) — Creator-organized statistical tests and inference videos.
+
+### Cloud & DevOps
+
+- [GitHub Actions tutorials](https://docs.github.com/en/actions/tutorials) — Official workflow tutorials.
+- [Cloudflare Workers](https://developers.cloudflare.com/workers/) — Public platform guides; deployed usage may cost.
+- [MIT Performance Engineering of Software Systems](https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/) — Public course projects and performance lectures.
+
+### System Design & Architecture
+
+- [MIT Database Systems](https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/) — Storage, indexing, transactions and query processing.
+- [Redis documentation](https://redis.io/docs/latest/) — Public data-store guides; commercial services optional.
+- [Apache Kafka documentation](https://kafka.apache.org/documentation/) — Official event streaming documentation entry.
+- [Refactoring Guru design patterns](https://refactoring.guru/design-patterns) — Public catalog of software design patterns.
+- [MIT 6.824 Distributed Systems lecture channel](https://www.youtube.com/channel/UC_7WrbZTCODu1o_kfUMq88g) — University lecture channel; public video listing.
+
+### Blockchain & Web3
+
+- [MIT Cryptography and Cryptanalysis](https://ocw.mit.edu/courses/6-875-cryptography-and-cryptanalysis-spring-2005/) — Mathematical cryptography course.
+- [Ethereum consensus mechanisms](https://ethereum.org/developers/docs/consensus-mechanisms/) — Protocol consensus guide.
+- [Ethereum zero-knowledge rollups](https://ethereum.org/developers/docs/scaling/zk-rollups/) — Technical explanation of ZK rollups.
+- [OpenZeppelin Learn](https://docs.openzeppelin.com/contracts/5.x/learn) — Official contract development tutorials.
+
+### Creative Technology, Animation & VFX
+
+- [Unity Learn](https://learn.unity.com/) — Free guided Unity learning; optional services and products may cost.
+- [DaVinci Resolve official training](https://www.blackmagicdesign.com/products/davinciresolve/training) — Free training videos and downloadable exercise materials; some software features require Studio.
+- [DaVinci Resolve official training](https://www.blackmagicdesign.com/products/davinciresolve/training) — Includes Fusion compositing and visual effects training.
+- [GIMP community tutorials](https://www.gimp.org/tutorials/) — Public image editing tutorials.
+- [Figma resource library](https://www.figma.com/resource-library/) — Public design articles; paid tools are optional.
+- [MIT User Interface Design and Implementation](https://ocw.mit.edu/courses/6-831-user-interface-design-and-implementation-spring-2011/) — User-interface design and evaluation.
+
+### Entrepreneurship & Technology Startups
+
+- [OpenStax Entrepreneurship](https://openstax.org/books/entrepreneurship/pages/1-introduction) — Open textbook beginning at chapter one, with chapter navigation.
+- [MIT Finance Theory I](https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/) — Public finance course materials.
+- [MIT Financial and Managerial Accounting](https://ocw.mit.edu/courses/15-501-introduction-to-financial-and-managerial-accounting-spring-2004/) — Lecture notes, assignments and exams.
+- [MIT Negotiation and Conflict Management](https://ocw.mit.edu/courses/15-667-negotiation-and-conflict-management-spring-2001/) — Negotiation course notes and assignments.
+- [MIT Managerial Psychology Laboratory](https://ocw.mit.edu/courses/15-301-managerial-psychology-laboratory-fall-2004/) — Organizational behavior and research materials.
+- [MIT Data, Models, and Decisions](https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/) — Quantitative business decision course.
+
+### Career & Interview Preparation
+
+- [USACO Guide](https://usaco.guide/) — Free competitive programming guide and problems; optional classes.
+- [freeCodeCamp Coding Interview Prep](https://www.freecodecamp.org/news/coding-interview-preparation) — Public interview preparation guide; linked services may vary.
+- [Managing your GitHub profile README](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme) — Official profile customization guide.
+- [Open Data Structures](https://opendatastructures.org/) — Open textbook with data structure implementations.
+
+### Systems Thinking & Intellectual Development
+
+- [MIT Data, Models, and Decisions](https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/) — Quantitative decision-making methods.
+- [MIT Game Theory for Strategic Advantage](https://ocw.mit.edu/courses/15-025-game-theory-for-strategic-advantage-spring-2015/) — Game theory notes and assignments.
+- [MIT Problems of Philosophy](https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/) — Philosophical readings, arguments and writing exercises.
+- [OpenLearn Systems Thinking Hub](https://www.open.edu/openlearn/systems-thinking-hub) — Free learning collection from the Open University.

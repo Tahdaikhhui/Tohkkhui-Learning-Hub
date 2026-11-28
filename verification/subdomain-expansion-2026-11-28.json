@@ -1,0 +1,729 @@
+{
+  "date": "2026-11-28",
+  "scope": "Provider pages and course contents inspected; direct video titles and publisher video references checked, not independent audio playback. Prior active collection retained. Some pages are course entry points, not proof every nested lesson is freely accessible. Curriculum headings without resources excluded from active results.",
+  "previousDistinct": 130,
+  "distinct": 209,
+  "placements": 279,
+  "records": [
+    {
+      "domain": "cs-fundamentals",
+      "topic": "Discrete mathematics",
+      "format": "Course",
+      "title": "MIT Mathematics for Computer Science (2010)",
+      "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/",
+      "evidence": "Readings, lectures, problem sets and exams."
+    },
+    {
+      "domain": "cs-fundamentals",
+      "topic": "Computer organization",
+      "format": "Course",
+      "title": "MIT Computer System Engineering",
+      "url": "https://ocw.mit.edu/courses/6-033-computer-system-engineering-spring-2018/",
+      "evidence": "Systems engineering course materials."
+    },
+    {
+      "domain": "cs-fundamentals",
+      "topic": "Theory of computation",
+      "format": "Course",
+      "title": "MIT Automata, Computability, and Complexity",
+      "url": "https://ocw.mit.edu/courses/6-045j-automata-computability-and-complexity-spring-2011/",
+      "evidence": "Notes and assignments on theoretical computation."
+    },
+    {
+      "domain": "cs-fundamentals",
+      "topic": "Database systems",
+      "format": "Course",
+      "title": "MIT Database Systems",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/",
+      "evidence": "Graduate database architecture readings."
+    },
+    {
+      "domain": "cs-fundamentals",
+      "topic": "Algorithms",
+      "format": "Course",
+      "title": "MIT Design and Analysis of Algorithms",
+      "url": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/",
+      "evidence": "Lectures, notes, assignments and exams."
+    },
+    {
+      "domain": "cs-fundamentals",
+      "topic": "Compiler design",
+      "format": "Course",
+      "title": "MIT Computer Language Engineering",
+      "url": "https://ocw.mit.edu/courses/6-035-computer-language-engineering-spring-2010/",
+      "evidence": "Compiler course notes and projects."
+    },
+    {
+      "domain": "cs-fundamentals",
+      "topic": "Human-computer interaction",
+      "format": "Course",
+      "title": "MIT User Interface Design and Implementation",
+      "url": "https://ocw.mit.edu/courses/6-831-user-interface-design-and-implementation-spring-2011/",
+      "evidence": "User-interface engineering course."
+    },
+    {
+      "domain": "cs-fundamentals",
+      "topic": "Computer architecture",
+      "format": "Course",
+      "title": "MIT Circuits and Electronics",
+      "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/",
+      "evidence": "Circuit fundamentals, lectures and labs."
+    },
+    {
+      "domain": "cs-fundamentals",
+      "topic": "Data structures",
+      "format": "Book",
+      "title": "Open Data Structures",
+      "url": "https://opendatastructures.org/",
+      "evidence": "Open textbook on data structure implementation and analysis."
+    },
+    {
+      "domain": "programming",
+      "topic": "Software performance",
+      "format": "Course",
+      "title": "MIT Performance Engineering of Software Systems",
+      "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/",
+      "evidence": "Lectures, projects and performance engineering assignments."
+    },
+    {
+      "domain": "programming",
+      "topic": "Java",
+      "format": "Documentation",
+      "title": "Oracle Java Tutorials",
+      "url": "https://docs.oracle.com/javase/tutorial/",
+      "evidence": "Classic Java SE tutorials; primarily JDK 8 material."
+    },
+    {
+      "domain": "programming",
+      "topic": "PowerShell",
+      "format": "Documentation",
+      "title": "PowerShell 101",
+      "url": "https://learn.microsoft.com/en-us/powershell/scripting/learn/ps101/00-introduction",
+      "evidence": "Public introductory PowerShell chapters."
+    },
+    {
+      "domain": "programming",
+      "topic": "Scala",
+      "format": "Documentation",
+      "title": "Tour of Scala",
+      "url": "https://docs.scala-lang.org/tour/tour-of-scala.html",
+      "evidence": "Official Scala language tour."
+    },
+    {
+      "domain": "programming",
+      "topic": "Kotlin",
+      "format": "Documentation",
+      "title": "Kotlin basic syntax",
+      "url": "https://kotlinlang.org/docs/basic-syntax.html",
+      "evidence": "Official examples and syntax overview."
+    },
+    {
+      "domain": "programming",
+      "topic": "Swift",
+      "format": "Documentation",
+      "title": "Swift getting started",
+      "url": "https://www.swift.org/getting-started/",
+      "evidence": "Official setup and introductory Swift instructions."
+    },
+    {
+      "domain": "programming",
+      "topic": "Assembly",
+      "format": "Documentation",
+      "title": "NASM manual",
+      "url": "https://www.nasm.us/doc/",
+      "evidence": "Assembler reference and instructions."
+    },
+    {
+      "domain": "programming",
+      "topic": "Design patterns",
+      "format": "Documentation",
+      "title": "Refactoring Guru design patterns",
+      "url": "https://refactoring.guru/design-patterns",
+      "evidence": "Public pattern catalog; optional books are paid."
+    },
+    {
+      "domain": "programming",
+      "topic": "Software testing",
+      "format": "Documentation",
+      "title": "Python unittest",
+      "url": "https://docs.python.org/3/library/unittest.html",
+      "evidence": "Standard-library unit testing guide."
+    },
+    {
+      "domain": "programming",
+      "topic": "Go",
+      "format": "Practice",
+      "title": "Go by Example",
+      "url": "https://gobyexample.com/",
+      "evidence": "Annotated Go programs."
+    },
+    {
+      "domain": "programming",
+      "topic": "Go",
+      "format": "Documentation",
+      "title": "Effective Go",
+      "url": "https://go.dev/doc/effective_go",
+      "evidence": "Official idiomatic Go guide; not a complete modern language tutorial."
+    },
+    {
+      "domain": "programming",
+      "topic": "SQL",
+      "format": "Practice",
+      "title": "SQLBolt",
+      "url": "https://sqlbolt.com/",
+      "evidence": "Interactive SQL lessons."
+    },
+    {
+      "domain": "programming",
+      "topic": "Java",
+      "format": "Video lessons",
+      "title": "freeCodeCamp Java Programming for Beginners",
+      "url": "https://www.youtube.com/watch?v=A74TOX803D0",
+      "evidence": "Full beginner Java video linked by freeCodeCamp."
+    },
+    {
+      "domain": "web-development",
+      "topic": "Vue",
+      "format": "Documentation",
+      "title": "Vue.js guide",
+      "url": "https://vuejs.org/guide/introduction.html",
+      "evidence": "Official Vue introduction and guide."
+    },
+    {
+      "domain": "web-development",
+      "topic": "Angular",
+      "format": "Course",
+      "title": "Angular tutorials",
+      "url": "https://angular.dev/tutorials",
+      "evidence": "Official interactive and local development tutorials."
+    },
+    {
+      "domain": "web-development",
+      "topic": "Svelte",
+      "format": "Course",
+      "title": "Svelte interactive tutorial",
+      "url": "https://svelte.dev/tutorial",
+      "evidence": "Official component and reactivity lessons."
+    },
+    {
+      "domain": "web-development",
+      "topic": "Next.js",
+      "format": "Course",
+      "title": "Learn Next.js",
+      "url": "https://nextjs.org/learn",
+      "evidence": "Official learning curriculum."
+    },
+    {
+      "domain": "web-development",
+      "topic": "Node.js",
+      "format": "Documentation",
+      "title": "Learn Node.js",
+      "url": "https://nodejs.org/learn",
+      "evidence": "Official runtime and development guides."
+    },
+    {
+      "domain": "web-development",
+      "topic": "Django",
+      "format": "Documentation",
+      "title": "Writing your first Django app",
+      "url": "https://docs.djangoproject.com/en/stable/intro/tutorial01/",
+      "evidence": "First part of the official application tutorial."
+    },
+    {
+      "domain": "web-development",
+      "topic": "Flask",
+      "format": "Documentation",
+      "title": "Flask tutorial",
+      "url": "https://flask.palletsprojects.com/en/stable/tutorial/",
+      "evidence": "Build and test a sample blog application."
+    },
+    {
+      "domain": "web-development",
+      "topic": "FastAPI",
+      "format": "Documentation",
+      "title": "FastAPI tutorial",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "evidence": "Official Python API development guide."
+    },
+    {
+      "domain": "web-development",
+      "topic": "GraphQL",
+      "format": "Documentation",
+      "title": "Learn GraphQL",
+      "url": "https://graphql.org/learn/",
+      "evidence": "Official API query language tutorials."
+    },
+    {
+      "domain": "web-development",
+      "topic": "HTML",
+      "format": "Documentation",
+      "title": "MDN HTML",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+      "evidence": "Markup guides and reference."
+    },
+    {
+      "domain": "web-development",
+      "topic": "CSS",
+      "format": "Documentation",
+      "title": "MDN CSS",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+      "evidence": "Stylesheet guides and reference."
+    },
+    {
+      "domain": "web-development",
+      "topic": "WebSockets",
+      "format": "Documentation",
+      "title": "MDN WebSocket API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API",
+      "evidence": "Browser WebSocket reference and examples."
+    },
+    {
+      "domain": "cybersecurity",
+      "topic": "Security operations",
+      "format": "Documentation",
+      "title": "MITRE ATT&CK",
+      "url": "https://attack.mitre.org/",
+      "evidence": "Public defensive threat knowledge base."
+    },
+    {
+      "domain": "cybersecurity",
+      "topic": "Governance and risk",
+      "format": "Documentation",
+      "title": "NIST Privacy Framework",
+      "url": "https://www.nist.gov/privacy-framework",
+      "evidence": "Public privacy risk guidance."
+    },
+    {
+      "domain": "cybersecurity",
+      "topic": "Computer systems security",
+      "format": "Course",
+      "title": "MIT Computer Systems Security",
+      "url": "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/",
+      "evidence": "Course notes, videos and educational labs; practice only with authorization."
+    },
+    {
+      "domain": "cybersecurity",
+      "topic": "Cryptography",
+      "format": "Course",
+      "title": "MIT Cryptography and Cryptanalysis",
+      "url": "https://ocw.mit.edu/courses/6-875-cryptography-and-cryptanalysis-spring-2005/",
+      "evidence": "Theoretical cryptography readings and assignments."
+    },
+    {
+      "domain": "ai",
+      "topic": "AI foundations",
+      "format": "Course",
+      "title": "MIT Artificial Intelligence",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/",
+      "evidence": "University lectures, tutorials and assignments."
+    },
+    {
+      "domain": "ai",
+      "topic": "Computer vision",
+      "format": "Course",
+      "title": "Hugging Face Computer Vision Course",
+      "url": "https://huggingface.co/learn/computer-vision-course/unit0/welcome/welcome",
+      "evidence": "Public community course; optional compute can cost."
+    },
+    {
+      "domain": "ai",
+      "topic": "Computer vision",
+      "format": "Documentation",
+      "title": "Stanford CS231n",
+      "url": "https://cs231n.stanford.edu/",
+      "evidence": "Public course schedule and notes; restricted campus video links excluded from recommendations."
+    },
+    {
+      "domain": "ai",
+      "topic": "Reinforcement learning",
+      "format": "Course",
+      "title": "Spinning Up in Deep RL",
+      "url": "https://spinningup.openai.com/en/latest/",
+      "evidence": "Educational reinforcement learning guide; older framework versions."
+    },
+    {
+      "domain": "ai-agents",
+      "topic": "CrewAI",
+      "format": "Documentation",
+      "title": "CrewAI introduction",
+      "url": "https://docs.crewai.com/en/introduction",
+      "evidence": "Official multi-agent framework guide; model use may cost."
+    },
+    {
+      "domain": "ai-agents",
+      "topic": "AutoGen",
+      "format": "Documentation",
+      "title": "AutoGen documentation",
+      "url": "https://microsoft.github.io/autogen/stable/",
+      "evidence": "Official AutoGen framework reference."
+    },
+    {
+      "domain": "ai-agents",
+      "topic": "LangChain",
+      "format": "Documentation",
+      "title": "LangChain overview",
+      "url": "https://docs.langchain.com/oss/python/langchain/overview",
+      "evidence": "Official orchestration and agent documentation."
+    },
+    {
+      "domain": "ai-agents",
+      "topic": "Semantic Kernel",
+      "format": "Documentation",
+      "title": "Semantic Kernel introduction",
+      "url": "https://learn.microsoft.com/en-us/semantic-kernel/overview/",
+      "evidence": "Official framework introduction."
+    },
+    {
+      "domain": "machine-learning",
+      "topic": "Linear algebra",
+      "format": "Course",
+      "title": "MIT Linear Algebra",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "evidence": "Lectures, exercises and exams."
+    },
+    {
+      "domain": "machine-learning",
+      "topic": "Calculus",
+      "format": "Course",
+      "title": "MIT Single Variable Calculus",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+      "evidence": "Structured calculus course."
+    },
+    {
+      "domain": "machine-learning",
+      "topic": "Reinforcement learning",
+      "format": "Course",
+      "title": "Spinning Up in Deep RL",
+      "url": "https://spinningup.openai.com/en/latest/",
+      "evidence": "Deep reinforcement learning concepts and exercises."
+    },
+    {
+      "domain": "machine-learning",
+      "topic": "Mathematical foundations",
+      "format": "Video lessons",
+      "title": "3Blue1Brown Essence of Linear Algebra",
+      "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
+      "evidence": "Creator's linear algebra video series."
+    },
+    {
+      "domain": "machine-learning",
+      "topic": "Model evaluation",
+      "format": "Video lessons",
+      "title": "StatQuest video index",
+      "url": "https://statquest.org/video_index.html",
+      "evidence": "Creator-organized videos on validation, statistics and machine learning."
+    },
+    {
+      "domain": "data-science",
+      "topic": "Probability",
+      "format": "Course",
+      "title": "MIT Probabilistic Systems Analysis and Applied Probability",
+      "url": "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/",
+      "evidence": "Lectures, exercises and quizzes."
+    },
+    {
+      "domain": "data-science",
+      "topic": "NumPy",
+      "format": "Documentation",
+      "title": "NumPy absolute basics",
+      "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+      "evidence": "Official array computation introduction."
+    },
+    {
+      "domain": "data-science",
+      "topic": "Data visualization",
+      "format": "Documentation",
+      "title": "Matplotlib tutorials",
+      "url": "https://matplotlib.org/stable/tutorials/index.html",
+      "evidence": "Official plotting tutorials."
+    },
+    {
+      "domain": "data-science",
+      "topic": "Scientific computing",
+      "format": "Documentation",
+      "title": "SciPy user guide",
+      "url": "https://docs.scipy.org/doc/scipy/tutorial/index.html",
+      "evidence": "Scientific Python tutorials."
+    },
+    {
+      "domain": "data-science",
+      "topic": "SQL",
+      "format": "Practice",
+      "title": "SQLBolt",
+      "url": "https://sqlbolt.com/",
+      "evidence": "Interactive SQL lessons."
+    },
+    {
+      "domain": "data-science",
+      "topic": "Statistics",
+      "format": "Video lessons",
+      "title": "StatQuest Statistics Fundamentals",
+      "url": "https://www.youtube.com/playlist?list=PLblh5JKOoLUK0FLuzwntyYI10UQFUhsY9",
+      "evidence": "Public statistics playlist listed by its creator."
+    },
+    {
+      "domain": "data-science",
+      "topic": "Statistical inference",
+      "format": "Video lessons",
+      "title": "StatQuest video index",
+      "url": "https://statquest.org/video_index.html",
+      "evidence": "Creator-organized statistical tests and inference videos."
+    },
+    {
+      "domain": "cloud-devops",
+      "topic": "CI/CD",
+      "format": "Documentation",
+      "title": "GitHub Actions tutorials",
+      "url": "https://docs.github.com/en/actions/tutorials",
+      "evidence": "Official workflow tutorials."
+    },
+    {
+      "domain": "cloud-devops",
+      "topic": "Serverless computing",
+      "format": "Documentation",
+      "title": "Cloudflare Workers",
+      "url": "https://developers.cloudflare.com/workers/",
+      "evidence": "Public platform guides; deployed usage may cost."
+    },
+    {
+      "domain": "cloud-devops",
+      "topic": "Performance",
+      "format": "Course",
+      "title": "MIT Performance Engineering of Software Systems",
+      "url": "https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/",
+      "evidence": "Public course projects and performance lectures."
+    },
+    {
+      "domain": "system-design",
+      "topic": "Database architecture",
+      "format": "Course",
+      "title": "MIT Database Systems",
+      "url": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/",
+      "evidence": "Storage, indexing, transactions and query processing."
+    },
+    {
+      "domain": "system-design",
+      "topic": "Caching",
+      "format": "Documentation",
+      "title": "Redis documentation",
+      "url": "https://redis.io/docs/latest/",
+      "evidence": "Public data-store guides; commercial services optional."
+    },
+    {
+      "domain": "system-design",
+      "topic": "Message queues",
+      "format": "Documentation",
+      "title": "Apache Kafka documentation",
+      "url": "https://kafka.apache.org/documentation/",
+      "evidence": "Official event streaming documentation entry."
+    },
+    {
+      "domain": "system-design",
+      "topic": "Design patterns",
+      "format": "Documentation",
+      "title": "Refactoring Guru design patterns",
+      "url": "https://refactoring.guru/design-patterns",
+      "evidence": "Public catalog of software design patterns."
+    },
+    {
+      "domain": "system-design",
+      "topic": "Distributed systems",
+      "format": "Video lessons",
+      "title": "MIT 6.824 Distributed Systems lecture channel",
+      "url": "https://www.youtube.com/channel/UC_7WrbZTCODu1o_kfUMq88g",
+      "evidence": "University lecture channel; public video listing."
+    },
+    {
+      "domain": "blockchain",
+      "topic": "Cryptographic foundations",
+      "format": "Course",
+      "title": "MIT Cryptography and Cryptanalysis",
+      "url": "https://ocw.mit.edu/courses/6-875-cryptography-and-cryptanalysis-spring-2005/",
+      "evidence": "Mathematical cryptography course."
+    },
+    {
+      "domain": "blockchain",
+      "topic": "Consensus mechanisms",
+      "format": "Documentation",
+      "title": "Ethereum consensus mechanisms",
+      "url": "https://ethereum.org/developers/docs/consensus-mechanisms/",
+      "evidence": "Protocol consensus guide."
+    },
+    {
+      "domain": "blockchain",
+      "topic": "Zero-knowledge proofs",
+      "format": "Documentation",
+      "title": "Ethereum zero-knowledge rollups",
+      "url": "https://ethereum.org/developers/docs/scaling/zk-rollups/",
+      "evidence": "Technical explanation of ZK rollups."
+    },
+    {
+      "domain": "blockchain",
+      "topic": "Smart contract security",
+      "format": "Documentation",
+      "title": "OpenZeppelin Learn",
+      "url": "https://docs.openzeppelin.com/contracts/5.x/learn",
+      "evidence": "Official contract development tutorials."
+    },
+    {
+      "domain": "animation-vfx",
+      "topic": "Game development",
+      "format": "Course",
+      "title": "Unity Learn",
+      "url": "https://learn.unity.com/",
+      "evidence": "Free guided Unity learning; optional services and products may cost."
+    },
+    {
+      "domain": "animation-vfx",
+      "topic": "Video editing",
+      "format": "Video lessons",
+      "title": "DaVinci Resolve official training",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/training",
+      "evidence": "Free training videos and downloadable exercise materials; some software features require Studio."
+    },
+    {
+      "domain": "animation-vfx",
+      "topic": "Visual effects",
+      "format": "Video lessons",
+      "title": "DaVinci Resolve official training",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/training",
+      "evidence": "Includes Fusion compositing and visual effects training."
+    },
+    {
+      "domain": "animation-vfx",
+      "topic": "Image editing",
+      "format": "Documentation",
+      "title": "GIMP community tutorials",
+      "url": "https://www.gimp.org/tutorials/",
+      "evidence": "Public image editing tutorials."
+    },
+    {
+      "domain": "animation-vfx",
+      "topic": "UI/UX design",
+      "format": "Documentation",
+      "title": "Figma resource library",
+      "url": "https://www.figma.com/resource-library/",
+      "evidence": "Public design articles; paid tools are optional."
+    },
+    {
+      "domain": "animation-vfx",
+      "topic": "Interaction design",
+      "format": "Course",
+      "title": "MIT User Interface Design and Implementation",
+      "url": "https://ocw.mit.edu/courses/6-831-user-interface-design-and-implementation-spring-2011/",
+      "evidence": "User-interface design and evaluation."
+    },
+    {
+      "domain": "tech-startup",
+      "topic": "Entrepreneurship foundations",
+      "format": "Book",
+      "title": "OpenStax Entrepreneurship",
+      "url": "https://openstax.org/books/entrepreneurship/pages/1-introduction",
+      "evidence": "Open textbook beginning at chapter one, with chapter navigation."
+    },
+    {
+      "domain": "tech-startup",
+      "topic": "Finance fundamentals",
+      "format": "Course",
+      "title": "MIT Finance Theory I",
+      "url": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/",
+      "evidence": "Public finance course materials."
+    },
+    {
+      "domain": "tech-startup",
+      "topic": "Accounting",
+      "format": "Course",
+      "title": "MIT Financial and Managerial Accounting",
+      "url": "https://ocw.mit.edu/courses/15-501-introduction-to-financial-and-managerial-accounting-spring-2004/",
+      "evidence": "Lecture notes, assignments and exams."
+    },
+    {
+      "domain": "tech-startup",
+      "topic": "Negotiation",
+      "format": "Course",
+      "title": "MIT Negotiation and Conflict Management",
+      "url": "https://ocw.mit.edu/courses/15-667-negotiation-and-conflict-management-spring-2001/",
+      "evidence": "Negotiation course notes and assignments."
+    },
+    {
+      "domain": "tech-startup",
+      "topic": "Leadership",
+      "format": "Course",
+      "title": "MIT Managerial Psychology Laboratory",
+      "url": "https://ocw.mit.edu/courses/15-301-managerial-psychology-laboratory-fall-2004/",
+      "evidence": "Organizational behavior and research materials."
+    },
+    {
+      "domain": "tech-startup",
+      "topic": "Business analytics",
+      "format": "Course",
+      "title": "MIT Data, Models, and Decisions",
+      "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/",
+      "evidence": "Quantitative business decision course."
+    },
+    {
+      "domain": "interview-prep",
+      "topic": "Coding interview practice",
+      "format": "Practice",
+      "title": "USACO Guide",
+      "url": "https://usaco.guide/",
+      "evidence": "Free competitive programming guide and problems; optional classes."
+    },
+    {
+      "domain": "interview-prep",
+      "topic": "Technical interview preparation",
+      "format": "Research & essays",
+      "title": "freeCodeCamp Coding Interview Prep",
+      "url": "https://www.freecodecamp.org/news/coding-interview-preparation",
+      "evidence": "Public interview preparation guide; linked services may vary."
+    },
+    {
+      "domain": "interview-prep",
+      "topic": "GitHub portfolio development",
+      "format": "Documentation",
+      "title": "Managing your GitHub profile README",
+      "url": "https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme",
+      "evidence": "Official profile customization guide."
+    },
+    {
+      "domain": "interview-prep",
+      "topic": "Data structures and algorithms",
+      "format": "Book",
+      "title": "Open Data Structures",
+      "url": "https://opendatastructures.org/",
+      "evidence": "Open textbook with data structure implementations."
+    },
+    {
+      "domain": "system-thinking",
+      "topic": "Decision theory",
+      "format": "Course",
+      "title": "MIT Data, Models, and Decisions",
+      "url": "https://ocw.mit.edu/courses/15-060-data-models-and-decisions-fall-2014/",
+      "evidence": "Quantitative decision-making methods."
+    },
+    {
+      "domain": "system-thinking",
+      "topic": "Game theory",
+      "format": "Course",
+      "title": "MIT Game Theory for Strategic Advantage",
+      "url": "https://ocw.mit.edu/courses/15-025-game-theory-for-strategic-advantage-spring-2015/",
+      "evidence": "Game theory notes and assignments."
+    },
+    {
+      "domain": "system-thinking",
+      "topic": "Critical thinking",
+      "format": "Course",
+      "title": "MIT Problems of Philosophy",
+      "url": "https://ocw.mit.edu/courses/24-00-problems-of-philosophy-fall-2019/",
+      "evidence": "Philosophical readings, arguments and writing exercises."
+    },
+    {
+      "domain": "system-thinking",
+      "topic": "Systems thinking",
+      "format": "Course",
+      "title": "OpenLearn Systems Thinking Hub",
+      "url": "https://www.open.edu/openlearn/systems-thinking-hub",
+      "evidence": "Free learning collection from the Open University."
+    }
+  ]
+}

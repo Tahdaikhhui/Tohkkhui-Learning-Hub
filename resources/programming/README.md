@@ -1,108 +1,262 @@
-# Programming
+# Programming & Software Engineering
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#library) · [Roadmaps](../../CURRICULUM.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=programming#library) · [Five-level curriculum](../../CURRICULUM.md)
 
-## Learning roadmap
-
-- **Start from zero:** Write a short input/output program in a browser or editor.
-- **Foundation:** Learn variables, loops, functions, types, Git and tests.
-- **Intermediate:** Build a CLI or small application with modules and error handling.
-- **Advanced:** Study concurrency, patterns, performance and debugging; learn a second language.
-- **Professional & research:** Contribute a tested open-source feature and document design decisions.
+**41 distinct resources · 32 populated subdomains**
 
 ## Python
 
+### Course
+
 - [Harvard CS50 Python](https://cs50.harvard.edu/python/)
-- [Python tutorial](https://docs.python.org/3/tutorial/)
 - [Google Python Class](https://developers.google.com/edu/python)
+
+### Documentation
+
+- [Python tutorial](https://docs.python.org/3/tutorial/)
+
+### Book
+
 - [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/)
+
+### Practice
+
 - [Learn Python interactive tutorial](https://www.learnpython.org/)
-
-## Rust
-
-- [The Rust Programming Language](https://doc.rust-lang.org/book/)
-
-## Go
-
-- [Go documentation](https://go.dev/doc/)
-
-## C++
-
-- [Learn C++](https://www.learncpp.com/)
-- [Learn C++ interactive tutorial](https://www.learn-cpp.org/)
 
 ## JavaScript
 
+### Book
+
 - [The Modern JavaScript Tutorial](https://javascript.info/)
+
+### Practice
+
 - [Learn JavaScript interactive tutorial](https://www.learn-js.org/)
-
-## Version control
-
-- [Pro Git](https://git-scm.com/book/en/v2)
-
-## Language practice
-
-- [Exercism language tracks](https://exercism.org/tracks)
-
-## C
-
-- [Learn C](https://www.learn-c.org/)
 
 ## TypeScript
 
+### Documentation
+
 - [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
 
+## C
+
+### Course
+
+- [Learn C](https://www.learn-c.org/)
+
+## C++
+
+### Course
+
+- [Learn C++](https://www.learncpp.com/)
+
+### Practice
+
+- [Learn C++ interactive tutorial](https://www.learn-cpp.org/)
+
+## C#
+
+### Documentation
+
+- [Microsoft C# language guide](https://learn.microsoft.com/en-us/dotnet/csharp/)
+
+## Java
+
+### Practice
+
+- [Learn Java interactive tutorial](https://www.learnjavaonline.org/)
+
+### Documentation
+
+- [Oracle Java Tutorials](https://docs.oracle.com/javase/tutorial/)
+
+### Video lessons
+
+- [freeCodeCamp Java Programming for Beginners](https://www.youtube.com/watch?v=A74TOX803D0)
+
+## Go
+
+### Documentation
+
+- [Go documentation](https://go.dev/doc/)
+- [Effective Go](https://go.dev/doc/effective_go)
+
+### Practice
+
+- [Go by Example](https://gobyexample.com/)
+
+## Rust
+
+### Book
+
+- [The Rust Programming Language](https://doc.rust-lang.org/book/)
+
+## Kotlin
+
+### Documentation
+
+- [Kotlin basic syntax](https://kotlinlang.org/docs/basic-syntax.html)
+
+## Swift
+
+### Documentation
+
+- [Swift getting started](https://www.swift.org/getting-started/)
+
 ## PHP
+
+### Documentation
 
 - [PHP Manual](https://www.php.net/manual/en/)
 
 ## Ruby
 
+### Documentation
+
 - [Ruby Documentation](https://www.ruby-lang.org/en/documentation/)
-
-## Android
-
-- [Android Developers Training](https://developer.android.com/courses)
 
 ## Dart
 
+### Documentation
+
 - [Introduction to Dart](https://dart.dev/language)
-
-## Haskell
-
-- [Haskell Documentation](https://www.haskell.org/documentation/)
 
 ## Julia
 
+### Documentation
+
 - [Julia Documentation](https://docs.julialang.org/en/v1/)
 
-## Visual programming
+## Haskell
 
-- [Harvard CS50 Scratch](https://cs50.harvard.edu/scratch/)
+### Documentation
 
-## Java
+- [Haskell Documentation](https://www.haskell.org/documentation/)
 
-- [Learn Java interactive tutorial](https://www.learnjavaonline.org/)
+## Scala
 
-## C#
+### Documentation
 
-- [Microsoft C# language guide](https://learn.microsoft.com/en-us/dotnet/csharp/)
+- [Tour of Scala](https://docs.scala-lang.org/tour/tour-of-scala.html)
 
 ## Lua
 
+### Book
+
 - [Programming in Lua — first edition](https://lua.org/pil/contents.html)
 
+## PowerShell
+
+### Documentation
+
+- [PowerShell 101](https://learn.microsoft.com/en-us/powershell/scripting/learn/ps101/00-introduction)
+
+## Assembly
+
+### Documentation
+
+- [NASM manual](https://www.nasm.us/doc/)
+
+## SQL
+
+### Course
+
+- [Harvard CS50 SQL](https://cs50.harvard.edu/sql/)
+
+### Practice
+
+- [SQLBolt](https://sqlbolt.com/)
+
+## Testing and debugging
+
+### Book
+
+- [The Debugging Book](https://www.debuggingbook.org/)
+- [The Fuzzing Book](https://www.fuzzingbook.org/)
+
+### Documentation
+
+- [Python unittest](https://docs.python.org/3/library/unittest.html)
+
+## Software design patterns
+
+### Documentation
+
+- [Refactoring Guru design patterns](https://refactoring.guru/design-patterns)
+
+## Git and version control
+
+### Book
+
+- [Pro Git](https://git-scm.com/book/en/v2)
+
+## Version control
+
+### Book
+
+- [Pro Git](https://git-scm.com/book/en/v2)
+
+## Language practice
+
+### Practice
+
+- [Exercism language tracks](https://exercism.org/tracks)
+
+## Android
+
+### Course
+
+- [Android Developers Training](https://developer.android.com/courses)
+
+## Visual programming
+
+### Course
+
+- [Harvard CS50 Scratch](https://cs50.harvard.edu/scratch/)
+
 ## Debugging
+
+### Book
 
 - [The Debugging Book](https://www.debuggingbook.org/)
 
 ## Software testing
 
+### Book
+
 - [The Fuzzing Book](https://www.fuzzingbook.org/)
 
-## SQL
+### Documentation
 
-- [Harvard CS50 SQL](https://cs50.harvard.edu/sql/)
+- [Python unittest](https://docs.python.org/3/library/unittest.html)
+
+## Software performance
+
+### Course
+
+- [MIT Performance Engineering of Software Systems](https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018/)
+
+## Design patterns
+
+### Documentation
+
+- [Refactoring Guru design patterns](https://refactoring.guru/design-patterns)
+
+<details><summary>Additional curriculum topics (8)</summary>
+
+- R
+- Bash and Shell
+- Functional programming
+- Object-oriented programming
+- Concurrent programming
+- Clean code
+- Software architecture
+- Open-source development
+
+These topics are part of the curriculum plan and do not yet have dedicated entries in the active collection.
+
+</details>
 
 ---
 

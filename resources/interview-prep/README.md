@@ -1,16 +1,53 @@
-# Interview Preparation
+# Career & Interview Preparation
 
-[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#library) · [Roadmaps](../../CURRICULUM.md)
+[Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=interview-prep#library) · [Five-level curriculum](../../CURRICULUM.md)
 
-## Learning roadmap
+**11 distinct resources · 9 populated subdomains**
 
-- **Start from zero:** Choose a target role and assess skills against real descriptions.
-- **Foundation:** Practice core fundamentals; prepare concise project explanations.
-- **Intermediate:** Complete timed practice and behavioral stories; improve resume and portfolio.
-- **Advanced:** Simulate interviews, explain trade-offs and revise weak areas.
-- **Professional & research:** Run a mock interview loop and publish a focused portfolio.
+## Technical interview preparation
+
+### Research & essays
+
+- [freeCodeCamp Coding Interview Prep](https://www.freecodecamp.org/news/coding-interview-preparation)
+
+## Data structures and algorithms
+
+### Book
+
+- [Open Data Structures](https://opendatastructures.org/)
+
+### Documentation
+
+- [Big-O Cheat Sheet](https://www.bigocheatsheet.com/)
+
+### Practice
+
+- [VisuAlgo](https://visualgo.net/en)
+
+## Coding interview practice
+
+### Practice
+
+- [USACO Guide](https://usaco.guide/)
+- [HackerRank Interview Preparation Kit](https://www.hackerrank.com/interview/interview-preparation-kit)
+- [CSES Problem Set](https://cses.fi/problemset/)
+- [Exercism language tracks](https://exercism.org/tracks)
+
+## System design interviews
+
+### Book
+
+- [The Architecture of Open Source Applications](https://aosabook.org/en/)
+
+## GitHub portfolio development
+
+### Documentation
+
+- [Managing your GitHub profile README](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme)
 
 ## Coding interviews
+
+### Practice
 
 - [HackerRank Interview Preparation Kit](https://www.hackerrank.com/interview/interview-preparation-kit)
 - [CSES Problem Set](https://cses.fi/problemset/)
@@ -18,16 +55,42 @@
 
 ## Algorithms
 
+### Documentation
+
 - [Big-O Cheat Sheet](https://www.bigocheatsheet.com/)
+
+### Practice
+
 - [VisuAlgo](https://visualgo.net/en)
 
 ## System design
+
+### Book
 
 - [The Architecture of Open Source Applications](https://aosabook.org/en/)
 
 ## Debugging
 
+### Book
+
 - [The Debugging Book](https://www.debuggingbook.org/)
+
+<details><summary>Additional curriculum topics (10)</summary>
+
+- Behavioral interviews
+- Communication skills
+- Resume development
+- Professional writing
+- Career planning
+- Problem-solving
+- Technical presentations
+- Workplace skills
+- Professional networking
+- Certification preparation
+
+These topics are part of the curriculum plan and do not yet have dedicated entries in the active collection.
+
+</details>
 
 ---
 
