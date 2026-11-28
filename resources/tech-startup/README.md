@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=tech-startup#library) · [Curriculum](../../CURRICULUM.md)
 
-**17 distinct links · 25 populated subdomains**
+**18 distinct links · 26 populated subdomains**
 
 ## Entrepreneurship foundations
 
@@ -50,6 +50,12 @@
 
 - [MIT Entrepreneurship Core Courses](https://ocw.mit.edu/course-lists/entrepreneurship-core-courses-5/)
 - [MIT Scaling Entrepreneurial Ventures](https://ocw.mit.edu/courses/15-392-scaling-entrepreneurial-ventures-spring-2026/)
+
+## Lean startup methodology
+
+### Book chapter
+
+- [OpenStax — Launching the Imperfect Business: Lean Startup](https://openstax.org/books/entrepreneurship/pages/10-1-launching-the-imperfect-business-lean-startup)
 
 ## Business analytics
 
@@ -166,14 +172,6 @@
 ### Course
 
 - [Harvard CS50 Computer Science for Business](https://cs50.harvard.edu/business/)
-
-<details><summary>Additional curriculum topics (1)</summary>
-
-- Lean startup methodology
-
-These topics still require dedicated learning materials.
-
-</details>
 
 ---
 

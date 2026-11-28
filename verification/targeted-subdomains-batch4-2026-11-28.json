@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-28",
+  "scope": "Public destination pages retrieved and educational content inspected. Blender creator page confirms free course and lists chapter topics in English; video audio not independently played. Cross references use one resource across relevant topics. No blanket re-verification of earlier entries.",
+  "newPages": [
+    {
+      "url": "https://bitcoin.org/en/bitcoin-paper",
+      "title": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+      "domain": "blockchain",
+      "topic": "Blockchain research",
+      "basis": "Foundational technical paper, public access; not investment advice."
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Fundamentals",
+      "title": "MDN Fundamental Text and Font Styling",
+      "domain": "animation-vfx",
+      "topic": "Typography",
+      "basis": "Practical web typography, font choice and text styling."
+    },
+    {
+      "url": "https://www.blenderguru.com/posts/blender-4-beginner-donut-tutorial",
+      "title": "Blender Guru — Blender 4.0 Beginner Donut Tutorial",
+      "domain": "animation-vfx",
+      "topic": "Blender",
+      "basis": "Creator explicitly offers the complete video course for free; English lesson descriptions and chapter markers; older Blender version."
+    },
+    {
+      "url": "https://openstax.org/books/entrepreneurship/pages/10-1-launching-the-imperfect-business-lean-startup",
+      "title": "OpenStax — Launching the Imperfect Business: Lean Startup",
+      "domain": "tech-startup",
+      "topic": "Lean startup methodology",
+      "basis": "Build-measure-learn loop, feedback and minimum viable products."
+    },
+    {
+      "url": "https://fs.blog/first-principles/",
+      "title": "Farnam Street — First Principles Thinking",
+      "domain": "system-thinking",
+      "topic": "First-principles reasoning",
+      "basis": "Accessible essay about separating assumptions and reasoning from fundamental facts."
+    }
+  ],
+  "distinct": 328,
+  "placements": 504,
+  "filled": 408,
+  "total": 408
+}

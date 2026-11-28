@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=animation-vfx#library) · [Curriculum](../../CURRICULUM.md)
 
-**24 distinct links · 30 populated subdomains**
+**26 distinct links · 32 populated subdomains**
 
 ## Graphic design
 
@@ -26,6 +26,12 @@
 
 - [MIT Making Science and Engineering Pictures](https://ocw.mit.edu/courses/res-10-001-making-science-and-engineering-pictures-a-practical-guide-to-presenting-your-work-spring-2026/)
 
+## Typography
+
+### Documentation
+
+- [MDN Fundamental Text and Font Styling](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Fundamentals)
+
 ## Motion graphics
 
 ### Documentation
@@ -44,17 +50,35 @@
 
 - [Three.js Animation System](https://threejs.org/manual/pages/animation-system.html)
 
+### Video lessons
+
+- [Blender Guru — Blender 4.0 Beginner Donut Tutorial](https://www.blenderguru.com/posts/blender-4-beginner-donut-tutorial)
+
+## Blender
+
+### Video lessons
+
+- [Blender Guru — Blender 4.0 Beginner Donut Tutorial](https://www.blenderguru.com/posts/blender-4-beginner-donut-tutorial)
+
 ## Modeling
 
 ### Documentation
 
 - [Three.js Custom BufferGeometry](https://threejs.org/manual/pages/custom-buffergeometry.html)
 
+### Video lessons
+
+- [Blender Guru — Blender 4.0 Beginner Donut Tutorial](https://www.blenderguru.com/posts/blender-4-beginner-donut-tutorial)
+
 ## Texturing
 
 ### Documentation
 
 - [Three.js Textures](https://threejs.org/manual/pages/textures.html)
+
+### Video lessons
+
+- [Blender Guru — Blender 4.0 Beginner Donut Tutorial](https://www.blenderguru.com/posts/blender-4-beginner-donut-tutorial)
 
 ## Rigging
 
@@ -68,17 +92,26 @@
 
 - [Three.js Lights](https://threejs.org/manual/pages/lights.html)
 
+### Video lessons
+
+- [Blender Guru — Blender 4.0 Beginner Donut Tutorial](https://www.blenderguru.com/posts/blender-4-beginner-donut-tutorial)
+
 ## Rendering
 
 ### Documentation
 
 - [Three.js Fundamentals](https://threejs.org/manual/pages/fundamentals.html)
 
+### Video lessons
+
+- [Blender Guru — Blender 4.0 Beginner Donut Tutorial](https://www.blenderguru.com/posts/blender-4-beginner-donut-tutorial)
+
 ## Compositing
 
 ### Video lessons
 
 - [DaVinci Resolve official training](https://www.blackmagicdesign.com/products/davinciresolve/training)
+- [Blender Guru — Blender 4.0 Beginner Donut Tutorial](https://www.blenderguru.com/posts/blender-4-beginner-donut-tutorial)
 
 ## Visual effects
 
@@ -155,6 +188,10 @@
 
 - [The Book of Shaders](https://thebookofshaders.com/)
 
+### Video lessons
+
+- [Blender Guru — Blender 4.0 Beginner Donut Tutorial](https://www.blenderguru.com/posts/blender-4-beginner-donut-tutorial)
+
 ## Generative design
 
 ### Course
@@ -197,15 +234,6 @@
 
 - [GIMP manual](https://docs.gimp.org/3.2/en/)
 - [GIMP community tutorials](https://www.gimp.org/tutorials/)
-
-<details><summary>Additional curriculum topics (2)</summary>
-
-- Typography
-- Blender
-
-These topics still require dedicated learning materials.
-
-</details>
 
 ---
 

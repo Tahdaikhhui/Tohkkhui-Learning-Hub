@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=blockchain#library) · [Curriculum](../../CURRICULUM.md)
 
-**12 distinct links · 15 populated subdomains**
+**13 distinct links · 16 populated subdomains**
 
 ## Cryptographic foundations
 
@@ -77,6 +77,12 @@
 
 - [W3C Decentralized Identifiers](https://www.w3.org/TR/did/)
 
+## Blockchain research
+
+### Research & essays
+
+- [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/en/bitcoin-paper)
+
 ## Authorized local and test-network development
 
 ### Documentation
@@ -94,14 +100,6 @@
 ### Practice
 
 - [Ethereum development tutorials](https://ethereum.org/developers/tutorials/)
-
-<details><summary>Additional curriculum topics (1)</summary>
-
-- Blockchain research
-
-These topics still require dedicated learning materials.
-
-</details>
 
 ---
 

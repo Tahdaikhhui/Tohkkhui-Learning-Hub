@@ -1,6 +1,6 @@
 # Free learning library — source notes
 
-323 distinct educational URLs across 15 domains. New additions include directly inspected public learning pages. Earlier selection retained without blanket re-verification. Optional software, compute, certificates and hosting may cost.
+328 distinct educational URLs across 15 domains. All 408 curriculum headings contain at least one link. Earlier selection retained without blanket re-verification; some external tools, credentials, software and hosting may cost.
 
 [New review evidence](verification/review-2026-11-28-expansion.json)
 
@@ -460,3 +460,12 @@
 - [Obsidian Help — Getting Started](https://obsidian.md/help/) — Public guides for linked notes and personal knowledge management.
 - [Stanford Encyclopedia of Philosophy — Bounded Rationality](https://plato.stanford.edu/entries/bounded-rationality/) — Scholarly account of decision-making under cognitive constraints.
 - [MIT Making Science and Engineering Pictures](https://ocw.mit.edu/courses/res-10-001-making-science-and-engineering-pictures-a-practical-guide-to-presenting-your-work-spring-2026/) — Practical visual presentation of scientific and engineering work.
+
+
+## Final coverage pass
+
+- [Bitcoin: A Peer-to-Peer Electronic Cash System](https://bitcoin.org/en/bitcoin-paper) — Foundational technical paper, public access; not investment advice.
+- [MDN Fundamental Text and Font Styling](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Fundamentals) — Practical web typography, font choice and text styling.
+- [Blender Guru — Blender 4.0 Beginner Donut Tutorial](https://www.blenderguru.com/posts/blender-4-beginner-donut-tutorial) — Creator explicitly offers the complete video course for free; English lesson descriptions and chapter markers; older Blender version.
+- [OpenStax — Launching the Imperfect Business: Lean Startup](https://openstax.org/books/entrepreneurship/pages/10-1-launching-the-imperfect-business-lean-startup) — Build-measure-learn loop, feedback and minimum viable products.
+- [Farnam Street — First Principles Thinking](https://fs.blog/first-principles/) — Accessible essay about separating assumptions and reasoning from fundamental facts.

@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=web-development#library) · [Curriculum](../../CURRICULUM.md)
 
-**31 distinct links · 34 populated subdomains**
+**32 distinct links · 34 populated subdomains**
 
 ## HTML
 
@@ -15,6 +15,7 @@
 ### Documentation
 
 - [MDN CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
+- [MDN Fundamental Text and Font Styling](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Fundamentals)
 
 ## JavaScript
 

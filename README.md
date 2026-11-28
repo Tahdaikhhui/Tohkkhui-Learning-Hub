@@ -16,7 +16,7 @@
 
 | Learning domains | Free learning entry pages | Historical resource URLs | Self-learning studio |
 |:---:|:---:|:---:|:---:|
-| **15** | **323** | **2,764** | **Interactive** |
+| **15** | **328** | **2,764** | **Interactive** |
 
 TOHKHHUI is an independent open-learning ecosystem that connects foundational knowledge, hands-on technology, creative practice and lifelong learning. It is designed for the self-taught learner, not just the classroom.
 
@@ -58,7 +58,7 @@ flowchart LR
 
 [Explore the complete curriculum directory](SUBDOMAINS.md) · [Browse subdomains online](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/#subdomains)
 
-408 curriculum topic headings across all 15 domains; 403 have active resources. The remaining headings are a sourcing plan, not completed libraries.
+408 curriculum topic headings across all 15 domains; all 408 have at least one linked learning resource. This is initial topic coverage, not a claim of exhaustive curricula.
 
 ## Curriculum roadmaps
 

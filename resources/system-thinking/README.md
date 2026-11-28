@@ -2,7 +2,7 @@
 
 [Learning Hub](../../README.md) · [Interactive library](https://tahdaikhhui.github.io/Tohkkhui-Learning-Hub/?domain=system-thinking#library) · [Curriculum](../../CURRICULUM.md)
 
-**20 distinct links · 23 populated subdomains**
+**21 distinct links · 24 populated subdomains**
 
 ## Systems thinking
 
@@ -76,6 +76,12 @@
 
 - [Stanford Encyclopedia of Philosophy — Bounded Rationality](https://plato.stanford.edu/entries/bounded-rationality/)
 
+## First-principles reasoning
+
+### Research & essays
+
+- [Farnam Street — First Principles Thinking](https://fs.blog/first-principles/)
+
 ## Probabilistic thinking
 
 ### Book
@@ -142,14 +148,6 @@
 
 - [NetLogo Web](https://www.netlogoweb.org/)
 - [Seeing Theory](https://seeing-theory.brown.edu/)
-
-<details><summary>Additional curriculum topics (1)</summary>
-
-- First-principles reasoning
-
-These topics still require dedicated learning materials.
-
-</details>
 
 ---
 

@@ -1,6 +1,6 @@
 # Curriculum directory
 
-15 domains · 408 topic headings · 403 populated. Cross-domain references are not counted as additional distinct URLs. A populated topic is not necessarily a complete curriculum.
+15 domains · 408 topic headings · 408 populated. Cross-domain references are not counted as additional distinct URLs. A populated topic is not necessarily a complete curriculum.
 
 ## Computer Science Fundamentals
 
@@ -83,7 +83,7 @@
 [Open library](resources/web-development/README.md)
 
 - HTML — 1 resource links
-- CSS — 1 resource links
+- CSS — 2 resource links
 - JavaScript — 1 resource links
 - Responsive web design — 1 resource links
 - Accessibility — 1 resource links
@@ -359,7 +359,7 @@
 - Smart contract security — 2 resource links
 - Zero-knowledge proofs — 1 resource links
 - Distributed identity — 1 resource links
-- Blockchain research
+- Blockchain research — 1 resource links
 - Authorized local and test-network development — 1 resource links
 - Ethereum foundations — 1 resource links
 - Application development — 1 resource links
@@ -371,17 +371,17 @@
 - Graphic design — 1 resource links
 - Digital illustration — 1 resource links
 - Visual communication — 2 resource links
-- Typography
+- Typography — 1 resource links
 - Motion graphics — 1 resource links
 - 2D animation — 1 resource links
-- 3D animation — 1 resource links
-- Blender
-- Modeling — 1 resource links
-- Texturing — 1 resource links
+- 3D animation — 2 resource links
+- Blender — 1 resource links
+- Modeling — 2 resource links
+- Texturing — 2 resource links
 - Rigging — 1 resource links
-- Lighting — 1 resource links
-- Rendering — 1 resource links
-- Compositing — 1 resource links
+- Lighting — 2 resource links
+- Rendering — 2 resource links
+- Compositing — 2 resource links
 - Visual effects — 1 resource links
 - Video editing — 1 resource links
 - Cinematography — 1 resource links
@@ -392,7 +392,7 @@
 - Godot — 1 resource links
 - Unity learning materials — 1 resource links
 - Unreal Engine learning materials — 1 resource links
-- Procedural art — 1 resource links
+- Procedural art — 2 resource links
 - Generative design — 1 resource links
 - UI/UX design — 1 resource links
 - Interaction design — 1 resource links
@@ -412,7 +412,7 @@
 - Market research — 1 resource links
 - Customer discovery — 1 resource links
 - Startup strategy — 2 resource links
-- Lean startup methodology
+- Lean startup methodology — 1 resource links
 - Business analytics — 1 resource links
 - Finance fundamentals — 1 resource links
 - Accounting — 1 resource links
@@ -472,7 +472,7 @@
 - Scientific thinking — 1 resource links
 - Cognitive biases — 1 resource links
 - Mental models — 1 resource links
-- First-principles reasoning
+- First-principles reasoning — 1 resource links
 - Probabilistic thinking — 1 resource links
 - Research literacy — 1 resource links
 - Philosophy of science — 1 resource links
