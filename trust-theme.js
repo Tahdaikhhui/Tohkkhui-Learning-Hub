@@ -1,0 +1,1 @@
+(()=>{"use strict";try{const v=localStorage.getItem("tohkkhui-theme");if(["light","dark"].includes(v))document.documentElement.dataset.theme=v}catch{}})();
