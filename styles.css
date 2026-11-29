@@ -121,3 +121,46 @@ html[data-atlas-collapsed=true] #atlasReveal svg{transform:rotate(180deg)}
 @media(max-width:1050px){.hub-navigation .knowledge-rail{border-radius:20px;box-shadow:inset 0 1px 0 #ffffff1c,0 4px 12px #0002}.knowledge-rail a{min-height:64px}.knowledge-rail .stop-index{width:30px;height:30px}}
 @media(max-width:640px){.knowledge-rail a,.knowledge-rail .praxis-gateway{border-radius:12px}}
 @media(prefers-reduced-motion:reduce){.atlas-dock button svg{transition:none}}
+
+/* Library Index: vertical editorial navigation, intentionally unlike the Forge workstation. */
+body:has(.atlas-dock:not([hidden])){padding:0}
+header.library-masthead:has(.hub-navigation){top:0;transform:none;opacity:1;pointer-events:auto;position:sticky;z-index:10;background:var(--bg)}
+.library-masthead .library-toolbar{display:flex;align-items:center;flex-wrap:nowrap;gap:12px;max-width:1600px;padding:5px 18px;min-height:54px}
+.library-masthead .brand{font-size:15px;letter-spacing:.12em;gap:7px;flex:none}
+.library-masthead .mark,.library-masthead .mark img{width:32px;height:32px}
+.library-masthead .brand small{font-size:8px;letter-spacing:.12em}
+.library-context{display:grid;line-height:1.2;margin-left:12px;padding-left:14px;border-left:1px solid var(--border);flex:1;min-width:0}
+.library-context span{font-size:9px;letter-spacing:.13em;color:var(--muted)}
+.library-context strong{font-family:Georgia,serif;font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.library-masthead .hub-tools{display:flex;gap:5px;flex:none;justify-content:end}
+.library-masthead .hub-tools button,.library-masthead .hub-settings summary{min-height:36px;padding:5px 8px;font-size:11px}
+.library-masthead .hub-account-slot .ecosystem-trigger{min-height:44px!important;padding:4px 6px!important}
+.library-masthead .hub-account-slot .ecosystem-nav-label small{display:none}
+.library-masthead .hub-account-slot .ecosystem-avatar{width:25px;height:25px;font-size:11px}
+.library-masthead .atlas-dock{position:static;inset:auto;width:auto;height:44px;flex:none;background:transparent;border:0;box-shadow:none;margin-left:auto}
+.library-masthead .atlas-dock button{width:44px;min-width:44px!important;height:44px;min-height:44px;color:var(--accent)}
+.library-masthead #atlasReveal svg{transform:rotate(-90deg)}
+html[data-index-open=false] .library-masthead #atlasReveal svg{transform:rotate(90deg)}
+.library-masthead .menu-toggle{display:none!important}
+.library-index-layout{max-width:1600px;margin:0 auto;display:grid;grid-template-columns:232px minmax(0,1fr);align-items:start;gap:0;transition:grid-template-columns .22s ease}
+.library-index-layout>main{width:100%;min-width:0;max-width:none;padding:0 clamp(18px,3vw,40px)}
+#librarySidebar{position:sticky;top:55px;min-width:0;max-height:calc(100dvh - 55px);overflow:auto;background:var(--panel);border-right:1px solid var(--border);padding:24px 14px;min-height:calc(100dvh - 55px);box-shadow:inset -8px 0 18px #0000000b;transition:opacity .18s ease}
+.library-index-heading{padding:0 10px 17px;border-bottom:1px solid var(--border)}
+.library-index-heading p{font-size:10px;color:var(--accent);letter-spacing:.15em;margin-bottom:5px}
+.library-index-heading h2{font:600 22px/1.15 Georgia,serif}
+.library-index{display:grid!important;gap:4px;padding:16px 0;position:static!important;width:100%;max-height:none!important;overflow:visible}
+.library-index a{display:grid;grid-template-columns:30px minmax(0,1fr);align-items:center;gap:10px;padding:10px 8px;border-radius:0 9px 9px 0;border-left:3px solid transparent;min-height:52px;box-shadow:none;text-align:left}
+.library-index .stop-index{width:28px;height:28px;display:grid;place-items:center;color:var(--accent);background:var(--panel2);border-radius:50%;border:1px solid var(--border);box-shadow:inset 0 1px 0 #ffffff30}
+.library-index .stop-index svg{width:18px;height:18px}
+.library-index strong,.library-index small{display:block;line-height:1.25}.library-index strong{font-size:13px;color:var(--ink)}.library-index small{font-size:10px;color:var(--muted);margin-top:4px}
+.library-index a[aria-current=page]{border-left-color:var(--accent);background:var(--panel2);box-shadow:none}
+.library-index .praxis-gateway{margin-top:12px;border:1px solid #97784f;border-left:3px solid #e9bf83;background:linear-gradient(145deg,#493525,#292635);border-radius:0 9px 9px 0}
+.library-index .praxis-gateway strong{color:#fff1d7}.library-index .praxis-gateway small{color:#e2c69c}
+.library-index-note{padding:14px 8px;border-top:1px solid var(--border);font:italic 12px Georgia,serif;color:var(--muted)}
+html[data-index-open=false] .library-index-layout{grid-template-columns:0 minmax(0,1fr)}
+html[data-index-open=false] #librarySidebar{padding:0;border:0;opacity:0;visibility:hidden;overflow:hidden;min-height:0}
+html{scroll-padding-top:64px}
+@media(max-width:1050px){.library-index-layout{grid-template-columns:190px minmax(0,1fr)}.library-context{display:none}.library-masthead .hub-tools{margin-left:auto}.library-masthead .atlas-dock{margin-left:0}}
+@media(max-width:640px){.library-masthead .library-toolbar{padding:4px 7px;gap:3px;min-height:52px}.library-masthead .brand{font-size:12px;letter-spacing:.04em}.library-masthead .brand small{display:none}.library-masthead .mark,.library-masthead .mark img{width:24px;height:24px}.library-masthead .hub-tools{gap:2px}.library-masthead .hub-tools kbd{display:none}.library-masthead #hubCommand{font-size:0;padding:4px;min-width:30px}.library-masthead #hubCommand span{font-size:19px}.library-masthead .hub-settings summary{font-size:10px;padding:4px}.library-masthead .hub-account-slot .ecosystem-nav-label{display:none}.library-masthead .hub-account-slot .ecosystem-quick-logout{font-size:10px;padding:3px}.library-masthead .atlas-dock button{width:44px;min-width:44px!important}.library-index-layout,html[data-index-open=false] .library-index-layout{display:block}#librarySidebar{position:relative;top:auto;min-height:0;max-height:none;overflow:visible;border-right:0;border-bottom:1px solid var(--border);padding:12px 15px}html[data-index-open=false] #librarySidebar{display:none}.library-index-heading{padding:0 6px 6px}.library-index-heading h2{font-size:18px}.library-index{grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;padding:8px 0}.library-index a{padding:7px 5px}.library-index .praxis-gateway{margin-top:0}.library-index-note{display:none}.library-index-layout>main{padding:0 15px}}
+@media(prefers-reduced-motion:reduce){.library-index-layout,#librarySidebar{transition:none}}
+@media print{.library-masthead,#librarySidebar{display:none!important}.library-index-layout{display:block}}
