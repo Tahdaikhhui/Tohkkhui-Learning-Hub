@@ -59,3 +59,25 @@ html{scroll-padding-top:190px}
 @media(max-width:1050px){.hub-navigation{grid-template-columns:minmax(150px,1fr) auto;gap:9px}.hub-navigation .menu-toggle{grid-row:1;grid-column:2;justify-self:end}.hub-tools{grid-column:1/-1;grid-row:2;justify-self:stretch;justify-content:space-between;flex-wrap:wrap}.hub-navigation .knowledge-rail{grid-row:3;grid-template-columns:repeat(3,minmax(0,1fr))}.knowledge-rail:before{display:none}.knowledge-rail a{min-height:75px}.knowledge-rail .stop-index{width:30px;height:30px}.stop-index svg{width:18px;height:18px}html{scroll-padding-top:160px}}
 @media(max-width:640px){.hub-navigation{padding-top:8px;padding-bottom:8px;gap:7px}.hub-navigation .brand{font-size:14px}.hub-navigation .brand .mark{width:36px;height:36px}.hub-tools{gap:5px}.hub-account-slot .ecosystem-nav-label small{display:none}.hub-account-slot .ecosystem-nav-label strong{max-width:85px;font-size:11px}.hub-account-slot .ecosystem-trigger{min-height:44px!important}.hub-account-slot .ecosystem-avatar{width:25px;height:25px;font-size:10px}.hub-navigation .knowledge-rail{grid-template-columns:repeat(2,minmax(0,1fr));max-height:50vh;overflow:auto}.knowledge-rail a{grid-template-columns:auto 1fr;text-align:left;justify-items:start;align-items:center;min-height:52px;padding:7px}.knowledge-rail small{font-size:10px}.hero{min-height:0}.hero h1{font-size:clamp(35px,9vw,53px)}.hub-account-slot .ecosystem-quick-logout{min-height:40px}.hero .actions a{width:100%;text-align:center}}
 @media(prefers-reduced-motion:reduce){.knowledge-rail a{transition:none}.ambient-orb,.ambient-scan{animation:none!important}}
+
+/* Atlas dock: scroll-aware navigation with a stable, always reachable reveal control. */
+header:has(.hub-navigation){transition:transform .32s cubic-bezier(.22,.8,.24,1),opacity .25s ease;will-change:transform}
+html[data-atlas-collapsed=true] header:has(.hub-navigation){transform:translateY(calc(-100% - 12px));opacity:0;pointer-events:none}
+.atlas-dock{position:fixed;z-index:8;right:max(16px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:4px;padding:5px;border:1px solid var(--atlas-line);border-radius:17px;background:var(--panel);box-shadow:0 8px 36px #0005;transition:transform .24s ease,box-shadow .24s ease;max-width:calc(100vw - 32px)}
+.atlas-dock button{display:flex;align-items:center;gap:9px;border:0;background:transparent;color:var(--ink);padding:7px 10px;min-height:44px;border-radius:11px;white-space:nowrap;text-align:left}
+.atlas-dock button:hover{background:var(--panel2)}
+.atlas-dock button strong,.atlas-dock button small{display:block;line-height:1.25}
+.atlas-dock button strong{font-size:12px}.atlas-dock button small{font-size:10px;color:var(--muted);margin-top:3px}
+.dock-glyph{display:grid;place-items:center;width:29px;height:29px;border:1px solid var(--atlas-line);border-radius:9px;color:var(--accent);font-size:21px}
+.dock-chevron{color:var(--accent);font-size:17px;transform:rotate(180deg);transition:transform .3s ease}
+html[data-atlas-collapsed=true] .dock-chevron{transform:rotate(0)}
+html[data-atlas-collapsed=true] .atlas-dock{box-shadow:0 12px 42px #0007,0 0 0 1px var(--atlas-line)}
+html[data-atlas-collapsed=true] .dock-glyph{background:var(--accent);color:var(--bg)}
+#atlasPin{font-size:11px;border-left:1px solid var(--border);border-radius:0 9px 9px 0}
+#atlasPin[aria-pressed=true]{color:var(--atlas-gold);background:var(--panel2)}
+#atlasFocus{font-size:12px}
+body:has(.atlas-dock:not([hidden])){padding-bottom:85px}
+html[data-atlas-collapsed=true]{scroll-padding-top:24px}
+html[data-motion=paused] header:has(.hub-navigation),html[data-motion=paused] .atlas-dock,html[data-motion=paused] .dock-chevron{transition:none}
+@media(max-width:640px){.atlas-dock{bottom:max(10px,env(safe-area-inset-bottom));right:10px}.atlas-dock button{gap:6px;padding:6px 9px}.dock-glyph{width:25px;height:25px}.hub-tools #atlasFocus{display:none}.hub-tools{justify-content:flex-start}.hub-account-slot{margin-left:auto}}
+@media(prefers-reduced-motion:reduce){header:has(.hub-navigation),.atlas-dock,.dock-chevron{transition:none!important}}
