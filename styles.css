@@ -81,3 +81,19 @@ html[data-atlas-collapsed=true]{scroll-padding-top:24px}
 html[data-motion=paused] header:has(.hub-navigation),html[data-motion=paused] .atlas-dock,html[data-motion=paused] .dock-chevron{transition:none}
 @media(max-width:640px){.atlas-dock{bottom:max(10px,env(safe-area-inset-bottom));right:10px}.atlas-dock button{gap:6px;padding:6px 9px}.dock-glyph{width:25px;height:25px}.hub-tools #atlasFocus{display:none}.hub-tools{justify-content:flex-start}.hub-account-slot{margin-left:auto}}
 @media(prefers-reduced-motion:reduce){header:has(.hub-navigation),.atlas-dock,.dock-chevron{transition:none!important}}
+
+/* Atlas crown: compact top-center strip, never a bottom content overlay. */
+body:has(.atlas-dock:not([hidden])){padding-top:44px;padding-bottom:0}
+header:has(.hub-navigation){top:44px}
+.atlas-dock{position:fixed;inset:0 0 auto;right:0;bottom:auto;width:100%;max-width:none;height:44px;justify-content:center;gap:0;padding:0;background:var(--bg);border:0;border-bottom:1px solid var(--border);border-radius:0;box-shadow:none;transform:none;z-index:8}
+.atlas-dock button{min-height:44px;height:44px;padding:0 10px;gap:6px;border-radius:0;font-size:11px}
+#atlasReveal{min-width:105px;justify-content:center;color:var(--ink);font-weight:750}
+.atlas-dock .dock-glyph{width:18px;height:18px;font-size:14px;border:0;border-radius:5px}
+.atlas-dock .dock-chevron{font-size:13px}
+#atlasPin{min-width:44px;justify-content:center;font-size:10px;border-radius:0}
+html[data-atlas-collapsed=true] .atlas-dock{box-shadow:none}
+html[data-atlas-collapsed=true]{scroll-padding-top:56px}
+html[data-atlas-collapsed=false],html:not([data-atlas-collapsed]){scroll-padding-top:235px}
+@media(max-width:1050px){html[data-atlas-collapsed=false],html:not([data-atlas-collapsed]){scroll-padding-top:205px}}
+@media(max-width:640px){.atlas-dock{bottom:auto;right:0;top:0}.atlas-dock button{padding:0 10px}.hub-tools #atlasFocus{display:none}}
+@media print{.atlas-dock{display:none!important}body:has(.atlas-dock:not([hidden])){padding-top:0}}
