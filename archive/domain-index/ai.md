@@ -489,7 +489,7 @@ Understand AI systems, language models and ethics.
 - [Jukebox](https://openai.com/research/jukebox)
 - [Magenta](https://magenta.tensorflow.org/)
 - [Runway ML](https://runwayml.com/)
-- [Stable Diffusion](https://stablediffusionweb.com/)
+- [Stable Diffusion](https://yeri.ai/)
 
 <a id="topic-20"></a>
 
